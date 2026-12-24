@@ -412,7 +412,7 @@ Sąsiad przy tej samej szosie, w stronę Człuchowa. [62](http://maps.mapywig.o
 
 W 1900 roku goście z budowy tamtejszego kościoła bawili się w hotelu Nitz w Lędyczku. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Lędyczku z mapy
 
