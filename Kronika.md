@@ -16,7 +16,7 @@ W 1565 roku królewscy urzędnicy opisywali puszczę człuchowską. Zaczynała
 
 ### Gliniane twarze
 
-Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znaleziono groby z urnami. Nauczyciel Templin oddał do muzeum dwie urny twarzowe, czyli naczynia z ulepioną ludzką twarzą. [34](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) W miasteczku był też wał dawnego grodu. Wykopano z niego groty strzał, włócznie i miecze. W 1789 roku pisano, że kiedyś musiało to być gniazdo zbójców. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znaleziono groby z urnami. Nauczyciel Templin oddał do muzeum dwie urny twarzowe, czyli naczynia z ulepioną ludzką twarzą. [34](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) Był to najpewniej Ferdinand Templin. W 1887 roku uczył za rzeką, w Lędyczku Szlacheckim. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W miasteczku był też wał dawnego grodu. Wykopano z niego groty strzał, włócznie i miecze. W 1789 roku pisano, że kiedyś musiało to być gniazdo zbójców. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 ### Clawko Kaszuba
 
@@ -165,6 +165,8 @@ W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł ry
 W lipcu 1910 roku 67-letni krawiec Schlaak czekał na rentę. Miał dostać osiem marek. Tego samego dnia spadł ze schodów z wiadrem i zmarł. [23](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_159_165286)
 
 ### Trzy klasy
+
+W 1887 roku miejska szkoła miała 139 uczniów i trzech nauczycieli. Najstarszy, Theodor Roth, miał 65 lat. Pomagali mu Gustav Bußian i Eugen Schulz. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
 
 W 1927 roku do szkoły chodziło 85 dzieci. Większość była ewangelicka. Troje było żydowskich, jedna dziewczynka była katoliczką, a jeden chłopiec nie miał wyznania. Uczyli się razem. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) W 1930 roku gazeta pisała już wprost: to „najmniejsza gmina miejska niemieckiego wschodu”. Wspominała też czasy, kiedy tkało tu sześćdziesięciu mistrzów. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
 
@@ -351,11 +353,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 809 | 118 domów. 667 ewangelików, 43 katolików, 6 innych chrześcijan, 93 Żydów. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 767 | 116 domów. 666 ewangelików, 34 katolików, 62 Żydów. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
 | 1925 | 874 | 766 ewangelików, 40 katolików, 61 Żydów. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
-| 1933 | 962 | Spis powszechny. Miasto. [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 962 | Spis powszechny. Miasto. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 1010 | Ostatni spis przed wojną. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
 | 1967 | 532 | Stali mieszkańcy najmniejszego miasta w Polsce. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) |
 | 1970 | 542 | Liczba z reportażu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496) |
-| 2002 | 499 | Spis powszechny. [75](https://www.polskawliczbach.pl/wies_Ledyczek) |
+| 2002 | 499 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Ledyczek) |
 | 2008 | 526 | Wieś. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) |
 | 2021 | 427 | Wieś, spis powszechny. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) |
 
@@ -407,7 +409,7 @@ W niemieckich wykazach szukaj zestawu *Landeck, Kreis Schlochau* albo *Landeck 
 
 Ewangelicy mieli tu własną parafię, a w miasteczku był też urząd stanu cywilnego. Katolicy należeli w 1910 roku do [Uniechowa](https://adamzorib.github.io/uniechow/), po niemiecku Heinrichswalde. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelickie księgi chrztów, ślubów i zgonów zaczynały się w 1798 roku. Tak podaje spis z 1908 roku. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -730,13 +732,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    S. 482–483, nr 4 „Landeck”: 1050 osób, 124 domy, 590 urodzonych na miejscu; w 1867 roku 1065 osób. — Odczyt ze skanu · XII 2026
 
-74. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+74. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) · DE  
+   S. 83, nr 24: miejska szkoła ewangelicka, 3 klasy, 3 nauczycieli, 139 uczniów; Roth, Bußian, Schulz. Nr 25, Adl. Landeck: Ferdinand Templin. — Odczyt ze skanu · XII 2026
+
+75. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Landeck: 1925: 982, 1933: 962, 1939: 1010. — Sprawdzono ze źródłem · XII 2026
 
-75. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Ledyczek) · PL  
+76. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Ledyczek) · PL  
    Mieszkańcy w spisach powszechnych: 499 w 2002 roku i 427 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
