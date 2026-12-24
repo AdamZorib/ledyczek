@@ -351,6 +351,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 809 | 118 domów. 667 ewangelików, 43 katolików, 6 innych chrześcijan, 93 Żydów. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 767 | 116 domów. 666 ewangelików, 34 katolików, 62 Żydów. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
 | 1925 | 874 | 766 ewangelików, 40 katolików, 61 Żydów. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
+| 1933 | 962 | Spis powszechny. Miasto. [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 1010 | Ostatni spis przed wojną. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
 | 1967 | 532 | Stali mieszkańcy najmniejszego miasta w Polsce. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) |
 | 1970 | 542 | Liczba z reportażu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496) |
@@ -405,7 +406,7 @@ W niemieckich wykazach szukaj zestawu *Landeck, Kreis Schlochau* albo *Landeck 
 
 Ewangelicy mieli tu własną parafię, a w miasteczku był też urząd stanu cywilnego. Katolicy należeli w 1910 roku do [Uniechowa](https://adamzorib.github.io/uniechow/), po niemiecku Heinrichswalde. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelickie księgi chrztów, ślubów i zgonów zaczynały się w 1798 roku. Tak podaje spis z 1908 roku. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -728,7 +729,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    S. 482–483, nr 4 „Landeck”: 1050 osób, 124 domy, 590 urodzonych na miejscu; w 1867 roku 1065 osób. — Odczyt ze skanu · XII 2026
 
-74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+74. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Landeck: 1925: 982, 1933: 962, 1939: 1010. — Sprawdzono ze źródłem · XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
