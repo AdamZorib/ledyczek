@@ -455,7 +455,7 @@ Sąsiad przy tej samej szosie, w stronę Człuchowa. [68](http://maps.mapywig.o
 
 W 1900 roku goście z budowy tamtejszego kościoła bawili się w hotelu Nitz w Lędyczku. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
-**Kroniki okolicy** [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Lędyczku z mapy
 
