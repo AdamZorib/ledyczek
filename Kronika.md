@@ -50,7 +50,7 @@ W 1570 roku wieś miała kościół, dziewiętnastu ogrodników, dwie karczmy,
 
 ### Gdzie wolno mleć
 
-Młyn z 1350 roku musiał z czasem zniknąć. W 1521 roku mieszkańcy mieli obowiązek mleć zboże aż w Pietrzykowie. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Dopiero w 1553 roku starosta pozwolił Martinowi Betkemu postawić młyn na miejscu. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Młyn z 1350 roku musiał z czasem zniknąć. W 1521 roku mieszkańcy mieli obowiązek mleć zboże u młynarza Clauscha Golnika, w [dzisiejszych Cierzniach](https://adamzorib.github.io/cierznie/#golnik). [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Dopiero w 1553 roku starosta pozwolił Martinowi Betkemu postawić młyn na miejscu. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Dopiero wrócili
 
@@ -536,7 +536,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Około 20 III 1455 komtur człuchowski z 400 ludźmi atakuje Debrzno, wzywa Czarne do poddania i pali „den Flecken Landeck”. — Tekst rozpoznany maszynowo · XII 2026
 
 9. [P. Panske, Documenta Capitaneatus Slochoviensis, Toruń 1935, nr 8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
-   S. 9 (obraz 31): 25 XI 1521 przywilej młynarza z Pietrzykowa Clauscha Golnika; mieszkańcy wsi Landek mają u niego mleć. — Tekst rozpoznany maszynowo · XII 2026
+   S. 9 (obraz 31): 25 XI 1521 przywilej młynarza Clauscha Golnika z Peterswoldu, dziś Cierznie; mieszkańcy wsi Landek mają u niego mleć. — Tekst rozpoznany maszynowo · XII 2026
 
 10. [P. Panske, Documenta Capitaneatus Slochoviensis, Toruń 1935, uwaga po nr 20 i nr 33](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    S. 29 (obraz 51): 11 XI 1553 Stanisław Latalski pozwala Martinowi Betke postawić młyn zbożowy pod Landeck. — Tekst rozpoznany maszynowo · XII 2026
