@@ -8,15 +8,15 @@ Do Gwdy z jednej strony wpada tu Szczyra, z drugiej Debrzynka. Na języku ziem
 
 ### Gdzie schodzą się trzy granice
 
-W 1565 roku królewscy urzędnicy opisywali puszczę człuchowską. Zaczynała się „ode wsi Lendika, w której się schodzą trzy granice”: krajeńska, człuchowska i pomorska. Rozdzielały je rzeki. [31](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) Za mostem był już inny kraj. Dlatego to miejsce było ważne, choć prawie zawsze małe.
+W 1565 roku królewscy urzędnicy opisywali puszczę człuchowską. Zaczynała się „ode wsi Lendika, w której się schodzą trzy granice”: krajeńska, człuchowska i pomorska. Rozdzielały je rzeki. [35](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) Za mostem był już inny kraj. Dlatego to miejsce było ważne, choć prawie zawsze małe.
 
 ![Trzy kolory przy jednym moście](assets/mapa1800.webp)
 
-Żółto-zielone Pomorze, pomarańczowe Prusy Zachodnie, fioletowa ziemia za Debrzynką. Na lewym skraju mostu karczma, „Krug”. [37](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Żółto-zielone Pomorze, pomarańczowe Prusy Zachodnie, fioletowa ziemia za Debrzynką. Na lewym skraju mostu karczma, „Krug”. [41](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Gliniane twarze
 
-Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znaleziono groby z urnami. Nauczyciel Templin oddał do muzeum dwie urny twarzowe, czyli naczynia z ulepioną ludzką twarzą. [30](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) W miasteczku był też wał dawnego grodu. Wykopano z niego groty strzał, włócznie i miecze. W 1789 roku pisano, że kiedyś musiało to być gniazdo zbójców. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znaleziono groby z urnami. Nauczyciel Templin oddał do muzeum dwie urny twarzowe, czyli naczynia z ulepioną ludzką twarzą. [34](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) W miasteczku był też wał dawnego grodu. Wykopano z niego groty strzał, włócznie i miecze. W 1789 roku pisano, że kiedyś musiało to być gniazdo zbójców. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 ### Clawko Kaszuba
 
@@ -28,85 +28,95 @@ Początek dokumentu w wydaniu Pawła Panskego. Wydawca dopisał: „przy Landec
 
 ### Zamek za służbę
 
-Krzyżacy mieli tu zamek. W 1378 roku pilnował go Sybold Lewe, rok później Ludolff. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 5 stycznia 1447 roku wielki mistrz oddał zamek rycerzowi Seiffridtowi von Melen, do końca życia. Razem z nim dał wieś przed zamkiem, czynsz z karczem i ogrodów, cło z mostu i ryby z dwóch jezior. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Krzyżacy mieli tu zamek. W 1378 roku pilnował go Sybold Lewe, rok później Ludolff. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 5 stycznia 1447 roku wielki mistrz oddał zamek w zarząd Seiffridtowi von Melen, do końca życia. Razem z nim dał wieś przed zamkiem, czynsz z karczem i ogrodów, cło z mostu i ryby z dwóch jezior. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Unser slos Lantecke”](assets/zamek1447.webp)
 
 Nadanie zamku. W szóstym wierszu zamek i wieś, w ósmym cło z mostu. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Nic nie było za darmo. Von Melen miał służyć trzema końmi i w zbroi. Miał też prowadzić wielkiego mistrza przez puszczę, a jego łowczych gościć i dzielić się z nimi rybami. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Nic nie było za darmo. Von Melen miał służyć trzema końmi i w zbroi. Miał też prowadzić wielkiego mistrza przez puszczę, a łowczych z Człuchowa gościć i dzielić się z nimi rybami. Zamek w Człuchowie dawał mu za to co roku po łaszcie żyta, słodu i owsa. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Łaszt to dawna miara zboża, w przybliżeniu dwie tony.
+
+Gdzie dokładnie stał ten zamek? Archeolodzy chodzili po polach i nic nie znaleźli. Najpewniej na wzniesieniu nad ujściem Debrzynki, ale to tylko domysł. [50](https://archive.org/details/ZamkiPomorzarodkowego)
 
 ### Ogień
 
-Osiem lat później trwała wojna Polski z Krzyżakami. Około 20 marca 1455 roku komtur z Człuchowa przyszedł z czterystoma ludźmi i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Zamku dziś nie ma. Kiedy zniknął, nie wiemy.
+Osiem lat później trwała wojna Polski z Krzyżakami. Około 20 marca 1455 roku komtur z Człuchowa przyszedł z czterystoma ludźmi i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Kiedy zniknął zamek, nie wiemy.
 
 ## 1455–1772 · Wieś na piasku
 
 ### Ogrodnicy i tartak
 
-W 1570 roku wieś miała kościół, dziewiętnastu ogrodników, dwie karczmy, jedno koło młyńskie i tartak. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) Ogrodnik to nie był człowiek od kwiatów. Tak nazywano kogoś, kto miał dom i ogród, ale nie miał pola.
+W 1570 roku wieś miała kościół, dziewiętnastu ogrodników, dwie karczmy, jedno koło młyńskie i tartak. [11](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) Ogrodnik to nie był człowiek od kwiatów. Tak nazywano kogoś, kto miał dom i ogród, ale nie miał pola.
+
+### Gdzie wolno mleć
+
+Młyn z 1350 roku musiał z czasem zniknąć. W 1521 roku mieszkańcy mieli obowiązek mleć zboże aż w Pietrzykowie. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Dopiero w 1553 roku starosta pozwolił Martinowi Betkemu postawić młyn na miejscu. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Dopiero wrócili
 
-W 1664 roku, cztery lata po wojnie ze Szwedami, znów przyjechali urzędnicy. Zapisali: „W tej wsi nie masz włok ani osiadłości [gburskiej](https://adamzorib.github.io/czarne/slownik.html#gbur)”. Byli tylko ogrodnicy na piasku. Kiedyś dziewiętnastu, teraz siedmiu. Dziewięciu następnych nic nie płaciło, „bo się dopiero z Pomorskiej powrocili”, czyli wrócili z Pomorza. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Najpewniej przeczekali wojnę po drugiej stronie rzeki.
+W 1664 roku, cztery lata po wojnie ze Szwedami, znów przyjechali urzędnicy. Zapisali: „W tej wsi nie masz włok ani osiadłości [gburskiej](https://adamzorib.github.io/czarne/slownik.html#gbur)”. Byli tylko ogrodnicy na piasku. Kiedyś dziewiętnastu, teraz siedmiu. Dziewięciu następnych nic nie płaciło, „bo się dopiero z Pomorskiej powrocili”, czyli wrócili z Pomorza. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Najpewniej przeczekali wojnę po drugiej stronie rzeki.
 
 ![„Bo się dopiero z Pomorskiej powrocili”](assets/wies1664.webp)
 
-Opis wsi Landek w spisie dóbr królewskich. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Opis wsi Landek w spisie dóbr królewskich. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Ośmiu mieszkańców było rzemieślnikami. Trzej karczmarze na zmianę sprzedawali piwo z zamku w Człuchowie. A most dalej zarabiał: 16 florenów i 17 i pół grosza. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Ośmiu mieszkańców było rzemieślnikami. Trzej karczmarze na zmianę sprzedawali piwo z zamku w Człuchowie. A most dalej zarabiał: 16 florenów i 17 i pół grosza. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Dwa wieprze dla zamku
 
-Młynarz Ertman Szmet pokazał urzędnikom stary przywilej. Płacił czynsz, a do tego karmił dwa wieprze. Piłę przy młynie odbudowano dopiero po wojnie. Cięła belki dla zamku. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Młynarz Ertman Szmet pokazał urzędnikom stary przywilej. Płacił czynsz, a do tego karmił dwa wieprze. Piłę przy młynie odbudowano dopiero po wojnie. Cięła belki dla zamku. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![Młyn, dwa wieprze i piła](assets/mlyn1664.webp)
 
-Zapis o młynie na Szczyrze, tu nazwanej Cerą. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Zapis o młynie na Szczyrze, tu nazwanej Cerą. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Rozebrany kościół
 
-Mieszkańcy byli ewangelikami, ale wieś należała do katolickiego króla. W połowie XVII wieku drewniany kościół katolicki stał otwarty i pusty. Na początku XVIII wieku ewangelicy bez zgody władz postawili własny we dworze za rzeką. W 1721 roku musieli go rozebrać, a pastor wyjechał za granicę. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Potem chodzili na nabożeństwa na Pomorze, do Wallachsee albo Lumzow. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Mieszkańcy byli ewangelikami, ale wieś należała do katolickiego króla. W połowie XVII wieku drewniany kościół katolicki stał otwarty i pusty. Na początku XVIII wieku ewangelicy bez zgody władz postawili własny we dworze za rzeką. W 1721 roku musieli go rozebrać, a pastor wyjechał za granicę. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Potem chodzili na nabożeństwa na Pomorze, do Wallachsee albo Lumzow. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Drugi Lędyczek
 
-Za Debrzynką leżała osobna wieś z dworem: Adl. Landeck, Lędyczek Szlachecki, dawniej zwany też Downicą. Miała innego pana i inny powiat. Oba Lędyczki połączono dopiero po drugiej wojnie światowej. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Za Debrzynką leżała osobna wieś z dworem: Adl. Landeck, Lędyczek Szlachecki, dawniej zwany też Downicą. Miała innego pana i inny powiat. Oba Lędyczki połączono dopiero po drugiej wojnie światowej. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ## 1772–1871 · Miasteczko, które tkało sukno
 
 ### Od kiedy miasto?
 
-Dokumentu, który zrobił z Lędyczka miasto, nie znaleźliśmy. W 1657 roku pisano, że „podobno” jest tu miasteczko. [12](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) Siedem lat później królewski spis mówił o wsi. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1772 roku ziemie te zajęły Prusy. W 1775 roku urzędował już burmistrz, a w 1809 roku pierwszy magistrat i ośmiu deputowanych. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) W herbie było złote winogrono. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck)
+Dokumentu, który zrobił z Lędyczka miasto, nie znaleźliśmy. W 1657 roku pisano, że „podobno” jest tu miasteczko. [14](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) Siedem lat później królewski spis mówił o wsi. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1772 roku ziemie te zajęły Prusy. W 1775 roku urzędował już burmistrz, a w 1809 roku pierwszy magistrat i ośmiu deputowanych. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) W herbie było złote winogrono. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck)
 
 ### 1400 sztuk sukna
 
-W 1777 roku urzędnicy policzyli mieszkańców miast w tej części Prus. Lędyczek miał ich 446, najmniej ze wszystkich. [45](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755)
+W 1777 roku urzędnicy policzyli mieszkańców miast w tej części Prus. Lędyczek miał ich 446, najmniej ze wszystkich. Czterdziestu dwóch było mistrzami sukiennictwa. [49](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755) Tkał więc prawie każdy dom.
 
-W 1789 roku Landeck nazwano „małym, niepokaźnym” miasteczkiem, ale takim, które daje utrzymanie. Stało tu 60 lichych drewnianych domów, krytych słomą, gontem i deskami. Większość mieszkańców tkała sukno. W 1778 roku sukienników było czterdziestu pięciu. Robili 1400 sztuk rocznie i sprzedawali je kupcom w Chojnicach. Most miał 26 prętów, czyli prawie sto metrów. Dwie „landeckie karczmy” stały za nim, już na Pomorzu. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+W 1789 roku Landeck nazwano „małym, niepokaźnym” miasteczkiem, ale takim, które daje utrzymanie. Stało tu 60 lichych drewnianych domów, krytych słomą, gontem i deskami. Większość mieszkańców tkała sukno. W 1778 roku sukienników było czterdziestu pięciu. Robili 1400 sztuk rocznie i sprzedawali je kupcom w Chojnicach. Most miał 26 prętów, czyli prawie sto metrów. Dwie „landeckie karczmy” stały za nim, już na Pomorzu. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 ![Mały, niepokaźny, ale daje utrzymanie](assets/miasteczko1789.webp)
 
-Landeck w topografii Goldbecka. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+Landeck w topografii Goldbecka. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 ### Ci, którzy przywozili wełnę
 
-Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1724 roku. [26](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1773 roku Żydzi z Człuchowa, Lędyczka i Czarnego napisali do króla Prus z prośbą. Odmówił. [13](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) Zostali jednak, bo bez nich sukiennicy nie mieliby z czego tkać. [26](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1831 roku prawie co czwarty mieszkaniec był Żydem. [26](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
+Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1724 roku. [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1773 roku Żydzi z Człuchowa, Lędyczka i Czarnego napisali do króla Prus z prośbą. Odmówił. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) Zostali jednak, bo bez nich sukiennicy nie mieliby z czego tkać. [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1831 roku prawie co czwarty mieszkaniec był Żydem. [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
 
 ### Osiemnaście domów
 
-W kwietniu 1809 roku miasto spłonęło. Ocalało osiemnaście domów. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Spalił się też kościół. Rok później stał nowy, z drewnianych belek i gliny. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) W 1821 roku domów było już 59, prawie tyle co przed pożarem. [15](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316)
+W kwietniu 1809 roku miasto spłonęło. Ocalało osiemnaście domów. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Spalił się też kościół. Rok później stał nowy, z drewnianych belek i gliny. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) W 1821 roku domów było już 59, prawie tyle co przed pożarem. [17](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316)
 
 ### Budki ze słomy
 
-W 1831 roku nadeszła cholera. Wojsko pilnowało drogi od Człuchowa do Lędyczka. Żołnierze mieszkali w budkach ze słomy i desek. [16](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) W tym samym roku żołnierz przypadkiem postrzelił tutejszego karczmarza, Friedricha Nika. Karczmarz umarł. [17](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599)
+W 1831 roku nadeszła cholera. Wojsko obstawiło linię od Człuchowa do Lędyczka. Żołnierze mieszkali w budkach ze słomy albo z desek. [18](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) W tym samym roku żołnierz przypadkiem postrzelił tutejszego karczmarza, Friedricha Nika. Karczmarz umarł. [19](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599)
 
 ### Trzy dary
 
-Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpowo](https://adamzorib.github.io/sierpowo/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i Ostrza. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) W 1839 roku kościół wypiękniał. Rolnik Johann Hahlweg dał szklany żyrandol. Młynarz Johann Räther przyniósł zielony jedwab na ołtarz. Sukiennik Andreas Zöpke zza rzeki kupił żyrandol z mosiądzu, najdroższy, za 25 talarów. [24](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpowo](https://adamzorib.github.io/sierpowo/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i Ostrza. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) W 1839 roku kościół wypiękniał. Rolnik Johann Hahlweg dał szklany żyrandol. Młynarz Johann Räther przyniósł zielony jedwab na ołtarz. Sukiennik Andreas Zöpke zza rzeki kupił żyrandol z mosiądzu, najdroższy, za około 25 talarów. [28](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Rada wychodzi z sali
 
-9 kwietnia 1869 roku na posiedzenie rady nie przyszedł ani przewodniczący, ani jego zastępca. Burmistrz uznał, że poprowadzi je sam i sam napisze protokół. Jeden z radnych zaprotestował. Burmistrz kazał policjantowi go wyprowadzić. Policjant się wahał, więc burmistrz zagroził mu karą pięciu [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Wtedy wstali wszyscy radni i wyszli. Sprawa trafiła do sądu, a wiadomość do gazet w Poznaniu i Wrocławiu. [18](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
+9 kwietnia 1869 roku na posiedzenie rady nie przyszedł ani przewodniczący, ani jego zastępca. Burmistrz uznał, że poprowadzi je sam i sam napisze protokół. Jeden z radnych zaprotestował. Burmistrz kazał policjantowi go wyprowadzić. Policjant się wahał, więc burmistrz zagroził mu karą pięciu [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Wtedy wstali wszyscy radni i wyszli. Radny pozwał burmistrza, a wiadomość trafiła do gazet, także w Poznaniu. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
+
+![Rada wychodzi](assets/rada1869.webp)
+
+Notatka w „Posener Zeitung”. Ostatnie zdanie mówi, że radny pozwał burmistrza. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
 
 W 1864 roku miasto miało 1100 mieszkańców. To najwyższa liczba, jaką znamy. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
 
@@ -114,113 +124,129 @@ W 1864 roku miasto miało 1100 mieszkańców. To najwyższa liczba, jaką znam
 
 ### Bez kolei
 
-Sukno zaczęły robić fabryki, a pociągi omijały Lędyczek. Do stacji w Okonku było dziesięć kilometrów. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) Ludzie wyjeżdżali. W 1871 roku mieszkało tu 1050 osób, w 1910 roku już tylko 767. [32](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Gazeta nazwała Landeck najmniejszym miastem Prus Zachodnich. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481)
+Sukno zaczęły robić fabryki, a pociągi omijały Lędyczek. Do stacji w Okonku było dziesięć kilometrów. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) Ludzie wyjeżdżali. W 1871 roku mieszkało tu 1050 osób, w 1910 roku już tylko 767. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Gazeta nazwała Landeck najmniejszym miastem Prus Zachodnich. [22](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481)
 
 ![Dwa miasteczka, dwie rzeki, zbieg dróg](assets/mapa1874.webp)
 
-Landeck na północ od Debrzynki, Adl. Landeck na południe. [38](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Landeck na północ od Debrzynki, Adl. Landeck na południe. [42](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ### Trzy rzeki naraz
 
-Wiosną 1888 roku śnieg stopniał nagle. Szczyra, Debrzynka i Gwda wylały jednocześnie. Zalały Lędyczek i [Czarne](https://adamzorib.github.io/czarne/miasto/). Zawaliło się kilka domów. [19](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
+Wiosną 1888 roku śnieg stopniał nagle. Szczyra, Debrzynka i Gwda wylały i zalały Lędyczek. W [Czarnem](https://adamzorib.github.io/czarne/miasto/) wylała Czernica. W obu miastach zawaliło się kilka domów. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
 
 ### Kościół, którego pastor nie zobaczył
 
-Pastor Hartwich zbierał na nowy kościół przez lata. Zmarł w grudniu 1884 roku. Pięć miesięcy później położono kamień węgielny. Kościół poświęcono 29 września 1886 roku. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Pastor Hartwich zbierał na nowy kościół przez lata. Zmarł w grudniu 1884 roku. Pięć miesięcy później położono kamień węgielny. Kościół poświęcono 29 września 1886 roku. W wigilię wielkich świąt dzwoniono tu inaczej niż zwykle, rytmicznymi uderzeniami. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ![Kościół z 1886 roku](assets/kosciol.webp)
 
-Dziś katolicki, pod wezwaniem świętych Piotra i Pawła. Zdjęcie: Gdaniec, CC BY 3.0, Wikimedia Commons. [64](https://commons.wikimedia.org/wiki/File:L%C4%99dyczek_-_church_of_sts_Peter_and_Paul.jpg) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Dziś katolicki, pod wezwaniem świętych Piotra i Pawła. Zdjęcie: Gdaniec, CC BY 3.0, Wikimedia Commons. [71](https://commons.wikimedia.org/wiki/File:L%C4%99dyczek_-_church_of_sts_Peter_and_Paul.jpg) [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Bal i rachunek
 
-1 czerwca 1897 roku ulicami szedł uroczysty pochód. Żydzi przenosili się ze starego domu modlitwy do nowej synagogi. Kazanie powiedział rabin Grabowski z Chojnic. Potem był obiad, a wieczorem koncert i bal. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
+1 czerwca 1897 roku ulicami szedł uroczysty pochód. Żydzi przenosili się ze starego domu modlitwy do nowej synagogi. Kazanie powiedział rabin Grabowski z Chojnic. Potem był obiad, a wieczorem koncert i bal. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
 
-W listopadzie 1938 roku synagogę spalono. Następnego dnia naziści przynieśli gminie żydowskiej rachunek za benzynę, którą ją podpalili. W 1939 roku ostatni Żydzi musieli wyjechać. Co najmniej szesnaście osób urodzonych w Lędyczku zginęło w Zagładzie. [26](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) Za miastem został cmentarz z dziesięcioma nagrobkami. [3](https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_L%C4%99dyczku)
+![Pochód, kazanie, obiad i bal](assets/synagoga1897.webp)
+
+Notatka z 1 czerwca 1897 roku w gazecie „Der Gesellige”. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
+
+W listopadzie 1938 roku synagogę spalono. Następnego dnia naziści przynieśli gminie żydowskiej rachunek za benzynę, którą ją podpalili. W 1939 roku ostatni Żydzi musieli wyjechać. Co najmniej szesnaście osób urodzonych w Lędyczku zginęło w Zagładzie. [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) Wśród ofiar był Emil Kraft, urodzony tu w 1871 roku. Mieszkał w Wunstorfie koło Hanoweru i był tam członkiem władz miasta. Zginął w Auschwitz. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) Za miastem został cmentarz z dziesięcioma nagrobkami. [3](https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_L%C4%99dyczku)
 
 ### Syn farbiarza
 
-Richard Falck urodził się w Lędyczku 7 maja 1873 roku. Jego ojciec, Julius, miał farbiarnię. [26](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [63](https://de.wikipedia.org/wiki/Richard_Falck) Syn został profesorem i badał grzyby, zwłaszcza ten, który niszczy drewniane domy. Był Żydem. Studenci i koledzy bojkotowali go już w latach dwudziestych. W 1933 roku uciekł z Niemiec. Trzy lata później zaczął doradzać polskim lasom państwowym. W 1939 roku musiał uciekać i z Warszawy. Zmarł w Atlancie w Ameryce w 1955 roku. [63](https://de.wikipedia.org/wiki/Richard_Falck)
+Richard Falck urodził się w Lędyczku 7 maja 1873 roku. Jego ojciec, Julius, miał farbiarnię. [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [70](https://de.wikipedia.org/wiki/Richard_Falck) Syn został profesorem i badał grzyby, zwłaszcza ten, który niszczy drewniane domy. Był Żydem. Studenci i koledzy bojkotowali go już w latach dwudziestych. W 1933 roku uciekł z Niemiec. Trzy lata później zaczął doradzać polskim lasom państwowym. W 1939 roku musiał uciekać i z Warszawy. Zmarł w Atlancie w Ameryce w 1955 roku. [70](https://de.wikipedia.org/wiki/Richard_Falck)
 
 ### Król strzelców i piekarz
 
-W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł rycerza zdobył bednarz Oehring. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) We wrześniu 1898 roku piekarz Liesack szukał lokatora. Miał wolne mieszkanie, w którym przez wiele lat mieszkał lekarz. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268) W 1930 roku gazeta pisała już wprost: to „najmniejsza gmina miejska niemieckiego wschodu”. Wspominała też czasy, kiedy tkało tu sześćdziesięciu mistrzów. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
+W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł rycerza zdobył bednarz Oehring. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) We wrześniu 1898 roku piekarz Liesack szukał lokatora. Miał wolne mieszkanie, w którym przez wiele lat mieszkał lekarz. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268)
+
+### Pierwsza renta
+
+W lipcu 1910 roku 67-letni krawiec Schlaak czekał na rentę. Miał dostać osiem marek. Tego samego dnia spadł ze schodów z wiadrem i zmarł. [23](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_159_165286)
+
+### Trzy klasy
+
+W 1927 roku do szkoły chodziło 85 dzieci. Większość była ewangelicka. Troje było żydowskich, jedna dziewczynka była katoliczką, a jeden chłopiec nie miał wyznania. Uczyli się razem. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) W 1930 roku gazeta pisała już wprost: to „najmniejsza gmina miejska niemieckiego wschodu”. Wspominała też czasy, kiedy tkało tu sześćdziesięciu mistrzów. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
 
 ![„Landeck/Grenzmark. Ev. Kirche”](assets/pocztowka.webp)
 
-Ten sam kościół na przedwojennej albo wojennej pocztówce. Przed drzewami stoi kilka osób. Zbiory Biblioteki Narodowej, domena publiczna. [39](https://polona.pl/item-view/cb0e1aad-7f44-4e90-a333-2f2c1ce1b5a1)
+Ten sam kościół na przedwojennej albo wojennej pocztówce. Przed drzewami stoi kilka osób. Zbiory Biblioteki Narodowej, domena publiczna. [43](https://polona.pl/item-view/cb0e1aad-7f44-4e90-a333-2f2c1ce1b5a1)
 
 ### Zima 1945 roku
 
-31 stycznia kompania polskich zwiadowców wyszła w stronę szosy z Lędyczka do Jastrowia. Po kilku godzinach słychać było strzały. Nikt nie wrócił. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kościuszkowcy ruszyli potem na Podgaje i zdobyli je dopiero 3 lutego, po ciężkich walkach. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kiedy dokładnie zdobyto sam Lędyczek, nie jest pewne. Źródła podają 30 stycznia, 31 stycznia i 4 lutego. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65724) [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70207) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
+31 stycznia kompania polskich zwiadowców wyszła w stronę szosy z Lędyczka do Jastrowia. Po kilku godzinach słychać było strzały. Nikt nie wrócił. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kościuszkowcy ruszyli potem na Podgaje i zdobyli je dopiero 3 lutego, po ciężkich walkach. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kiedy dokładnie zdobyto sam Lędyczek, nie jest pewne. Źródła podają 30 stycznia, 31 stycznia i 4 lutego. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65724) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70207) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
 
 ## 1945–1973 · „Nie miasteczko, a miasto”
 
 ### Kilkaset osób
 
-29 czerwca 1946 roku dawny kościół ewangelicki poświęcono jako katolicki. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) „Wojna nie oszczędziła tego małego miasteczka”, pisano dwa lata później. Zostało „zaledwie kilkaset mieszkańców”. [46](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087958_254068) Miasto miało jednak dalej własną radę i własnego przewodniczącego.
+29 czerwca 1946 roku dawny kościół ewangelicki poświęcono jako katolicki. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) „Wojna nie oszczędziła tego małego miasteczka”, pisano dwa lata później. Zostało „zaledwie kilkaset mieszkańców”. [51](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087958_254068)
+
+Przyjeżdżali nowi, nie wszyscy z własnej woli. W 1947 roku w akcji „Wisła” wojsko wysiedliło Ukraińców i Łemków z południowego wschodu Polski. We wrześniu tego roku w Lędyczku mieszkało 99 rodzin polskich i 45 ukraińskich, prawie co trzecia. [72](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+Miasto miało jednak dalej własną radę i własnego przewodniczącego.
 
 ### 83 tysiące
 
-W 1957 roku ktoś to policzył. Lędyczek zarabiał rocznie 20 tysięcy złotych. Sam urząd miasta kosztował 83 tysiące. Gazeta spytała, czy nie lepiej przyłączyć go do Okonka. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71664) Nie przyłączono. Osiem lat później Lędyczek jako pierwsze miasto w województwie skończył głosowanie w wyborach. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
+W 1957 roku ktoś to policzył. Lędyczek zarabiał rocznie 20 tysięcy złotych. Sam urząd miasta kosztował 83 tysiące. Gazeta spytała, czy nie lepiej przyłączyć go do Okonka. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71664) Nie przyłączono. Osiem lat później Lędyczek jako pierwsze miasto w województwie skończył głosowanie w wyborach. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851)
 
 ### Kemping na cudzej ziemi
 
-W 1965 roku miasto postanowiło zarobić na tym, że jest najmniejsze. Kupiono dwadzieścia domków kempingowych. Wykopano studnię, przywieziono siatkę i dwieście betonowych słupków. Wtedy okazało się, że wzgórze nad Gwdą nie należy do miasta, tylko do Lasów Państwowych. Sprawa utknęła. Ludzie szeptali, że leśnicy boją się stracić ręce do pracy. Turysta mógł na razie iść tylko do prywatnej restauracji Ryszarda Kotońskiego. Nazywała się „Liliput”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900)
+W 1965 roku miasto postanowiło zarobić na tym, że jest najmniejsze. Kupiono dwadzieścia domków kempingowych. Wykopano studnię, przywieziono siatkę i dwieście betonowych słupków. Wtedy okazało się, że wzgórze nad Gwdą nie należy do miasta, tylko do Lasów Państwowych. Sprawa utknęła. Ludzie szeptali, że leśnicy boją się stracić ręce do pracy. Turysta mógł na razie iść tylko do prywatnej restauracji Ryszarda Kotońskiego. Nazywała się „Liliput”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) Kemping w końcu powstał. Pięć lat później stało tam dwanaście domków. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496)
 
-Dziennikarz radził, żeby sprzedawać nalepki na szyby: „Byłem w Lędyczku, najmniejszym mieście w Polsce”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) Na 1 kwietnia 1966 roku, na godzinę dwudziestą, telewizja zapowiedziała program „Dziś – Lędyczek”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
+Dziennikarz radził, żeby sprzedawać nalepki na szyby: „Byłem w Lędyczku, najmniejszym mieście w Polsce”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) Na 1 kwietnia 1966 roku, na godzinę dwudziestą, telewizja zapowiedziała program „Dziś – Lędyczek”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
 
 ### Halinka
 
 W 1966 roku ciężko zachorował Stanisław Stój, starszy już człowiek. Żona się nim opiekowała, aż sama osłabła. Nie było komu wyjść po pomoc. Skończyło się jedzenie, woda i opał. Podeszli do okna i zaczęli stukać w szybę. Ktoś podał wodę, ktoś przyniósł chleb i na tym koniec. Stukali dalej.
 
-Usłyszała ich Halinka Gajewska, czternastoletnia harcerka. Weszła i została. Sprzątała, gotowała, chodziła do sklepu. Pan Stanisław napisał o niej do komendy harcerzy w Złotowie. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211)
+Usłyszała ich Halinka Gajewska, czternastoletnia harcerka. Weszła i została. Sprzątała, gotowała, chodziła do sklepu. Pan Stanisław napisał o niej do komendy harcerzy w Złotowie. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211)
 
 ### Autobus na sylwestra
 
-W noc sylwestrową, gdy zaczynał się rok 1970, kilku podochoconych gości zabrało w Lędyczku autobus, jelcza z PKS. „Nie ujechali daleko”. Rano kierowca zgłosił kradzież, a autobus stał porzucony na drodze. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
+W noc sylwestrową, gdy zaczynał się rok 1970, kilku podochoconych gości zabrało w Lędyczku autobus, jelcza z PKS. „Nie ujechali daleko”. Rano kierowca zgłosił kradzież, a autobus stał porzucony na drodze. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
 
 ### Zegar, kołdry i pstrągi
 
-W czerwcu 1970 roku przyjechał reporter. „Nie miasteczko, a miasto”, poprawiali go mieszkańcy. Było ich 542. Rynku i ratusza nie było. Były za to plac Wolności, kawiarnia „Baja” z dobrymi lodami i betoniarnia dla piętnastu osób. Sporo osób szyło w domach kołdry na eksport. W miejscowym sklepie leżały inne, przywiezione z daleka. Zegar z wieży kościoła ktoś ukradł. Na ryby i na wakacje przyjeżdżali aktorzy, Gołas i Fijewski z rodziną. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496)
+W czerwcu 1970 roku przyjechał reporter. „Nie miasteczko, a miasto”, poprawiali go mieszkańcy. Było ich 542. Rynku i ratusza nie było. Dwie trzecie ludzi żyło tu z roli, podała gazeta kilka lat wcześniej. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66377) Były za to plac Wolności, kawiarnia „Baja” z dobrymi lodami i betoniarnia dla piętnastu osób. Sporo osób szyło w domach kołdry na eksport. W miejscowym sklepie leżały inne, przywiezione z daleka. Zegar z wieży kościoła ktoś ukradł. Na ryby i na wakacje przyjeżdżali aktorzy, Gołas i Fijewski z rodziną. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496)
 
 ### Osiemnaście osób
 
-W 1969 roku mieszkańcy odnowili pokoje, bo „Gromada” obiecała wczasowiczów. Nie przyjechał nikt. W 1971 roku spróbowali jeszcze raz, z Funduszem Wczasów Pracowniczych. Na pierwszy turnus przyjechało osiemnaście osób. Na drugi osiemdziesiąt trzy. Gospodynie witały ich gorącym mlekiem i pożyczały garnki. Poza nadleśnictwem nikt nie miał łazienki ani wodociągu, więc wczasowicz z Bytomia radził, żeby myć się w łaźni betoniarni. Goście chcieli wysłać kartki z najmniejszego miasta w Polsce. Nie było ani jednej. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061)
+W 1969 roku mieszkańcy odnowili pokoje, bo „Gromada” obiecała wczasowiczów. Nie przyjechał nikt. W 1971 roku spróbowali jeszcze raz, z Funduszem Wczasów Pracowniczych. Na pierwszy turnus przyjechało osiemnaście osób. Na drugi osiemdziesiąt trzy, na trzeci siedemdziesiąt osiem. Gospodynie witały ich gorącym mlekiem i pożyczały garnki. Poza nadleśnictwem nikt nie miał łazienki ani wodociągu, więc wczasowicz z Bytomia radził, żeby myć się w łaźni betoniarni. Goście chcieli wysłać kartki z najmniejszego miasta w Polsce. Nie było ani jednej. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061) Tego samego lata przyjechali młodzi ludzie z Warszawy. Ich spotkanie z miasteczkiem nazwano „Spotkanie liliputa z gigantem”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71073)
 
 ### Koniec miasta
 
-Już w lipcu 1946 roku powiatowa rada w Człuchowie radziła, żeby Lędyczek rządził się jak gmina wiejska. Miał za mało ludzi. Miastem jednak pozostał. [44](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+Już w lipcu 1946 roku powiatowa rada w Człuchowie radziła, żeby Lędyczek rządził się jak gmina wiejska. Miał za mało ludzi. Miastem jednak pozostał. [48](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
-W grudniu 1972 roku władze województwa poprosiły rząd, żeby odebrał Lędyczkowi prawa miejskie. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72268) 1 stycznia 1973 roku był już wsią w [gminie](https://adamzorib.github.io/czarne/slownik.html#gmina) Radawnica. [48](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
+W grudniu 1972 roku władze województwa poprosiły rząd, żeby odebrał Lędyczkowi prawa miejskie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72268) 1 stycznia 1973 roku był już wsią w [gminie](https://adamzorib.github.io/czarne/slownik.html#gmina) Radawnica. [53](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
 
 ## Od 1973 · Miejsce, w którym było miasto
 
 ### Wanda i Gacuś
 
-Na wzgórzu koło Okonka stoi trzydziestometrowa wieża. W 1973 roku był na niej posterunek nadleśnictwa Lędyczek. Lasu pilnowała Wanda Superson z pieskiem Gacusiem. Z góry widziała na dwadzieścia kilometrów, czasem nawet Szczecinek. Nauczyła się odróżniać dym pożaru od dymu parowozu. W dwa lata wypatrzyła dwa pożary. Oba szybko zgaszono. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72676)
+Na wzgórzu koło Okonka stoi trzydziestometrowa wieża. W 1973 roku był na niej posterunek nadleśnictwa Lędyczek. Lasu pilnowała Wanda Superson z pieskiem Gacusiem. Siedziała tam od ósmej do dwudziestej. Miała telefon, lornetkę i kierunkomierz. Z góry widziała na dwadzieścia kilometrów, czasem nawet Szczecinek. Nauczyła się odróżniać dym pożaru od dymu parowozu. Pracowała tam drugi rok i wypatrzyła dwa pożary. Oba szybko zgaszono. Lubiła deszcz, bo wtedy mogła odpocząć. Bała się burzy, bo wieża nie miała piorunochronu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72676)
 
-Jesienią tego samego roku bibliotekarka z Lędyczka, Zofia Lewandowska, dostała Złoty Krzyż Zasługi. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72786)
+Jesienią tego samego roku bibliotekarka z Lędyczka, Zofia Lewandowska, dostała Złoty Krzyż Zasługi. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72786)
 
 ### Nazwa wraca
 
-W 1974 roku utworzono parafię w Prusinowie. Kościół w Lędyczku był w niej tym drugim. Sześć lat później odwrócono kolejność i parafia nosi odtąd nazwę Lędyczek. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [23](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Od 1977 roku wieś należy do gminy Okonek, a od 1999 roku do województwa wielkopolskiego. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
+W 1974 roku utworzono parafię w Prusinowie. Kościół w Lędyczku był w niej tym drugim. Sześć lat później odwrócono kolejność i parafia nosi odtąd nazwę Lędyczek. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Od 1977 roku wieś należy do gminy Okonek, a od 1999 roku do województwa wielkopolskiego. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
 
 ![Ulica najmniejszego miasta](assets/ulica2016.webp)
 
-Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [40](https://commons.wikimedia.org/wiki/Category:L%C4%99dyczek)
+Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [44](https://commons.wikimedia.org/wiki/Category:L%C4%99dyczek)
 
 ### Wykrywacz metalu
 
-W 2004 roku burmistrz Debrzna szukał w lasach pod Lędyczkiem śladów wojny. Chodził z wykrywaczem metalu, a za nim szedł dziennikarz. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+W 2004 roku burmistrz Debrzna szukał pod Lędyczkiem skarbów. Chodził z wykrywaczem metalu, a za nim szedł dziennikarz. W lesie ktoś był przed nimi. Nad Gwdą, gdzie pod koniec wojny wysadzono most, wykrywacz zapiszczał. Wykopali pustą tubkę po paście do zębów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
 
 ### Dziś
 
-Przy spisie w 2021 roku mieszkało tu 427 osób. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) To mniej więcej tyle, ile w 1783 roku, w czasach sukienników. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) Miasta już nie ma. Został most, rzeki i miejsce, w którym schodziły się trzy granice.
+Przy spisie w 2021 roku mieszkało tu 427 osób. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) To mniej więcej tyle, ile w 1783 roku, w czasach sukienników. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) Miasta już nie ma. Został most, rzeki i miejsce, w którym schodziły się trzy granice.
 
 ![Most na Gwdzie](assets/most2009.webp)
 
-Nowy most w tym samym miejscu, w którym zbierano cło. Zdjęcie: geo573, CC BY 3.0, Wikimedia Commons. [40](https://commons.wikimedia.org/wiki/Category:L%C4%99dyczek)
+Dzisiejszy most. Na jego poprzedniku zbierano cło już w 1447 roku. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Zdjęcie: geo573, CC BY 3.0, Wikimedia Commons. [44](https://commons.wikimedia.org/wiki/Category:L%C4%99dyczek)
 
 ## Kalendarium
 
@@ -230,75 +256,81 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VII 1378** — Sybold Lewe pilnuje zamku. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**5 I 1447** — Rycerz von Melen dostaje zamek na całe życie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**5 I 1447** — Seiffridt von Melen dostaje zamek na całe życie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **ok. 20 III 1455** — Komtur z Człuchowa pali Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
-**1565** — Trzy granice schodzą się przy wsi. [31](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953)
+**11 XI 1553** — Martin Betke może postawić młyn. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**1570** — Dziewiętnastu ogrodników i tartak. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
+**1565** — Trzy granice schodzą się przy wsi. [35](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953)
 
-**1664** — Dziewięć rodzin wraca z Pomorza. [10](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+**1570** — Dziewiętnastu ogrodników i tartak. [11](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up)
 
-**1721** — Ewangelicy muszą rozebrać swój kościół. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+**1664** — Dziewięć rodzin wraca z Pomorza. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-**5 V 1773** — Żydzi z trzech miasteczek piszą do króla. [13](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453)
+**1721** — Ewangelicy muszą rozebrać swój kościół. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-**1775** — Pierwszy znany burmistrz. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+**5 V 1773** — Żydzi z trzech miasteczek piszą do króla. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453)
 
-**1777** — 446 mieszkańców, najmniej z badanych miast. [45](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755)
+**1775** — Pierwszy znany burmistrz. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
-**1789** — 1400 sztuk sukna rocznie. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+**1777** — 446 mieszkańców, najmniej z badanych miast. [49](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755)
+
+**1789** — 1400 sztuk sukna rocznie. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 **IV 1809** — Pożar, ocalało 18 domów. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck)
 
-**18 I 1827** — Powstaje parafia ewangelicka. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+**18 I 1827** — Powstaje parafia ewangelicka. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-**1831** — Wojsko pilnuje drogi przed cholerą. [16](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416)
+**1831** — Wojsko strzeże linii przed cholerą. [18](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416)
 
-**X 1839** — Dwa żyrandole i zielony jedwab. [24](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
+**X 1839** — Dwa żyrandole i zielony jedwab. [28](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
 
-**9 IV 1869** — Rada wychodzi z sali. [18](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
+**9 IV 1869** — Rada wychodzi z sali. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
 
-**7 V 1873** — Rodzi się Richard Falck, badacz grzybów. [63](https://de.wikipedia.org/wiki/Richard_Falck)
+**7 V 1873** — Rodzi się Richard Falck, badacz grzybów. [70](https://de.wikipedia.org/wiki/Richard_Falck)
 
-**29 IX 1886** — Poświęcenie nowego kościoła. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+**29 IX 1886** — Poświęcenie nowego kościoła. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-**III 1888** — Wylewają trzy rzeki. [19](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
+**III 1888** — Wylewają trzy rzeki. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
 
-**16 VI 1895** — Rolnik Holländer zostaje królem strzelców. [27](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384)
+**16 VI 1895** — Rolnik Holländer zostaje królem strzelców. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384)
 
-**1 VI 1897** — Otwarcie nowej synagogi. [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
+**1 VI 1897** — Otwarcie nowej synagogi. [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
 
-**XII 1910** — Najmniejsze miasto Prus Zachodnich. [20](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481)
+**XII 1910** — Najmniejsze miasto Prus Zachodnich. [22](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481)
 
-**XI 1938** — Naziści palą synagogę. [26](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
+**1 V 1927** — Trzy klasy i 85 dzieci. [24](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
-**31 I 1945** — Kompania zwiadowców nie wraca. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763)
+**XI 1938** — Naziści palą synagogę. [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
 
-**29 VI 1946** — Kościół poświęcono jako katolicki. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+**31 I 1945** — Kompania zwiadowców nie wraca. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763)
 
-**1953** — Miasto przechodzi z powiatu człuchowskiego do złotowskiego. [47](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19530410194)
+**29 VI 1946** — Kościół poświęcono jako katolicki. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-**8 VII 1946** — Rada powiatu radzi, żeby miasto stało się wsią. [44](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+**8 VII 1946** — Rada powiatu radzi, żeby miasto stało się wsią. [48](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
-**1 IV 1957** — Gazeta liczy, ile kosztuje urząd miasta. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71664)
+**14 IX 1947** — 99 rodzin polskich i 45 ukraińskich. [72](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**VIII 1965** — Kemping na cudzej ziemi. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900)
+**1953** — Miasto przechodzi z powiatu człuchowskiego do złotowskiego. [52](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19530410194)
 
-**1 IV 1966** — Program w telewizji. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
+**1 IV 1957** — Gazeta liczy, ile kosztuje urząd miasta. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71664)
 
-**VIII 1966** — Gazeta pisze o Halince. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211)
+**VIII 1965** — Kemping na cudzej ziemi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900)
 
-**1 I 1970** — Porzucony autobus. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
+**1 IV 1966** — Program w telewizji. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
 
-**lato 1971** — Pierwsi wczasowicze z Funduszu Wczasów. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061)
+**VIII 1966** — Gazeta pisze o Halince. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211)
 
-**1 I 1973** — Lędyczek przestaje być miastem. [48](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327)
+**1 I 1970** — Porzucony autobus. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
 
-**V 1973** — Wanda Superson i Gacuś pilnują lasu. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72676)
+**lato 1971** — Pierwsi wczasowicze z Funduszu Wczasów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061)
 
-**13 IX 1980** — Parafia nosi nazwę Lędyczek. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+**1 I 1973** — Lędyczek przestaje być miastem. [53](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327)
+
+**V 1973** — Wanda Superson i Gacuś pilnują lasu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72676)
+
+**13 IX 1980** — Parafia nosi nazwę Lędyczek. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ## Liczby, nazwy, osoby
 
@@ -308,23 +340,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1783 | 400 | W tym 10 katolików i 24 Żydów. 60 domów. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) |
-| 1821 | 568 | 59 domów. [15](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316) |
+| 1783 | 400 | W tym 10 katolików i 24 Żydów. 60 domów. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) |
+| 1821 | 568 | 59 domów. [17](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316) |
 | 1831 | 609 | W tym 143 Żydów. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
 | 1864 | 1100 | Najwyższa liczba, jaką znamy. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
-| 1871 | 1050 | 124 domy. 829 ewangelików, 39 katolików, 182 Żydów. [32](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
-| 1885 | 980 | 121 domów. 761 ewangelików, 42 katolików, 177 Żydów. [33](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=173) |
-| 1895 | 938 | 118 domów. 756 ewangelików, 36 katolików, 5 innych chrześcijan, 141 Żydów. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
-| 1905 | 809 | 118 domów. 667 ewangelików, 43 katolików, 6 innych chrześcijan, 93 Żydów. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
-| 1910 | 767 | 116 domów. 666 ewangelików, 34 katolików, 62 Żydów. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
+| 1871 | 1050 | 124 domy. 829 ewangelików, 39 katolików, 182 Żydów. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1885 | 980 | 121 domów. 761 ewangelików, 42 katolików, 177 Żydów. [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=173) |
+| 1895 | 938 | 118 domów. 756 ewangelików, 36 katolików, 5 innych chrześcijan, 141 Żydów. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
+| 1905 | 809 | 118 domów. 667 ewangelików, 43 katolików, 6 innych chrześcijan, 93 Żydów. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 767 | 116 domów. 666 ewangelików, 34 katolików, 62 Żydów. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
 | 1925 | 874 | 766 ewangelików, 40 katolików, 61 Żydów. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
 | 1939 | 1010 | Ostatni spis przed wojną. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
-| 1967 | 532 | Stali mieszkańcy najmniejszego miasta w Polsce. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) |
-| 1970 | 542 | Liczba z reportażu. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496) |
+| 1967 | 532 | Stali mieszkańcy najmniejszego miasta w Polsce. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) |
+| 1970 | 542 | Liczba z reportażu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496) |
 | 2008 | 526 | Wieś. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) |
 | 2021 | 427 | Wieś, spis powszechny. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) |
 
 ### Imiona i nazwiska
+
+**Martin Betke** — młynarz w 1553 roku
+
+**Emil Kraft** — urodzony w Lędyczku w 1871 roku, zginął w Auschwitz
+
+**Schlaak** — krawiec, zmarł w 1910 roku
 
 **Clawko Kaszuba** — młynarz w 1350 roku
 
@@ -364,9 +402,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Landeck, Kreis Schlochau* albo *Landeck in Westpreußen*. Uważaj na pomyłki. Lądek-Zdrój na Śląsku też nazywał się Landeck. Osobną wsią był Adl. Landeck za rzeką, w powiecie złotowskim, po niemiecku Kreis Flatow.
 
-Ewangelicy mieli tu własną parafię, a w miasteczku był też urząd stanu cywilnego. Katolicy należeli w 1910 roku do [Uniechowa](https://adamzorib.github.io/uniechow/), po niemiecku Heinrichswalde. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelickie księgi chrztów, ślubów i zgonów zaczynały się w 1798 roku. Tak podaje spis z 1908 roku. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Ewangelicy mieli tu własną parafię, a w miasteczku był też urząd stanu cywilnego. Katolicy należeli w 1910 roku do [Uniechowa](https://adamzorib.github.io/uniechow/), po niemiecku Heinrichswalde. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelickie księgi chrztów, ślubów i zgonów zaczynały się w 1798 roku. Tak podaje spis z 1908 roku. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [73](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -378,39 +416,39 @@ Dotknij punktu na mapie, aby poznać jego związek z Lędyczkiem. Możesz prze�
 
 ### Lędyczek (Landeck)
 
-Miasteczko na języku ziemi między Gwdą i Debrzynką. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
+Miasteczko na języku ziemi między Gwdą i Debrzynką. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
 
 ### Lędyczek Szlachecki (Adl. Landeck)
 
-Osobna wieś za rzeką, w powiecie złotowskim. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Osobna wieś za rzeką, w powiecie złotowskim. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Młyn (Landeckermühle)
 
-Młyn nad Szczyrą. W okolicy stał już młyn Clawka Kaszuby. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Młyn nad Szczyrą. W okolicy stał już młyn Clawka Kaszuby. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Okonek (Ratzebuhr)
 
-Najbliższa stacja kolejowa. Od 1977 roku siedziba gminy. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
+Najbliższa stacja kolejowa. Od 1977 roku siedziba gminy. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
 
 ### Ostrza (Wusters)
 
-Wieś należała do parafii w Lędyczku. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Wieś należała do parafii w Lędyczku. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Krzemieniewo (Krummensee)
 
-Należało do parafii w Lędyczku. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Ma [własną kronikę](https://adamzorib.github.io/krzemieniewo/).
+Należało do parafii w Lędyczku. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Ma [własną kronikę](https://adamzorib.github.io/krzemieniewo/).
 
 ### Sierpowo (Breitenfelde)
 
-Do 1827 roku mieszkał tam pastor. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Ma [własną kronikę](https://adamzorib.github.io/sierpowo/).
+Do 1827 roku mieszkał tam pastor. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Ma [własną kronikę](https://adamzorib.github.io/sierpowo/).
 
 ### Cierznie (Peterswalde)
 
-Sąsiad przy tej samej szosie, w stronę Człuchowa. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
+Sąsiad przy tej samej szosie, w stronę Człuchowa. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
 
 ### Prusinowo (Prützenwalde)
 
-W 1900 roku goście z budowy tamtejszego kościoła bawili się w hotelu Nitz w Lędyczku. [28](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
+W 1900 roku goście z budowy tamtejszego kościoła bawili się w hotelu Nitz w Lędyczku. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240)
 
 **Kroniki okolicy** [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -420,23 +458,23 @@ Mapa z lat trzydziestych. Zaczynamy po pomorskiej stronie Gwdy i przechodzimy 
 
 ### Pomorska strona (Pomm. Eckstein)
 
-Nazwa z mapy znaczy: pomorski kamień narożny. W 1789 roku stały za mostem dwie karczmy. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+Nazwa z mapy znaczy: pomorski kamień narożny. W 1789 roku stały za mostem dwie karczmy. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 ### Most na Gwdzie (Brücke)
 
-Tu już w 1447 roku zbierano cło. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Na dawnym moście już w 1447 roku zbierano cło. Drogę i most przełożono w XIX wieku. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck)
 
 ### Kościół (Kirche)
 
-Poświęcony w 1886 roku. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Poświęcony w 1886 roku. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Folusz (Walkmühle)
 
-Młyn, w którym zagęszczano sukno. Pamiątka po sukiennikach. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
+Młyn, w którym zagęszczano sukno. Pamiątka po sukiennikach. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
 
 ### Młyn landecki (Landeckermühle)
 
-W 1839 roku młynarz Räther dał kościołowi zielony jedwab. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [24](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
+W 1839 roku młynarz Räther dał kościołowi zielony jedwab. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [28](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
 
 ### Cmentarz żydowski (Jüdischer Friedhof)
 
@@ -444,27 +482,27 @@ Zostało dziesięć nagrobków z piaskowca. [3](https://pl.wikipedia.org/wiki/C
 
 ### Tartak parowy (S.W.)
 
-Skrót S.W. to „Sägewerk”, tartak. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
+Skrót S.W. to „Sägewerk”, tartak. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/)
 
 ### Ujście Debrzynki (Dobrinka)
 
-Tu Debrzynka wpada do Gwdy. Kiedyś schodziły się przy tym miejscu trzy granice. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [31](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953)
+Tu Debrzynka wpada do Gwdy. Kiedyś schodziły się przy tym miejscu trzy granice. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [35](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953)
 
 ### Lędyczek Szlachecki (Adl. Landeck)
 
-Za rzeką zaczynał się inny powiat. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Za rzeką zaczynał się inny powiat. [69](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ## Landeck in Westpreußen
 
-Landeck, heute Lędyczek, liegt an der Mündung der Dobrinka in die Küddow. Hier trafen sich drei Grenzen. [31](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) 1447 gab der Hochmeister Schloss, Dorf und Brückenzoll dem Ritter Seiffridt von Melen auf Lebenszeit. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1455 brannte der Ort nieder. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
+Landeck, heute Lędyczek, liegt an der Mündung der Dobrinka in die Küddow. Hier trafen sich drei Grenzen. [35](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) 1447 gab der Hochmeister Schloss, Dorf und Brückenzoll dem Seiffridt von Melen auf Lebenszeit. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1455 brannte der Ort nieder. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
-1778 arbeiteten hier 45 Tuchmacher. 1809 überstanden nur 18 Häuser einen Brand. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Die evangelische Kirche wurde 1886 geweiht, die neue Synagoge 1897. Sie wurde im November 1938 zerstört. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [25](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500) [26](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
+1778 arbeiteten hier 45 Tuchmacher. 1809 überstanden nur 18 Häuser einen Brand. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Die evangelische Kirche wurde 1886 geweiht, die neue Synagoge 1897. Sie wurde im November 1938 zerstört. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500) [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
 
-Nach 1945 galt Lędyczek als kleinste Stadt Polens. Am 1. Januar 1973 verlor es das Stadtrecht. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) [48](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327)
+Nach 1945 galt Lędyczek als kleinste Stadt Polens. Am 1. Januar 1973 verlor es das Stadtrecht. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) [53](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327)
 
-Einwohner: 400 im Jahr 1783, 1050 im Jahr 1871, 767 im Jahr 1910, 1010 im Jahr 1939. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [32](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
+Einwohner: 400 im Jahr 1783, 1050 im Jahr 1871, 767 im Jahr 1910, 1010 im Jahr 1939. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
 
-Zur Familienforschung: 1910 evangelisches Kirchspiel und Standesamt Landeck, katholisches Kirchspiel Heinrichswalde. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
+Zur Familienforschung: 1910 evangelisches Kirchspiel und Standesamt Landeck, katholisches Kirchspiel Heinrichswalde. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up)
 
 ## Źródła i opracowania
 
@@ -494,175 +532,199 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 8. [Danzig im 13jährigen Kriege von 1454–1466, Zeitschrift des Westpreußischen Geschichtsvereins 29 (1891)](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) · DE  
    Około 20 III 1455 komtur człuchowski z 400 ludźmi atakuje Debrzno, wzywa Czarne do poddania i pali „den Flecken Landeck”. — Tekst rozpoznany maszynowo · XII 2026
 
-9. [Rejestr poborowy 1570 r., wyd. I. T. Baranowski, 1911](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) · ŁAC  
+9. [P. Panske, Documenta Capitaneatus Slochoviensis, Toruń 1935, nr 8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 9 (obraz 31): 25 XI 1521 przywilej młynarza z Pietrzykowa Clauscha Golnika; mieszkańcy wsi Landek mają u niego mleć. — Tekst rozpoznany maszynowo · XII 2026
+
+10. [P. Panske, Documenta Capitaneatus Slochoviensis, Toruń 1935, uwaga po nr 20 i nr 33](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 29 (obraz 51): 11 XI 1553 Stanisław Latalski pozwala Martinowi Betke postawić młyn zbożowy pod Landeck. — Tekst rozpoznany maszynowo · XII 2026
+
+11. [Rejestr poborowy 1570 r., wyd. I. T. Baranowski, 1911](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n238/mode/1up) · ŁAC  
    S. 219–220: wieś z kościołem, 19 ogrodników, dwie karczmy dziedziczne, koło młyńskie i tartak; płaci podstarości Andrzej Obieszierski. — Odczyt ze skanu · XII 2026
 
-10. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+12. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 165–166 (obrazy 183–184): wieś Landek, ogrodnicy, ośmiu rzemieślników, trzech karczmarzy, cło mostowe, kaplica. — Odczyt ze skanu · XII 2026
 
-11. [Opis królewszczyzn 1664, młyny i barcie starostwa człuchowskiego](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+13. [Opis królewszczyzn 1664, młyny i barcie starostwa człuchowskiego](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 173–174 (obrazy 191–192): barć landecka oddaje 8 pokowów miodu; młyn Landecki na rzece Szczyrze, dwa kamienie, młynarz Ertman Szmet, tartak odbudowany po wojnie. — Odczyt ze skanu · XII 2026
 
-12. [M. Zeiller, Anderte Beschreibung deß Königreichs Polen, 1657](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) · DE  
+14. [M. Zeiller, Anderte Beschreibung deß Königreichs Polen, 1657](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) · DE  
    „Landeck / in Pomerellen / und der Gegend Schlochau / so auch ein Stättlein seyn solle”. — Tekst rozpoznany maszynowo · XII 2026
 
-13. [Zwischen polnischer Ständegesellschaft und preußischem Obrigkeitsstaat, 1995](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) · DE  
+15. [Zwischen polnischer Ständegesellschaft und preußischem Obrigkeitsstaat, 1995](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) · DE  
    S. 406: pismo deputowanych Żydów z Człuchowa, Landeck i Hammersteinu do Fryderyka II z 5 V 1773 r. — Tekst rozpoznany maszynowo · XII 2026
 
-14. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) · DE  
+16. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) · DE  
    S. 75, nr 8: opis miasteczka: most, 60 domów, 400 mieszkańców w 1783 r., sukiennicy, kościoły, synagoga, burmistrz 1775, wykopaliska na grodzisku. — Odczyt ze skanu · XII 2026
 
-15. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 5, 1823](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316) · DE  
+17. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 5, 1823](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316) · DE  
    S. 312–315: podatek, budynki i ludność miast: w 1821 r. 59 domów, 568 mieszkańców. — Odczyt ze skanu · XII 2026
 
-16. [Geschichte des Königlich Preußischen Zweiten Infanterie-Regiments, 1843](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) · DE  
+18. [Geschichte des Königlich Preußischen Zweiten Infanterie-Regiments, 1843](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) · DE  
    S. 380: 1831 r., kordon przeciw cholerze na linii od Człuchowa do Landeck; budki ze słomy i desek, 180 chorych żołnierzy w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
-17. [Preußische Provinzial-Blätter 6 (1831)](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599) · DE  
+19. [Preußische Provinzial-Blätter 6 (1831)](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599) · DE  
    S. 571: karczmarz Friedrich Nik (Nitz) z Landeck przypadkiem postrzelony przez żołnierza 2 pułku piechoty, zmarł. — Tekst rozpoznany maszynowo · XII 2026
 
-18. [Posener Zeitung nr 96 z 27 IV 1869](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096) · DE  
+20. [Posener Zeitung nr 96 z 27 IV 1869](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096) · DE  
    Awantura na posiedzeniu rady miejskiej w Landeck 9 IV 1869: burmistrz każe policjantowi wyprowadzić radnego, cała rada wychodzi. — Odczyt ze skanu · XII 2026
 
-19. [Anlagen zu den Verhandlungen des Hauses der Abgeordneten 1888](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273) · DE  
+21. [Anlagen zu den Verhandlungen des Hauses der Abgeordneten 1888](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273) · DE  
    Powódź po odwilży od 24 III 1888: Landeck i Hammerstein zalane, kilka domów się zawaliło. — Tekst rozpoznany maszynowo · XII 2026
 
-20. [Die Presse nr 300 z XII 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481) · DE  
+22. [Die Presse nr 300 z XII 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481) · DE  
    Wynik spisu: najmniejsze miasto Prus Zachodnich ma 768 mieszkańców z wybudowaniami, sama zabudowa miejska 338. — Tekst rozpoznany maszynowo · XII 2026
 
-21. [Ostland nr 15 z 11 IV 1930](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) · DE  
+23. [Die Presse nr 159 z VII 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_159_165286) · DE  
+   Śmierć 67-letniego krawca Schlaaka w dniu wypłaty renty (8 marek). — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) · DE  
+   S. 74, nr 234: Landeck, szkoła ewangelicka, 3 klasy, 85 dzieci, w tym troje żydowskich, 2 nauczycieli. — Odczyt ze skanu · XII 2026
+
+25. [Ostland nr 15 z 11 IV 1930](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739) · DE  
    „Die kleinste Stadtgemeinde des deutschen Ostens”: 785 mieszkańców, wspomnienie sześćdziesięciu mistrzów sukienniczych, 10 km do dworca w Okonku. — Tekst rozpoznany maszynowo · XII 2026
 
-22. [Atlas dziedzictwa poewangelickiego, hasło „Lędyczek”](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) · PL  
+26. [Atlas dziedzictwa poewangelickiego, hasło „Lędyczek”](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) · PL  
    Dzieje kościołów i parafii, wykaz pastorów, dzwony, szkoła, spis źródeł (Harnoch 1890, Rhesa 1834, Słownik geograficzny, wizytacja 1652–1653, akta z 1945 i 1948 r.). — Opracowanie wtórne · odczyt XII 2026
 
-23. [Koszalińsko-Kołobrzeskie Wiadomości Diecezjalne 1974 i 1980 oraz strona diecezji, za atlasem poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) · PL  
+27. [Koszalińsko-Kołobrzeskie Wiadomości Diecezjalne 1974 i 1980 oraz strona diecezji, za atlasem poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) · PL  
    Poświęcenie kościoła 29 VI 1946, parafia Prusinowo 25 I 1974, zmiana nazwy na Lędyczek 13 IX 1980. — Opracowanie wtórne · odczyt XII 2026
 
-24. [Amtsblatt der Königlichen Regierung zu Marienwerder 1839, nr 42](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) · DE  
+28. [Amtsblatt der Königlichen Regierung zu Marienwerder 1839, nr 42](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) · DE  
    S. 303–304: trzy dary dla kościoła w Landeck: szklany żyrandol, zielone jedwabne nakrycie ołtarza, mosiężny żyrandol. — Tekst rozpoznany maszynowo · XII 2026
 
-25. [Der Gesellige nr 129 z 4 VI 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500) · DE  
+29. [Der Gesellige nr 129 z 4 VI 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500) · DE  
    Poświęcenie nowej synagogi w Landeck 1 VI 1897: pochód, kazanie rabina dr. Grabowskiego z Chojnic, obiad, koncert i bal. — Odczyt ze skanu · XII 2026
 
-26. [Aus der Geschichte der jüdischen Gemeinden im deutschen Sprachraum: Landeck (Westpreußen)](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) · DE  
+30. [Aus der Geschichte der jüdischen Gemeinden im deutschen Sprachraum: Landeck (Westpreußen)](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) · DE  
    Dzieje gminy żydowskiej od 1724 r., liczby, synagoga, listopad 1938, ofiary. — Opracowanie wtórne · odczyt XII 2026
 
-27. [Der Gesellige nr 141 z 19 VI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) · DE  
+31. [Der Gesellige nr 141 z 19 VI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) · DE  
    Święto strzeleckie w Landeck 16 VI 1895: król Holländer, rycerz bednarz Oehring. — Tekst rozpoznany maszynowo · XII 2026
 
-28. [Der Gesellige nr 133 z 10 VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240) · DE  
+32. [Der Gesellige nr 133 z 10 VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240) · DE  
    Kamień węgielny kościoła w Prützenwalde (Prusinowo) 7 VI 1900; uczta w hotelu Nitz w Landeck do dziesiątej wieczorem. — Tekst rozpoznany maszynowo · XII 2026
 
-29. [Der Gesellige nr 208 z IX 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268) · DE  
+33. [Der Gesellige nr 208 z IX 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268) · DE  
    Piekarz Karl Liesack z Landeck wynajmuje mieszkanie, w którym przez wiele lat mieszkał lekarz. — Tekst rozpoznany maszynowo · XII 2026
 
-30. [Amtlicher Bericht über die Verwaltung der Westpreußischen Provinzial-Museen](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) · DE  
+34. [Amtlicher Bericht über die Verwaltung der Westpreußischen Provinzial-Museen](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) · DE  
    S. 24: groby na polu Augusta Zilma w Landeck; nauczyciel Templin daruje dwie urny twarzowe. — Tekst rozpoznany maszynowo · XII 2026
 
-31. [L. Stoltmann, Baszta nr 11 (2011), za: Lustracja województwa pomorskiego 1565, wyd. S. Hoszowski, Gdańsk 1961](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) · PL  
+35. [L. Stoltmann, Baszta nr 11 (2011), za: Lustracja województwa pomorskiego 1565, wyd. S. Hoszowski, Gdańsk 1961](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) · PL  
    Cytat z lustracji: wieś Lędyczek na granicach kaszubskich, u której schodzą się granice Krajny, Człuchowa i Pomorza. — Tekst rozpoznany maszynowo · XII 2026
 
-32. [Die Gemeinden und Gutsbezirke der Provinz Preussen (spis z 1 XII 1871), 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+36. [Die Gemeinden und Gutsbezirke der Provinz Preussen (spis z 1 XII 1871), 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    Miasto Landeck: 1050 mieszkańców, w 1867 r. 1065; wyznania, domy, gospodarstwa domowe. — Odczyt ze skanu · XII 2026
 
-33. [Gemeindelexikon für die Provinz Westpreussen (spis z 1 XII 1885), 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=173) · DE  
+37. [Gemeindelexikon für die Provinz Westpreussen (spis z 1 XII 1885), 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=173) · DE  
    S. 158–159, poz. 3: 980 mieszkańców, 121 domów, 1040 ha. — Odczyt ze skanu · XII 2026
 
-34. [Gemeindelexikon für die Provinz Westpreussen (spis z 2 XII 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) · DE  
+38. [Gemeindelexikon für die Provinz Westpreussen (spis z 2 XII 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) · DE  
    938 mieszkańców, 118 domów; w tym Walkmühle: jeden dom, sześć osób. — Odczyt ze skanu · XII 2026
 
-35. [Gemeindelexikon für das Königreich Preußen, z. 2 (spis z 1 XII 1905), 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+39. [Gemeindelexikon für das Königreich Preußen, z. 2 (spis z 1 XII 1905), 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
    S. 110–111, poz. 3: 809 mieszkańców, 118 domów, 902,4 ha. — Odczyt ze skanu · XII 2026
 
-36. [Gemeindelexikon na podstawie spisu z 1 XII 1910, rejencja kwidzyńska, 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
+40. [Gemeindelexikon na podstawie spisu z 1 XII 1910, rejencja kwidzyńska, 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
    S. 52: 767 mieszkańców, 116 domów, 880,5 ha. — Odczyt ze skanu · XII 2026
 
-37. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+41. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1:150 000 z pomiarów 1796–1802: Landeck, karczma za mostem („Krug”), młyn landecki i tartak, Adel. Landeck. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
 
-38. [Karte des Deutschen Reiches 1:100 000, arkusz 160 Friedland i. Westpr., Biblioteka Narodowa, sygn. ZZK S-4 547](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
+42. [Karte des Deutschen Reiches 1:100 000, arkusz 160 Friedland i. Westpr., Biblioteka Narodowa, sygn. ZZK S-4 547](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
    Pomiar z 1874 r. z późniejszymi uzupełnieniami, druk bez daty: LANDECK u zbiegu szos, dwa młyny, Adl. Landeck za Dobrinką, wysokość 106 m. — Odczyt ze skanu · XII 2026
 
-39. [Pocztówka „Landeck/Grenzmark. Ev. Kirche”, Biblioteka Narodowa, sygn. DŻS XII 8b/p.9/37](https://polona.pl/item-view/cb0e1aad-7f44-4e90-a333-2f2c1ce1b5a1) · DE  
+43. [Pocztówka „Landeck/Grenzmark. Ev. Kirche”, Biblioteka Narodowa, sygn. DŻS XII 8b/p.9/37](https://polona.pl/item-view/cb0e1aad-7f44-4e90-a333-2f2c1ce1b5a1) · DE  
    Kościół od strony placu, zegar na wieży; datowanie biblioteki 1939–1945, wydawca nieznany, domena publiczna. — Odczyt ze skanu · XII 2026
 
-40. [Wikimedia Commons, kategoria „Lędyczek”](https://commons.wikimedia.org/wiki/Category:L%C4%99dyczek) · PL  
+44. [Wikimedia Commons, kategoria „Lędyczek”](https://commons.wikimedia.org/wiki/Category:L%C4%99dyczek) · PL  
    Zdjęcia użytkownika MOs810 z 7 III 2016 (CC BY-SA 4.0) i geo573 z 31 VIII 2009 (CC BY 3.0). — Sprawdzono ze źródłem · XII 2026
 
-41. [Głos Koszaliński nr 16 (3842), styczeń 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65724) · PL  
+45. [Głos Koszaliński nr 16 (3842), styczeń 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65724) · PL  
    Wykaz dat zajęcia miejscowości: Lędyczek 30 I 1945. — Tekst rozpoznany maszynowo · XII 2026
 
-42. [Głos Koszaliński nr 31 (5424), 31 I 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70207) · PL  
+46. [Głos Koszaliński nr 31 (5424), 31 I 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70207) · PL  
    Kalendarium: 2 Korpus Kawalerii Gwardii zajmuje Lędyczek 31 I 1945; 4 kompania ppor. Alfreda Sofki idzie na rozpoznanie pod Podgaje. — Tekst rozpoznany maszynowo · XII 2026
 
-43. [Głos Słupski nr 35 (5791), 4 II 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) · PL  
+47. [Głos Słupski nr 35 (5791), 4 II 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) · PL  
    Kompania zwiadowców wysłana 31 I 1945 z Grudnej ku szosie Lędyczek–Jastrowie nie wróciła. — Tekst rozpoznany maszynowo · XII 2026
 
-44. [S. Żurawski, artykuł o powiecie człuchowskim po 1945 r., Słupskie Studia Historyczne nr 2 (1993)](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
+48. [S. Żurawski, artykuł o powiecie człuchowskim po 1945 r., Słupskie Studia Historyczne nr 2 (1993)](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
    S. 156–157 (obrazy 158–159): 8 VII 1946 powiatowa rada zaleca w Białym Borze i Lędyczku ustrój gminy wiejskiej, w czerwcu 1947 r. Lędyczek jest wśród pięciu miast powiatu; zmiana powiatu 1953. — Tekst rozpoznany maszynowo · XII 2026
 
-45. [A. Groth, artykuł o miastach Prus Zachodnich pod koniec XVIII w., Słupskie Studia Historyczne nr 12 (2006)](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755) · PL  
+49. [A. Groth, artykuł o miastach Prus Zachodnich pod koniec XVIII w., Słupskie Studia Historyczne nr 12 (2006)](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755) · PL  
    S. 64–73: ankiety miast z 1777 r.; Lędyczek najmniejszy, 446 mieszkańców, 42 mistrzów sukienniczych. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Ilustrowany Kurier Polski nr 345 z 17 XII 1948](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087958_254068) · PL  
+50. [Zamki Pomorza Środkowego (druk po 1975 r.), hasło „Lędyczek”](https://archive.org/details/ZamkiPomorzarodkowego) · PL  
+   S. 107–109: zamek krzyżacki, wzmianki z 1414, 1424 („castrum Lemdegke”) i 1447 r., droga marchijska, brak śladów w terenie. Autorów i roku druku nie ustalono. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Ilustrowany Kurier Polski nr 345 z 17 XII 1948](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087958_254068) · PL  
    Opis Lędyczka przy szosie z Wałcza do Człuchowa: „wojna nie oszczędziła tego małego miasteczka”. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Dziennik Ustaw 1953 nr 41 poz. 194 (za Wikipedią)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19530410194) · PL  
+52. [Dziennik Ustaw 1953 nr 41 poz. 194 (za Wikipedią)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19530410194) · PL  
    Przeniesienie miasta Lędyczek z powiatu człuchowskiego do złotowskiego. Aktu nie otwierano. — Opracowanie wtórne · odczyt XII 2026
 
-48. [Dziennik Ustaw 1972 nr 50 poz. 327 (za Wikipedią)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327) · PL  
+53. [Dziennik Ustaw 1972 nr 50 poz. 327 (za Wikipedią)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327) · PL  
    Zniesienie praw miejskich od 1 I 1973. Aktu nie otwierano. — Opracowanie wtórne · odczyt XII 2026
 
-49. [Głos Słupski, 29 III 1972, rubryka „Głos Koszaliński donosił przed 15 laty”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71664) · PL  
+54. [Głos Słupski, 29 III 1972, rubryka „Głos Koszaliński donosił przed 15 laty”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71664) · PL  
    1 IV 1957: dochody własne miasteczka 20 tys. zł, utrzymanie prezydium 83 tys. zł; pytanie, czy nie przyłączyć go do Okonka. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Głos Koszaliński nr 205 (4031), koniec VIII 1965, tekst i zdjęcia W. Vogla](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) · PL  
+55. [Głos Koszaliński nr 205 (4031), koniec VIII 1965, tekst i zdjęcia W. Vogla](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) · PL  
    Lędyczek, najmniejsze miasto w Polsce: 500 mieszkańców, spór o kemping, prywatna restauracja „Liliput”. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Głos Koszaliński nr 129 (3955), 31 V 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851) · PL  
+56. [Głos Koszaliński nr 129 (3955), 31 V 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851) · PL  
    Wybory: Lędyczek pierwszy w województwie zakończył głosowanie. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Głos Słupski nr 78 (4215), 1 IV 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124) · PL  
+57. [Głos Słupski nr 78 (4215), 1 IV 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124) · PL  
    Program telewizyjny: 20.00 „Dziś – Lędyczek” z cyklu „Z kamerą po kraju”. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Głos Słupski nr 192 (4327), VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211) · PL  
+58. [Głos Słupski nr 192 (4327), VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211) · PL  
    Czternastoletnia harcerka opiekuje się dwojgiem chorych staruszków, którzy pukali w szybę po pomoc. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Głos Słupski nr 184 (4602), VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) · PL  
+59. [Głos Słupski nr 294 (4399), XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66377) · PL  
+   67 procent ludności Lędyczka utrzymuje się z rolnictwa. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Głos Słupski nr 184 (4602), VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) · PL  
    532 stałych mieszkańców, na czas kolonii letniej 651. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Głos Słupski nr 2 (5395), I 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153) · PL  
+61. [Głos Słupski nr 2 (5395), I 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153) · PL  
    Sylwester 1969/1970: goście z Lędyczka zabrali w nocy autobus PKS „jelcz”. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Głos Koszaliński nr 170 (5563), 20 VI 1970, A. Goliński](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496) · PL  
+62. [Głos Koszaliński nr 170 (5563), 20 VI 1970, A. Goliński](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496) · PL  
    Reportaż o najmniejszym mieście: 542 osoby, kawiarnia „Baja”, ukradziony zegar z wieży kościelnej, kołdry na eksport, aktorzy na wakacjach. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Głos Słupski nr 201 (5957), 20 VII 1971, M. Rebelka](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061) · PL  
+63. [Głos Słupski nr 163 (5919), 12 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71073) · PL  
+   Rajd ZMS: „Spotkanie liliputa z gigantem”, młodzież Warszawy w Lędyczku. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Głos Słupski nr 201 (5957), 20 VII 1971, M. Rebelka](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061) · PL  
    Pierwsze wczasy FWP w Lędyczku: 545 mieszkańców, kolejno 18, 83 i 78 wczasowiczów. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Głos Słupski nr 345 (6466), 10 XII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72268) · PL  
+65. [Głos Słupski nr 345 (6466), 10 XII 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72268) · PL  
    Prezydium WRN wnosi o pozbawienie Lędyczka praw miejskich i włączenie do gminy Radawnica. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Głos Słupski nr 144 (6631), 24 V 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72676) · PL  
+66. [Głos Słupski nr 144 (6631), 24 V 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72676) · PL  
    Wieża obserwacyjna nadleśnictwa: Wanda Superson i piesek Gacuś. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Głos Słupski nr 273 (6760), 30 IX 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72786) · PL  
+67. [Głos Słupski nr 273 (6760), 30 IX 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72786) · PL  
    Złoty Krzyż Zasługi dla bibliotekarki Zofii Lewandowskiej z Lędyczka. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Dziennik Człuchowski nr 23 (297), 4 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) · PL  
+68. [Dziennik Człuchowski nr 23 (297), 4 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) · PL  
    Burmistrz Debrzna szuka z wykrywaczem metalu pamiątek w lasach koło Lędyczka i nad Gwdą; wzmianka o moście wysadzonym w 1945 r. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Messtischblatt 1∶25 000, arkusz z Landeck i arkusze sąsiednie](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) · MAPA  
+69. [Messtischblatt 1∶25 000, arkusz z Landeck i arkusze sąsiednie](http://maps.mapywig.org/m/German_maps/series/025K_TK25/) · MAPA  
    Miasto Landeck, Adl. Landeck, młyn, dawny folusz, tartak parowy, strzelnica i boisko. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-63. [Wikipedia niemiecka, hasło „Richard Falck”](https://de.wikipedia.org/wiki/Richard_Falck) · DE  
+70. [Wikipedia niemiecka, hasło „Richard Falck”](https://de.wikipedia.org/wiki/Richard_Falck) · DE  
    Życiorys badacza grzybów urodzonego w Landeck 7 V 1873 r., z odesłaniem do Neue Deutsche Biographie. — Opracowanie wtórne · odczyt XII 2026
 
-64. [Wikimedia Commons, zdjęcie kościoła w Lędyczku](https://commons.wikimedia.org/wiki/File:L%C4%99dyczek_-_church_of_sts_Peter_and_Paul.jpg) · PL  
+71. [Wikimedia Commons, zdjęcie kościoła w Lędyczku](https://commons.wikimedia.org/wiki/File:L%C4%99dyczek_-_church_of_sts_Peter_and_Paul.jpg) · PL  
    Autor: Gdaniec, licencja CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+72. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236, tabela 1 (stan na 14 IX 1947): Lędyczek, 99 rodzin polskich i 45 ukraińskich, 31,3 procent. — Odczyt ze skanu · XII 2026
+
+73. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
