@@ -174,7 +174,7 @@ Ten sam kościół na przedwojennej albo wojennej pocztówce. Przed drzewami sto
 
 ### Zima 1945 roku
 
-31 stycznia kompania polskich zwiadowców wyszła w stronę szosy z Lędyczka do Jastrowia. Po kilku godzinach słychać było strzały. Nikt nie wrócił. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kościuszkowcy ruszyli potem na Podgaje i zdobyli je dopiero 3 lutego, po ciężkich walkach. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kiedy dokładnie zdobyto sam Lędyczek, nie jest pewne. Źródła podają 30 stycznia, 31 stycznia i 4 lutego. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65724) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70207) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
+31 stycznia kompania polskich zwiadowców wyszła w stronę szosy z Lędyczka do Jastrowia. Po kilku godzinach słychać było strzały. Nikt nie wrócił. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kościuszkowcy ruszyli potem na Podgaje i zdobyli je dopiero 3 lutego, po ciężkich walkach. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kiedy dokładnie zdobyto sam Lędyczek, nie jest pewne. Źródła podają 30 stycznia, 31 stycznia i 4 lutego. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65724) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70207) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) Kalendarz walk z 1970 roku ma nawet datę 26 lutego. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## 1945–1973 · „Nie miasteczko, a miasto”
 
@@ -404,7 +404,7 @@ W niemieckich wykazach szukaj zestawu *Landeck, Kreis Schlochau* albo *Landeck 
 
 Ewangelicy mieli tu własną parafię, a w miasteczku był też urząd stanu cywilnego. Katolicy należeli w 1910 roku do [Uniechowa](https://adamzorib.github.io/uniechow/), po niemiecku Heinrichswalde. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelickie księgi chrztów, ślubów i zgonów zaczynały się w 1798 roku. Tak podaje spis z 1908 roku. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [73](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -724,7 +724,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 72. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236, tabela 1 (stan na 14 IX 1947): Lędyczek, 99 rodzin polskich i 45 ukraińskich, 31,3 procent. — Odczyt ze skanu · XII 2026
 
-73. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+73. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
