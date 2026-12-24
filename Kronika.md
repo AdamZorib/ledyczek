@@ -16,7 +16,7 @@ W 1565 roku królewscy urzędnicy opisywali puszczę człuchowską. Zaczynała
 
 ### Gliniane twarze
 
-Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znaleziono groby z urnami. Nauczyciel Templin oddał do muzeum dwie urny twarzowe, czyli naczynia z ulepioną ludzką twarzą. [34](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) Był to najpewniej Ferdinand Templin. W 1887 roku uczył za rzeką, w Lędyczku Szlacheckim. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W miasteczku był też wał dawnego grodu. Wykopano z niego groty strzał, włócznie i miecze. W 1789 roku pisano, że kiedyś musiało to być gniazdo zbójców. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
+Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znaleziono groby z urnami. Nauczyciel Templin oddał do muzeum dwie urny twarzowe, czyli naczynia z ulepioną ludzką twarzą. [34](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) Był to najpewniej Ferdinand Templin. W 1887 roku uczył za rzeką, w Lędyczku Szlacheckim. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W miasteczku był też wał dawnego grodu. Wykopano z niego groty strzał, włócznie, miecze i urny. W 1789 roku pisano, że kiedyś musiało to być gniazdo zbójców. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
 ### Clawko Kaszuba
 
@@ -40,7 +40,7 @@ Gdzie dokładnie stał ten zamek? Archeolodzy chodzili po polach i nic nie znal
 
 ### Ogień
 
-Osiem lat później trwała wojna Polski z Krzyżakami. Około 20 marca 1455 roku komtur z Człuchowa przyszedł z czterystoma ludźmi i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Kiedy zniknął zamek, nie wiemy.
+W 1455 roku trwała wojna Polski z Krzyżakami. Około 20 marca komtur z Człuchowa przyszedł z czterystoma ludźmi i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Kiedy zniknął zamek, nie wiemy.
 
 ## 1455–1772 · Wieś na piasku
 
@@ -234,7 +234,7 @@ Jesienią tego samego roku bibliotekarka z Lędyczka, Zofia Lewandowska, dosta�
 
 W 1974 roku utworzono parafię w [Prusinowie](https://adamzorib.github.io/prusinowo/). Kościół w Lędyczku był w niej tym drugim. Sześć lat później odwrócono kolejność i parafia nosi odtąd nazwę Lędyczek. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Od 1977 roku wieś należy do gminy Okonek, a od 1999 roku do województwa wielkopolskiego. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
 
-![Ulica najmniejszego miasta](assets/ulica2016.webp)
+![Ulica dawnego miasta](assets/ulica2016.webp)
 
 Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [43](https://commons.wikimedia.org/wiki/Category:L%C4%99dyczek)
 
