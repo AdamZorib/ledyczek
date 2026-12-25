@@ -182,6 +182,14 @@ Opis rzeki i młyna w Lędyczku. „Bogata w pstrągi od sześciu do ośmiu f
 
 Młyn miał już wtedy turbinę i pułapkę na węgorze. Najwięcej łapało się ich w lipcu i sierpniu. W Szczyrze łowiono tylko na własny stół. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
+### Dwa alarmy w jedną noc
+
+1 stycznia 1894 roku po dziesiątej wieczorem w Lędyczku uderzył dzwon na pożar. Płonęła stodoła i stajnie mieszczanina W., który miał gospodarstwo za miastem. Dom ocalał i rodzina wniosła rzeczy z powrotem. O wpół do czwartej w nocy znowu podniesiono alarm. Choć czuwała straż, zapalił się słomiany dach domu. Po kilku godzinach został z niego popiół. Gazeta żałowała ubogiej żydowskiej rodziny, która tam mieszkała. Półtora roku wcześniej dotknął ją już inny pożar. Skąd wziął się ogień, nie wiedziano. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n4)
+
+### Szkoła dla rozrzuconych domów
+
+Część gospodarzy z Lędyczka mieszkała za miastem, na wybudowaniach. Ich dzieci chodziły do szkoły w Remmen razem z dziećmi z wybudowań [Sierpowa](https://adamzorib.github.io/sierpowo/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Cierzni](https://adamzorib.github.io/cierznie/). Domy stały rozrzucone prawie na siedmiu kilometrach. W czerwcu 1894 roku landrat Kersten zaprosił ich przedstawicieli na naradę. Ustalono, że część dzieci pójdzie do Sierpowa, gdzie od roku stała duża szkoła z dwiema klasami. Dla reszty miała powstać nowa, na drugim wybudowaniu Lędyczka. Budowę miał opłacić urząd, bo okręg szkolny prawie nie miał pieniędzy. Mieszkańcy mieli dać ręce do pracy i wozy. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4)
+
 ### Bal i rachunek
 
 1 czerwca 1897 roku ulicami szedł uroczysty pochód. Żydzi przenosili się ze starego domu modlitwy do nowej synagogi. Kazanie powiedział rabin Grabowski z Chojnic. Potem był obiad, a wieczorem koncert i bal. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
@@ -209,6 +217,12 @@ We wtorek wieczorem, 11 października 1898 roku, zobaczono w Lędyczku świat�
 ![Światło na niebie](assets/miecz1898.webp)
 
 Notatka o świetle „w kształcie ognistego miecza”. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4)
+
+### Pół wieku w aptece
+
+30 listopada 1898 roku aptekarz Keller z Lędyczka świętował pięćdziesiąt lat pracy. Miał siedemdziesiąt dwa lata. Rano zaśpiewał mu chór. Koło południa przyszli landrat Kersten, przedstawiciele miasta, rada kościelna i nauczyciele. Landrat wręczył mu order Czerwonego Orła czwartej klasy. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4)
+
+Keller był radnym i zastępcą burmistrza, kierował też komisją szkolną. Zrezygnował dwa lata wcześniej, bo chorował. Gazeta napisała, że szczególnie zasłużył się przy budowie nowego kościoła. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4)
 
 ### Syn aptekarza i syn kupca
 
@@ -376,11 +390,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1891** — Pstrągi po cztery kilogramy i pułapka na węgorze. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
+**1 I 1894** — Dwa pożary w jedną noc. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n4)
+
+**VI 1894** — Narada landrata o szkołach na wybudowaniach. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4)
+
 **16 VI 1895** — Rolnik Holländer zostaje królem strzelców. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384)
 
 **1 VI 1897** — Otwarcie nowej synagogi. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
 
 **11 X 1898** — Światło na niebie w kształcie ognistego miecza. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4)
+
+**30 XI 1898** — Aptekarz Keller świętuje pięćdziesiąt lat pracy. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4)
 
 **VIII 1899** — W mieście osiada doktor Tiburtius. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3)
 
@@ -903,6 +923,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Głos nr 109, 8 V 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) · PL  
    Harcerski „Klub Odkrywców” ze Złotowa szykuje na początek czerwca uroczystości w Lędyczku. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 2, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n4) · DE  
+   Wiadomość z Lędyczka z 2 stycznia: dwa pożary w nocy z 1 na 2 stycznia — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 140, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 16 czerwca: narada o szkołach w Remmen — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 284, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4) · DE  
+   Wiadomość z Lędyczka z 1 grudnia: jubileusz aptekarza Kellera — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
