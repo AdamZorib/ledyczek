@@ -108,7 +108,7 @@ W 1831 roku nadeszła cholera. Wojsko obstawiło linię od Człuchowa do Lędy
 
 ### Trzy dary
 
-Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpowo](https://adamzorib.github.io/sierpowo/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i Ostrza. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) W 1839 roku kościół wypiękniał. Rolnik Johann Hahlweg dał szklany żyrandol. Młynarz Johann Räther przyniósł zielony jedwab na ołtarz. Sukiennik Andreas Zöpke zza rzeki kupił żyrandol z mosiądzu, najdroższy, za około 25 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpowo](https://adamzorib.github.io/sierpowo/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i Ostrza. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Pierwszym pastorem był Gustav Adolf Henkel. Służył tu około czterdziestu lat. Jedno źródło podaje, że do 1866 roku, drugie, że do 1868. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [81](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n21) [82](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) W 1839 roku kościół wypiękniał. Rolnik Johann Hahlweg dał szklany żyrandol. Młynarz Johann Räther przyniósł zielony jedwab na ołtarz. Sukiennik Andreas Zöpke zza rzeki kupił żyrandol z mosiądzu, najdroższy, za około 25 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Rada wychodzi z sali
 
@@ -166,11 +166,17 @@ W listopadzie 1938 roku synagogę spalono. Następnego dnia naziści przynieś
 
 ### Syn farbiarza
 
-Richard Falck urodził się w Lędyczku 7 maja 1873 roku. Jego ojciec, Julius, miał farbiarnię. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [70](https://de.wikipedia.org/wiki/Richard_Falck) Syn został profesorem i badał grzyby, zwłaszcza ten, który niszczy drewniane domy. Był Żydem. Studenci i koledzy bojkotowali go już w latach dwudziestych. W 1933 roku uciekł z Niemiec. Trzy lata później zaczął doradzać polskim lasom państwowym. W 1939 roku musiał uciekać i z Warszawy. Zmarł w Atlancie w Ameryce w 1955 roku. [70](https://de.wikipedia.org/wiki/Richard_Falck)
+Richard Falck urodził się w Lędyczku 7 maja 1873 roku. Jego ojciec, Julius, miał farbiarnię. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [70](https://de.wikipedia.org/wiki/Richard_Falck) W roku szkolnym 1882/83 chłopiec zaczął naukę w progimnazjum w [Debrznie](https://adamzorib.github.io/debrzno/). [80](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) Potem został profesorem i badał grzyby, zwłaszcza ten, który niszczy drewniane domy. Był Żydem. Studenci i koledzy bojkotowali go już w latach dwudziestych. W 1933 roku uciekł z Niemiec. Trzy lata później zaczął doradzać polskim lasom państwowym. W 1939 roku musiał uciekać i z Warszawy. Zmarł w Atlancie w Ameryce w 1955 roku. [70](https://de.wikipedia.org/wiki/Richard_Falck)
 
 ### Król strzelców i piekarz
 
 W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł rycerza zdobył bednarz Oehring. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) We wrześniu 1898 roku piekarz Liesack szukał lokatora. Miał wolne mieszkanie, w którym przez wiele lat mieszkał lekarz. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268)
+
+### Syn aptekarza i syn kupca
+
+W 1907 roku gimnazjum w Szczecinku spisało, co robią jego dawni uczniowie. Eduard Keller, syn aptekarza z Lędyczka, był lekarzem zakładowym w Plötzensee pod Berlinem. [84](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) Stało tam wielkie więzienie. Adolf Rothenberg, syn kupca, z żydowskiej rodziny, został adwokatem w Berlinie. Umarł około 1904 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n44)
+
+Robert Tappert z młyna pod Lędyczkiem uczył się w Chojnicach. Zdał maturę w 1879 roku, wybrał teologię i siedem lat później zastępował pastora. [86](https://archive.org/details/kpbc.umk.pl.571_Konitz_Konigliches_des_1879_001_217376/page/n42) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46)
 
 ### Pierwsza renta
 
@@ -178,7 +184,7 @@ W lipcu 1910 roku 67-letni krawiec Schlaak czekał na rentę. Miał dostać os
 
 ### Trzy klasy
 
-W 1887 roku miejska szkoła miała 139 uczniów i trzech nauczycieli. Najstarszy, Theodor Roth, miał 65 lat. Pomagali mu Gustav Bußian i Eugen Schulz. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
+W 1887 roku miejska szkoła miała 139 uczniów i trzech nauczycieli. Najstarszy, Theodor Roth, miał 65 lat. Pomagali mu Gustav Bußian i Eugen Schulz. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) Bußian kilka lat wcześniej wysłał syna do progimnazjum w Debrznie. Szkole podarował dwa piękne kawałki łupku z odciskami roślin i ryb. [80](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) [83](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
 
 W 1927 roku do szkoły chodziło 85 dzieci. Większość była ewangelicka. Troje było żydowskich, jedna dziewczynka była katoliczką, a jeden chłopiec nie miał wyznania. Uczyli się razem. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up) W 1930 roku gazeta pisała już wprost: to „najmniejsza gmina miejska niemieckiego wschodu”. Wspominała też czasy, kiedy tkało tu sześćdziesięciu mistrzów. [26](https://archive.org/details/dlibra.bibliotekaelblaska.pl.15.13617739)
 
@@ -252,7 +258,7 @@ Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [44](https://commons.wikimedi
 
 ### Wykrywacz metalu
 
-W 2004 roku burmistrz [Debrzna](https://adamzorib.github.io/debrzno/) szukał pod Lędyczkiem skarbów. Chodził z wykrywaczem metalu, a za nim szedł dziennikarz. W lesie ktoś był przed nimi. Nad Gwdą, gdzie pod koniec wojny wysadzono most, wykrywacz zapiszczał. Wykopali pustą tubkę po paście do zębów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+W 2004 roku burmistrz Debrzna szukał pod Lędyczkiem skarbów. Chodził z wykrywaczem metalu, a za nim szedł dziennikarz. W lesie ktoś był przed nimi. Nad Gwdą, gdzie pod koniec wojny wysadzono most, wykrywacz zapiszczał. Wykopali pustą tubkę po paście do zębów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
 
 ### Dziś
 
@@ -763,6 +769,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) · DE  
    S. 118: Zier, czyli Szczyra, pstrągi, węgorze i młyn w Landeck. — Odczyt ze skanu · XII 2026
+
+80. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) · DE  
+   S. 15: dalszy ciąg listy uczniów przyjętych w roku szkolnym 1882/83. — Odczyt ze skanu · XII 2026
+
+81. [Program gimnazjum w Szczecinku (Neustettin), 1909](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n21) · DE  
+   S. 20: album uczniów gimnazjum, wpis z 1787 roku. — Odczyt ze skanu · XII 2026
+
+82. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) · DE  
+   S. 9: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+83. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15) · DE  
+   S. 16: dary dla szkoły. — Odczyt ze skanu · XII 2026
+
+84. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) · DE  
+   S. 52: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+85. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n44) · DE  
+   S. 43: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+86. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1879](https://archive.org/details/kpbc.umk.pl.571_Konitz_Konigliches_des_1879_001_217376/page/n42) · DE  
+   S. 43: maturzyści, 28 marca 1879. — Odczyt ze skanu · XII 2026
+
+87. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46) · DE  
+   S. 52: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
