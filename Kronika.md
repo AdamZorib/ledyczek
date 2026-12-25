@@ -2,7 +2,7 @@
 
 Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
 
-## Do 1455 · Trzy granice, jeden most
+## Do 1454 · Trzy granice, jeden most
 
 Do Gwdy z jednej strony wpada tu Szczyra, z drugiej Debrzynka. Na języku ziemi między nimi leży Lędyczek. Do 1945 roku nazywał się Landeck. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
 
@@ -20,7 +20,7 @@ Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znalezion
 
 ### Clawko Kaszuba
 
-11 stycznia 1350 roku komtur, czyli krzyżacki zarządca Człuchowa, dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i ryby na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+11 stycznia 1350 roku komtur, czyli krzyżacki zarządca [Człuchowa](https://adamzorib.github.io/czluchow/), dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i ryby na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![Młyn dla Clawka Kaszuby](assets/mlyn1350.webp)
 
@@ -40,9 +40,9 @@ Gdzie dokładnie stał ten zamek? Archeolodzy chodzili po polach i nic nie znal
 
 ### Ogień
 
-W 1455 roku trwała wojna Polski z Krzyżakami. Około 20 marca komtur z Człuchowa przyszedł z czterystoma ludźmi i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Kiedy zniknął zamek, nie wiemy.
+W lutym 1454 roku zaczęła się wojna Polski z Krzyżakami. Około 20 marca komtur z Człuchowa przyszedł z czterystoma ludźmi i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Kiedy zniknął zamek, nie wiemy.
 
-## 1455–1772 · Wieś na piasku
+## 1454–1772 · Wieś na piasku
 
 ### Ogrodnicy i tartak
 
@@ -260,7 +260,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 I 1447** — Seiffridt von Melen dostaje zamek na całe życie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**ok. 20 III 1455** — Komtur z Człuchowa pali Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
+**ok. 20 III 1454** — Komtur z Człuchowa pali Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
 **11 XI 1553** — Martin Betke może postawić młyn. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -499,7 +499,7 @@ Za rzeką zaczynał się inny powiat. [68](http://maps.mapywig.org/m/German_maps
 
 ## Landeck in Westpreußen
 
-Landeck, heute Lędyczek, liegt an der Mündung der Dobrinka in die Küddow. Hier trafen sich drei Grenzen. [35](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) 1447 gab der Hochmeister Schloss, Dorf und Brückenzoll dem Seiffridt von Melen auf Lebenszeit. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1455 brannte der Ort nieder. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
+Landeck, heute Lędyczek, liegt an der Mündung der Dobrinka in die Küddow. Hier trafen sich drei Grenzen. [35](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) 1447 gab der Hochmeister Schloss, Dorf und Brückenzoll dem Seiffridt von Melen auf Lebenszeit. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1454 brannte der Ort nieder. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
 1778 arbeiteten hier 45 Tuchmacher. 1809 überstanden nur 18 Häuser einen Brand. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Die evangelische Kirche wurde 1886 geweiht, die neue Synagoge 1897. Sie wurde im November 1938 zerstört. [26](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [29](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500) [30](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
 
@@ -535,7 +535,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 197–198 (obrazy 219–220): 5 I 1447 wielki mistrz Konrad von Erlichshausen oddaje Seiffridtowi von Melen zamek Landeck ze wsią, cłem mostowym i połowem ryb, dożywotnio. Na skanie obejrzano s. 197; s. 198 z rozpoznanego tekstu. — Odczyt ze skanu · XII 2026
 
 8. [Danzig im 13jährigen Kriege von 1454–1466, Zeitschrift des Westpreußischen Geschichtsvereins 29 (1891)](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) · DE  
-   Około 20 III 1455 komtur człuchowski z 400 ludźmi atakuje Debrzno, wzywa Czarne do poddania i pali „den Flecken Landeck”. — Tekst rozpoznany maszynowo · XII 2026
+   Około 20 III 1454 komtur człuchowski z 400 ludźmi atakuje Debrzno, wzywa Czarne do poddania i pali „den Flecken Landeck”. — Odczyt ze skanu · XII 2026
 
 9. [P. Panske, Documenta Capitaneatus Slochoviensis, Toruń 1935, nr 8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    S. 9 (obraz 31): 25 XI 1521 przywilej młynarza Clauscha Golnika z Peterswoldu, dziś Cierznie; mieszkańcy wsi Landek mają u niego mleć. — Tekst rozpoznany maszynowo · XII 2026
