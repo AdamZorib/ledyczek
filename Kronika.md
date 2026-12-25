@@ -102,6 +102,10 @@ Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1
 
 W kwietniu 1809 roku miasto spłonęło. Ocalało osiemnaście domów. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Spalił się też kościół. Rok później stał nowy, z drewnianych belek i gliny. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) W 1821 roku domów było już 59, prawie tyle co przed pożarem. [17](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316)
 
+### Dwa zamówienia z Lędyczka
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki są nazwiska tych, którzy ją zamówili. Z Lędyczka zrobili to burmistrz Crüger i szkoła miejska. [89](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=30) Zamówiły ją też szkoły w [czterdziestu trzech wsiach](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) z naszego portalu.
+
 ### Budki ze słomy
 
 W 1831 roku nadeszła cholera. Wojsko obstawiło linię od Człuchowa do Lędyczka. Żołnierze mieszkali w budkach ze słomy albo z desek. [18](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) W tym samym roku żołnierz przypadkiem postrzelił tutejszego karczmarza, Friedricha Nika. Karczmarz umarł. [19](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599)
@@ -806,6 +810,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [P. A. de la Nourais, Universités allemandes. Koenigsberg, „Revue germanique”, styczeń 1836, s. 4](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14) · FR  
    Droga pocztowa z Berlina do Królewca przez Wałcz, Jastrowie, Lędyczek, Człuchów i Chojnice. — Odczyt ze skanu · XII 2026
+
+89. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=30) · DE  
+   S. XXIV: Landeck: burmistrz Crüger i szkoła miejska. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
