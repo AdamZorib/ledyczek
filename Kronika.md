@@ -106,6 +106,14 @@ W kwietniu 1809 roku miasto spłonęło. Ocalało osiemnaście domów. [4](htt
 
 W 1831 roku nadeszła cholera. Wojsko obstawiło linię od Człuchowa do Lędyczka. Żołnierze mieszkali w budkach ze słomy albo z desek. [18](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) W tym samym roku żołnierz przypadkiem postrzelił tutejszego karczmarza, Friedricha Nika. Karczmarz umarł. [19](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599)
 
+### Francuz czeka na zieleń
+
+W styczniu 1836 roku francuskie pismo wydrukowało opis drogi z Berlina do Królewca. Autor, de la Nourais, jechał od jednej stacji pocztowej do drugiej. Za Gorzowem widział po obu stronach nagie, kamieniste pustkowia i karłowate sosenki. Były ledwie tak wysokie jak te, które na Boże Narodzenie stroi się dla dzieci wstążkami i świeczkami. Minął Wałcz, Jastrowie, Lędyczek i Człuchów. Na próżno czekał, że zobaczy trochę bujniejszą zieleń albo choć lekki ślad przemysłu i dobrobytu. [88](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14) O samym Lędyczku nie napisał nic więcej.
+
+![„Na próżno”](assets/nourais-1836.webp)
+
+Fragment opisu podróży. „Landeck, Schlochau” na początku trzeciego wiersza. [88](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14)
+
 ### Trzy dary
 
 Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpowo](https://adamzorib.github.io/sierpowo/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i Ostrza. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Pierwszym pastorem był Gustav Adolf Henkel. Służył tu około czterdziestu lat. Jedno źródło podaje, że do 1866 roku, drugie, że do 1868. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [81](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n21) [82](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) W 1839 roku kościół wypiękniał. Rolnik Johann Hahlweg dał szklany żyrandol. Młynarz Johann Räther przyniósł zielony jedwab na ołtarz. Sukiennik Andreas Zöpke zza rzeki kupił żyrandol z mosiądzu, najdroższy, za około 25 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
@@ -303,6 +311,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 I 1827** — Powstaje parafia ewangelicka. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 **1831** — Wojsko strzeże linii przed cholerą. [18](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416)
+
+**I 1836** — Francuskie pismo opisuje drogę przez Lędyczek. [88](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14)
 
 **X 1839** — Dwa żyrandole i zielony jedwab. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
 
@@ -793,6 +803,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46) · DE  
    S. 52: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+88. [P. A. de la Nourais, Universités allemandes. Koenigsberg, „Revue germanique”, styczeń 1836, s. 4](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14) · FR  
+   Droga pocztowa z Berlina do Królewca przez Wałcz, Jastrowie, Lędyczek, Człuchów i Chojnice. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
