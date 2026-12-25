@@ -144,6 +144,16 @@ Pastor Hartwich zbierał na nowy kościół przez lata. Zmarł w grudniu 1884 
 
 Dziś katolicki, pod wezwaniem świętych Piotra i Pawła. Zdjęcie: Gdaniec, CC BY 3.0, Wikimedia Commons. [71](https://commons.wikimedia.org/wiki/File:L%C4%99dyczek_-_church_of_sts_Peter_and_Paul.jpg) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
+### Pstrągi po cztery kilogramy
+
+W 1891 roku towarzystwo rybackie napisało, że Szczyra jest bystra, czysta i bogata w pstrągi. Ważyły od trzech do czterech kilogramów. Węgorzy było mało. Podobno ubyło ich, odkąd staw przy młynie w Lędyczku zamieniono na łąkę. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
+![Pstrągi w Szczyrze](assets/szczyra1890.webp)
+
+Opis rzeki i młyna w Lędyczku. „Bogata w pstrągi od sześciu do ośmiu funtów”. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
+Młyn miał już wtedy turbinę i pułapkę na węgorze. Najwięcej łapało się ich w lipcu i sierpniu. W Szczyrze łowiono tylko na własny stół. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
 ### Bal i rachunek
 
 1 czerwca 1897 roku ulicami szedł uroczysty pochód. Żydzi przenosili się ze starego domu modlitwy do nowej synagogi. Kazanie powiedział rabin Grabowski z Chojnic. Potem był obiad, a wieczorem koncert i bal. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
@@ -297,6 +307,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 IX 1886** — Poświęcenie nowego kościoła. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 **III 1888** — Wylewają trzy rzeki. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
+
+**II 1891** — Pstrągi po cztery kilogramy i pułapka na węgorze. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
 **16 VI 1895** — Rolnik Holländer zostaje królem strzelców. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384)
 
@@ -748,6 +760,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+79. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) · DE  
+   S. 118: Zier, czyli Szczyra, pstrągi, węgorze i młyn w Landeck. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
