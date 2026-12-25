@@ -240,7 +240,7 @@ Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [43](https://commons.wikimedi
 
 ### Wykrywacz metalu
 
-W 2004 roku burmistrz Debrzna szukał pod Lędyczkiem skarbów. Chodził z wykrywaczem metalu, a za nim szedł dziennikarz. W lesie ktoś był przed nimi. Nad Gwdą, gdzie pod koniec wojny wysadzono most, wykrywacz zapiszczał. Wykopali pustą tubkę po paście do zębów. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+W 2004 roku burmistrz [Debrzna](https://adamzorib.github.io/debrzno/) szukał pod Lędyczkiem skarbów. Chodził z wykrywaczem metalu, a za nim szedł dziennikarz. W lesie ktoś był przed nimi. Nad Gwdą, gdzie pod koniec wojny wysadzono most, wykrywacz zapiszczał. Wykopali pustą tubkę po paście do zębów. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
 
 ### Dziś
 
