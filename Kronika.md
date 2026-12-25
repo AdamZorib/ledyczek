@@ -190,6 +190,10 @@ Młyn miał już wtedy turbinę i pułapkę na węgorze. Najwięcej łapało si
 
 Część gospodarzy z Lędyczka mieszkała za miastem, na wybudowaniach. Ich dzieci chodziły do szkoły w Remmen razem z dziećmi z wybudowań [Sierpowa](https://adamzorib.github.io/sierpowo/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Cierzni](https://adamzorib.github.io/cierznie/). Domy stały rozrzucone prawie na siedmiu kilometrach. W czerwcu 1894 roku landrat Kersten zaprosił ich przedstawicieli na naradę. Ustalono, że część dzieci pójdzie do Sierpowa, gdzie od roku stała duża szkoła z dwiema klasami. Dla reszty miała powstać nowa, na drugim wybudowaniu Lędyczka. Budowę miał opłacić urząd, bo okręg szkolny prawie nie miał pieniędzy. Mieszkańcy mieli dać ręce do pracy i wozy. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4)
 
+### Dwadzieścia pięć rzeczy za markę
+
+Przed Bożym Narodzeniem 1894 roku pewna firma z Berlina ogłaszała się w gazetach. Za jedną markę obiecywała dwadzieścia pięć różnych przedmiotów. Niejeden dał się skusić i dopłacił jeszcze 50 fenigów za przesyłkę. Wszystko okazało się nic niewarte. Korespondent z Lędyczka przestrzegał przez gazetę: przed świętami takich ogłoszeń jest najwięcej. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_297_247898/page/n4)
+
 ### Bal i rachunek
 
 1 czerwca 1897 roku ulicami szedł uroczysty pochód. Żydzi przenosili się ze starego domu modlitwy do nowej synagogi. Kazanie powiedział rabin Grabowski z Chojnic. Potem był obiad, a wieczorem koncert i bal. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
@@ -393,6 +397,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1894** — Dwa pożary w jedną noc. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n4)
 
 **VI 1894** — Narada landrata o szkołach na wybudowaniach. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4)
+
+**XII 1894** — Przestroga przed świąteczną tandetą. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_297_247898/page/n4)
 
 **16 VI 1895** — Rolnik Holländer zostaje królem strzelców. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384)
 
@@ -932,6 +938,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [„Der Gesellige”, Grudziądz, nr 284, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4) · DE  
    Wiadomość z Lędyczka z 1 grudnia: jubileusz aptekarza Kellera — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 297, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_297_247898/page/n4) · DE  
+   Wiadomość z Lędyczka z 17 grudnia: przestroga przed tandetą — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
