@@ -72,7 +72,7 @@ Zapis o młynie na Szczyrze, tu nazwanej Cerą. [13](https://polona.pl/preview/
 
 ### Rozebrany kościół
 
-Mieszkańcy byli ewangelikami, ale wieś należała do katolickiego króla. W połowie XVII wieku drewniany kościół katolicki stał otwarty i pusty. Na początku XVIII wieku ewangelicy bez zgody władz postawili własny we dworze za rzeką. W 1721 roku musieli go rozebrać, a pastor wyjechał za granicę. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Potem chodzili na nabożeństwa na Pomorze, do Wallachsee albo Lumzow. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Mieszkańcy byli ewangelikami, ale wieś należała do katolickiego króla. W połowie XVII wieku drewniany kościół katolicki stał otwarty i pusty. Na początku XVIII wieku ewangelicy bez zgody władz postawili własny we dworze za rzeką. W 1721 roku musieli go rozebrać, a pastor wyjechał za granicę. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Nazywał się Jakob Grützmacher. Po nim w niedziele czytał ludziom kazania nauczyciel. W 1740 roku i on musiał wyjechać. Szkolny druk z 1894 roku, z którego to wiemy, pisze o domu modlitwy zniszczonym w 1722 roku. [98](https://www.digitale-sammlungen.de/de/view/bsb11495564?page=19) Potem ewangelicy chodzili na nabożeństwa na Pomorze, do Wallachsee albo Lumzow. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ### Drugi Lędyczek
 
@@ -98,6 +98,16 @@ Landeck w topografii Goldbecka. [16](https://www.digitale-sammlungen.de/de/view
 
 Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1724 roku. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1773 roku Żydzi z Człuchowa, Lędyczka i Czarnego napisali do króla Prus z prośbą. Odmówił. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) Zostali jednak, bo bez nich sukiennicy nie mieliby z czego tkać. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1831 roku prawie co czwarty mieszkaniec był Żydem. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
 
+### Zgubiona pieczęć
+
+W 1782 roku urodził się w Lędyczku chłopiec z rodziny von Born. Imienia nie znamy. Ojciec, Anton Christoph, stracił cały majątek i przeniósł się do Trzebiatkowej koło Bytowa. W 1794 roku wiózł syna do szkoły kadetów w Słupsku. Po drodze przepadła paczka z ważnymi papierami i rodzinną pieczęcią. „Ja sam omal się przy tym nie utopiłem”, napisał syn czterdzieści lat później. [90](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=419)
+
+![List z Berlina](assets/born1834.webp)
+
+Początek listu: „Urodziłem się w 1782 roku w Landeck w Prusach Zachodnich”. [90](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=419)
+
+Mieszkał wtedy w Berlinie i próbował się dowiedzieć, skąd pochodzi jego ród. Miał dwie inne pieczęcie, każdą z innym herbem. Zapowiedział, że jeśli nikt mu ich nie objaśni, „skończą na dnie Sprewy”. [90](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=419) Czy czegoś się dowiedział, nie wiemy.
+
 ### Osiemnaście domów
 
 W kwietniu 1809 roku miasto spłonęło. Ocalało osiemnaście domów. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Spalił się też kościół. Rok później stał nowy, z drewnianych belek i gliny. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) W 1821 roku domów było już 59, prawie tyle co przed pożarem. [17](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316)
@@ -122,6 +132,10 @@ Fragment opisu podróży. „Landeck, Schlochau” na początku trzeciego wiersz
 
 Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpowo](https://adamzorib.github.io/sierpowo/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i Ostrza. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Pierwszym pastorem był Gustav Adolf Henkel. Służył tu około czterdziestu lat. Jedno źródło podaje, że do 1866 roku, drugie, że do 1868. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [81](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n21) [82](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) W 1839 roku kościół wypiękniał. Rolnik Johann Hahlweg dał szklany żyrandol. Młynarz Johann Räther przyniósł zielony jedwab na ołtarz. Sukiennik Andreas Zöpke zza rzeki kupił żyrandol z mosiądzu, najdroższy, za około 25 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
+### Trzy mile krócej
+
+3 listopada 1849 roku pruski sejm spierał się o wielką kolej na wschód. Rząd chciał ją prowadzić z Piły przez Bydgoszcz. Poseł von Kleist-Retzow żałował prostszej drogi: przez Lędyczek i Chojnice do Tczewa. Byłaby krótsza o prawie trzy mile, czyli o jakieś dwadzieścia kilometrów. Z Lędyczka można by też zbudować odnogę do Kołobrzegu. Szosa do Bydgoszczy, mówił poseł, zarosła trawą. A jednak poparł plan rządu. Wojskowi uważali trasę przez Bydgoszcz za lepszą, a prace już się zaczęły. [91](https://www.digitale-sammlungen.de/de/view/bsb10517734?page=420) Tamtędy poszła kolej.
+
 ### Rada wychodzi z sali
 
 9 kwietnia 1869 roku na posiedzenie rady nie przyszedł ani przewodniczący, ani jego zastępca. Burmistrz uznał, że poprowadzi je sam i sam napisze protokół. Jeden z radnych zaprotestował. Burmistrz kazał policjantowi go wyprowadzić. Policjant się wahał, więc burmistrz zagroził mu karą pięciu [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Wtedy wstali wszyscy radni i wyszli. Radny pozwał burmistrza, a wiadomość trafiła do gazet, także w Poznaniu. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
@@ -141,6 +155,8 @@ Sukno zaczęły robić fabryki, a pociągi omijały Lędyczek. Do stacji w Oko
 ![Dwa miasteczka, dwie rzeki, zbieg dróg](assets/mapa1874.webp)
 
 Landeck na północ od Debrzynki, Adl. Landeck na południe. [42](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+
+Była jeszcze jedna szansa. W 1898 roku planowano małą kolejkę z Człuchowa przez [Barkowo](https://adamzorib.github.io/barkowo/), [Uniechów](https://adamzorib.github.io/uniechow/) i Lędyczek do Jastrowia. Wcześniejszy plan, z torem do Okonka, minister już zatwierdził. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) W 1901 roku pozwolono na prace wstępne. [93](https://www.digitale-sammlungen.de/de/view/bsb12048224?page=265) Mimo to w 1909 roku na najbliższą stację nadal jechało się jedenaście kilometrów, do Okonka. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
 
 ### Trzy rzeki naraz
 
@@ -184,11 +200,29 @@ Richard Falck urodził się w Lędyczku 7 maja 1873 roku. Jego ojciec, Julius,
 
 W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł rycerza zdobył bednarz Oehring. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) We wrześniu 1898 roku piekarz Liesack szukał lokatora. Miał wolne mieszkanie, w którym przez wiele lat mieszkał lekarz. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268)
 
+O lekarza nie było łatwo. W marcu 1876 roku miasto szukało go przez ogłoszenie w piśmie dla lekarzy. [95](https://www.digitale-sammlungen.de/de/view/bsb11325985?page=164) W sierpniu 1899 roku, prawie rok po ogłoszeniu piekarza, doktor Tiburtius zawiadomił w gazecie, że osiadł w Lędyczku. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3) Czy zamieszkał u Liesacka, nie wiemy.
+
+### Ognisty miecz
+
+We wtorek wieczorem, 11 października 1898 roku, zobaczono w Lędyczku światło na wschodnim niebie. Miało kształt ognistego miecza i stało w gwiazdozbiorze Woźnicy. Trwało około pół godziny. O 22.50 zgasło. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Co to było, gazeta nie napisała.
+
+![Światło na niebie](assets/miecz1898.webp)
+
+Notatka o świetle „w kształcie ognistego miecza”. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4)
+
 ### Syn aptekarza i syn kupca
 
 W 1907 roku gimnazjum w Szczecinku spisało, co robią jego dawni uczniowie. Eduard Keller, syn aptekarza z Lędyczka, był lekarzem zakładowym w Plötzensee pod Berlinem. [84](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) Stało tam wielkie więzienie. Adolf Rothenberg, syn kupca, z żydowskiej rodziny, został adwokatem w Berlinie. Umarł około 1904 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n44)
 
 Robert Tappert z młyna pod Lędyczkiem uczył się w Chojnicach. Zdał maturę w 1879 roku, wybrał teologię i siedem lat później zastępował pastora. [86](https://archive.org/details/kpbc.umk.pl.571_Konitz_Konigliches_des_1879_001_217376/page/n42) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n46)
+
+### Kąpiele i łódki
+
+Letników zapraszano tu na długo przed kempingiem. W 1909 roku przewodnik po Prusach Wschodnich i Zachodnich polecał hotel pana Kutznera. Nocleg ze śniadaniem kosztował półtorej marki, a pełne utrzymanie od dwóch do dwóch i pół marki dziennie. Do lasu było około stu metrów. Na miejscu była poczta, apteka i lekarz. O kąpiele w rzece i wycieczki łódką „zadbano jak najlepiej”. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
+
+![Dla letników](assets/letnisko1909.webp)
+
+Hasło „Landeck Westpr.” w przewodniku po uzdrowiskach i letniskach. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
 
 ### Pierwsza renta
 
@@ -224,15 +258,23 @@ W 1957 roku ktoś to policzył. Lędyczek zarabiał rocznie 20 tysięcy złoty
 
 ### Kemping na cudzej ziemi
 
-W 1965 roku miasto postanowiło zarobić na tym, że jest najmniejsze. Kupiono dwadzieścia domków kempingowych. Wykopano studnię, przywieziono siatkę i dwieście betonowych słupków. Wtedy okazało się, że wzgórze nad Gwdą nie należy do miasta, tylko do Lasów Państwowych. Sprawa utknęła. Ludzie szeptali, że leśnicy boją się stracić ręce do pracy. Turysta mógł na razie iść tylko do prywatnej restauracji Ryszarda Kotońskiego. Nazywała się „Liliput”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) Kemping w końcu powstał. Pięć lat później stało tam dwanaście domków. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496) Kemping w końcu powstał. Pięć lat później stało tam dwanaście domków. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496)
+W 1965 roku miasto postanowiło zarobić na tym, że jest najmniejsze. Kupiono dwadzieścia domków kempingowych. Wykopano studnię, przywieziono siatkę i dwieście betonowych słupków. Wtedy okazało się, że wzgórze nad Gwdą nie należy do miasta, tylko do Lasów Państwowych. Sprawa utknęła. Ludzie szeptali, że leśnicy boją się stracić ręce do pracy. Turysta mógł na razie iść tylko do prywatnej restauracji Ryszarda Kotońskiego. Nazywała się „Liliput”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) Kemping w końcu powstał. Pięć lat później stało tam dwanaście domków. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70496)
 
 Dziennikarz radził, żeby sprzedawać nalepki na szyby: „Byłem w Lędyczku, najmniejszym mieście w Polsce”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) Na 1 kwietnia 1966 roku, na godzinę dwudziestą, telewizja zapowiedziała program „Dziś – Lędyczek”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
+
+### Pięćset lat
+
+W 1966 roku minęło pięćset lat, odkąd Lędyczek razem z ziemią człuchowską przypadł Polsce po pokoju w Toruniu. Pamiętali o tym harcerze ze Złotowa. Ich „Klub Odkrywców” szykował na początek czerwca uroczystości w miasteczku. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) Jak wypadły, nie wiemy.
 
 ### Halinka
 
 W 1966 roku ciężko zachorował Stanisław Stój, starszy już człowiek. Żona się nim opiekowała, aż sama osłabła. Nie było komu wyjść po pomoc. Skończyło się jedzenie, woda i opał. Podeszli do okna i zaczęli stukać w szybę. Ktoś podał wodę, ktoś przyniósł chleb i na tym koniec. Stukali dalej.
 
 Usłyszała ich Halinka Gajewska, czternastoletnia harcerka. Weszła i została. Sprzątała, gotowała, chodziła do sklepu. Pan Stanisław napisał o niej do komendy harcerzy w Złotowie. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211)
+
+### O dwadzieścia dwa procent więcej
+
+Latem 1967 roku w Lędyczku mieszkały 532 osoby. 3 lipca do szkoły przyjechała kolonia dla młodzieży z gdańskiego przedsiębiorstwa robót czerpalnych i podwodnych. Do 27 lipca w mieście było więc 651 osób. Gazeta żartowała, że ludność najmniejszego miasta w kraju wzrosła o ponad 22 procent. Potem na cztery dni wróciła do normy, a od 1 sierpnia znowu przybyło ponad 22 procent. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) Najpewniej przyjechała następna grupa.
 
 ### Autobus na sylwestra
 
@@ -310,6 +352,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — 1400 sztuk sukna rocznie. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
+**1794** — W podróży do Słupska ginie pieczęć rodziny von Born. [90](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=419)
+
 **IV 1809** — Pożar, ocalało 18 domów. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck)
 
 **18 I 1827** — Powstaje parafia ewangelicka. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
@@ -319,6 +363,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1836** — Francuskie pismo opisuje drogę przez Lędyczek. [88](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14)
 
 **X 1839** — Dwa żyrandole i zielony jedwab. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
+
+**3 XI 1849** — Sejm w Berlinie rozmawia o kolei przez Lędyczek. [91](https://www.digitale-sammlungen.de/de/view/bsb10517734?page=420)
 
 **9 IV 1869** — Rada wychodzi z sali. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
 
@@ -333,6 +379,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 VI 1895** — Rolnik Holländer zostaje królem strzelców. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384)
 
 **1 VI 1897** — Otwarcie nowej synagogi. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
+
+**11 X 1898** — Światło na niebie w kształcie ognistego miecza. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4)
+
+**VIII 1899** — W mieście osiada doktor Tiburtius. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3)
+
+**1909** — Przewodnik poleca Lędyczek letnikom. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
 
 **XII 1910** — Najmniejsze miasto Prus Zachodnich. [23](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481)
 
@@ -356,7 +408,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IV 1966** — Program w telewizji. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
 
+**V 1966** — Harcerze szykują na czerwiec obchody pięciuset lat od pokoju w Toruniu. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213)
+
 **VIII 1966** — Gazeta pisze o Halince. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211)
+
+**VII 1967** — Kolonia powiększa miasto o ponad 22 procent. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698)
 
 **1 I 1970** — Porzucony autobus. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
 
@@ -419,9 +475,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Richard Falck** — badacz grzybów, urodzony w Lędyczku
 
+**Tiburtius** — lekarz od 1899 roku
+
 **Karl Liesack** — piekarz w 1898 roku
 
 **Holländer i Oehring** — król strzelców i rycerz z 1895 roku
+
+**Kutzner** — miał hotel w 1909 roku
 
 **Templin i August Zilm** — nauczyciel i rolnik, dzięki nim ocalały urny
 
@@ -813,6 +873,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=30) · DE  
    S. XXIV: Landeck: burmistrz Crüger i szkoła miejska. — Odczyt ze skanu · XII 2026
+
+90. [Die Familie von dem Borne, 1889, s. 405, nr 617](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=419) · DE  
+   List z Berlina z 6 września 1834 roku. Pisze człowiek urodzony w 1782 roku w Landeck w Prusach Zachodnich. — Odczyt ze skanu · XII 2026
+
+91. [Stenogramy pruskiej Drugiej Izby, posiedzenie 47, 3 XI 1849, s. 980](https://www.digitale-sammlungen.de/de/view/bsb10517734?page=420) · DE  
+   Poseł von Kleist-Retzow wylicza zalety trasy z Piły do Tczewa przez Landeck i Chojnice. Na s. 981 godzi się jednak na trasę przez Bydgoszcz. — Odczyt ze skanu · XII 2026
+
+92. [Der Gesellige nr 241, 14 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan kolejki z Człuchowa przez Lędyczek do Jastrowia. — Odczyt ze skanu · XII 2026
+
+93. [Dziennik Urzędowy rejencji koszalińskiej, 1901, s. 273](https://www.digitale-sammlungen.de/de/view/bsb12048224?page=265) · DE  
+   Postanowienie o pracach wstępnych do kolejki Człuchów, Lędyczek, Jastrowie. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Der Gesellige nr 241, 14 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Notatka o świetle w kształcie ognistego miecza nad Lędyczkiem. — Odczyt ze skanu · XII 2026
+
+95. [Deutsche Zeitschrift für praktische Medizin, 25 III 1876, s. 154](https://www.digitale-sammlungen.de/de/view/bsb11325985?page=164) · DE  
+   Ogłoszenie: miasto Landeck szuka lekarza. — Odczyt ze skanu · XII 2026
+
+96. [Der Gesellige nr 193, 18 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3) · DE  
+   Ogłoszenie doktora Tiburtiusa, który osiadł w Landeck jako lekarz. — Odczyt ze skanu · XII 2026
+
+97. [Bäder, Erholungsstätten und Ausflugsplätze in Ost- und Westpreussen, 1909](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24) · DE  
+   Przewodnik dla letników, hasło Landeck: las, hotel, ceny, kąpiele i łódki. — Odczyt ze skanu · XII 2026
+
+98. [Program gimnazjum w Szczecinku, 1894](https://www.digitale-sammlungen.de/de/view/bsb11495564?page=19) · DE  
+   Dom modlitwy w Adlig-Landeck, kaznodzieja Jakob Grützmacher i nauczyciel wydalony w 1740 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Głos nr 109, 8 V 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) · PL  
+   Harcerski „Klub Odkrywców” ze Złotowa szykuje na początek czerwca uroczystości w Lędyczku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
