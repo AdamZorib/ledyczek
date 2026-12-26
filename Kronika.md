@@ -184,6 +184,8 @@ Była jeszcze jedna szansa. W 1898 roku planowano małą kolejkę z Człuchow
 
 Wiosną 1888 roku śnieg stopniał nagle. Szczyra, Debrzynka i Gwda wylały i zalały Lędyczek. W [Czarnem](https://adamzorib.github.io/czarne/miasto/) wylała Czernica. W obu miastach zawaliło się kilka domów. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
 
+W Lędyczku woda przyszła 29 marca, w czwartek przed Wielkanocą. Przez dwa następne dni ciągle rosła i zerwała cztery duże mosty. Z trzech domów ludzie ledwo zdążyli wyjść, zanim runęły. Czternaście rodzin zostało bez dachu nad głową. Mieszkańcy pracowali dzień i noc i nikt nie zginął. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2ZABP5B5BMF62A432QJKLDERA6ISRKY?issuepage=2)
+
 Jesienią 1891 roku pochowano dawnego burmistrza Joppena. Rządził miastem dwanaście lat. W czerwcu zdążył jeszcze obchodzić złote wesele. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_232_245808)
 
 ### Kościół, którego pastor nie zobaczył
@@ -203,6 +205,16 @@ W 1891 roku towarzystwo rybackie napisało, że Szczyra jest bystra, czysta i�
 Opis rzeki i młyna w Lędyczku. „Bogata w pstrągi od sześciu do ośmiu funtów”. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
 Młyn miał już wtedy turbinę i pułapkę na węgorze. Najwięcej łapało się ich w lipcu i sierpniu. W Szczyrze łowiono tylko na własny stół. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
+### Sukno w paczce
+
+„Nikt nie robi nam konkurencji!” Tak jesienią 1891 roku zachwalał swój towar H. Sachs z Lędyczka. Ogłoszenie dał do gazety w Berlinie. Za siedem i pół marki wysyłał trzy i ćwierć metra niebieskiego szewiotu, czyli wełnianej tkaniny na ubranie. Spodnie kosztowały pięć marek. Klient płacił przy odbiorze. Sachs obiecywał, że odda pieniądze, jeśli towar się nie spodoba. Sachs pisał też, że chwalą go nauczyciele szkół średnich i inspektorzy telegrafu. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6)
+
+![„Niemand macht uns Konkurrenz!”](assets/u_sachs1891.webp)
+
+Po polsku: nikt nie robi nam konkurencji! Reklama H. Sachsa z Lędyczka, jesień 1891 roku. Sukno na ubranie za siedem i pół marki. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6)
+
+W lutym 1892 roku reklamował „ubranie cesarskie” w „ulubionym kolorze”. Jaki to był kolor, nie napisał. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VYTCOTAVB5FYM7CIRBQDFAYLI6HYEDMF?issuepage=8) Czy ten materiał tkano jeszcze w Lędyczku, nie wiemy.
 
 ### Dwa alarmy w jedną noc
 
@@ -240,7 +252,7 @@ Richard Falck urodził się w Lędyczku 7 maja 1873 roku. Jego ojciec, Julius,
 
 W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł rycerza zdobył bednarz Oehring. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) 20 października złote wesele świętowali Karl Liesack i jego żona z Lędyczka Szlacheckiego za rzeką. Od cesarza dostali 30 marek. [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_248_257554/page/n1) Takie samo nazwisko nosił piekarz z Lędyczka. Czy byli rodziną, nie wiemy. We wrześniu 1898 roku piekarz Liesack szukał lokatora. Miał wolne mieszkanie, w którym przez wiele lat mieszkał lekarz. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268)
 
-O lekarza nie było łatwo. W marcu 1876 roku miasto szukało go przez ogłoszenie w piśmie dla lekarzy. [95](https://www.digitale-sammlungen.de/de/view/bsb11325985?page=164) W sierpniu 1899 roku, prawie rok po ogłoszeniu piekarza, doktor Tiburtius zawiadomił w gazecie, że osiadł w Lędyczku. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3) Czy zamieszkał u Liesacka, nie wiemy.
+O lekarza nie było łatwo. W marcu 1876 roku miasto szukało go przez ogłoszenie w piśmie dla lekarzy. [95](https://www.digitale-sammlungen.de/de/view/bsb11325985?page=164) Tak samo było ponad trzydzieści lat wcześniej. W październiku 1844 roku magistrat dał ogłoszenie w berlińskiej gazecie: „Szukamy tu lekarza”. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IZHHOF73BU2BNU7BLOSWX2BEJVDY2ZCR?issuepage=4) W sierpniu 1899 roku, prawie rok po ogłoszeniu piekarza, doktor Tiburtius zawiadomił w gazecie, że osiadł w Lędyczku. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3) Czy zamieszkał u Liesacka, nie wiemy.
 
 ### Wiklina i sto książek
 
@@ -288,6 +300,32 @@ W czwartek 21 czerwca wieczorem zamieszki wybuchły w Lędyczku. Hałaśliwy t
 
 Gazeta z Grudziądza powtórzyła zarzut przeciw żydowskiemu szklarzowi. Dzień wcześniej miał o drobiazg poranić twarz podpitemu woźnicy i tym rozzłościć ludzi. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4) Czy tak było, nie wiemy. Co mówił szklarz, gazeta nie podała. Szyby wybito jednak kilku rodzinom, nie jednemu człowiekowi. O Chojnicach w tej wiadomości nie ma ani słowa. Nie wiemy też, czy ktoś odpowiedział za wybite szyby.
 
+### Ogier do badania rozumu
+
+W lipcu 1900 roku berlińska gazeta dla rolników wydrukowała niezwykłe ogłoszenie. „V. Osten w Lędyczku” chciał kupić ogiera. Koń miał być bardzo inteligentny, spokojny i łagodny, nie starszy niż pięć lat. Był potrzebny „do ustalenia umysłowych cech i zdolności konia”. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGZHZUUPKGBHP3GZZY6X3DRZOV7XK5CV?issuepage=8) [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JFS5RUYO6ZVQPTMRIADAU6O527IKNUTZ?issuepage=11)
+
+![„Sehr intell., ruhig u. gutmüt.”](assets/u_kon1900.webp)
+
+Po polsku: bardzo inteligentny, spokojny i łagodny. Von Osten z Lędyczka szuka takiego ogiera. Ogłoszenie z 20 lipca 1900 roku. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGZHZUUPKGBHP3GZZY6X3DRZOV7XK5CV?issuepage=8)
+
+To najpewniej Wilhelm von Osten, dawny nauczyciel, który stał się potem znany w całych Niemczech. Jesienią tego samego roku kupił w Rosji czarnego ogiera. Koń miał około pięciu lat i nazywał się Hans. [137](https://archive.org/details/denkendetierebei00kral) Dwa lata później von Osten dał ogłoszenie z Berlina i użył prawie tych samych słów. Pisał o próbach, które mają ustalić, co koń potrafi umysłem. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUNQL2EY7H52XXVFWECAPAI4USGYAW5C?issuepage=18)
+
+Hans stukał kopytem wyniki rachunków. Nazwano go Mądrym Hansem. Potem badacz Oskar Pfungst wykazał, że koń nie umiał liczyć. Patrzył na człowieka, który pytał, i po drobnych ruchach jego głowy poznawał, kiedy przestać stukać. [138](https://www.gutenberg.org/ebooks/33936)
+
+W ogłoszeniu z Lędyczka nie ma imienia, więc całkowitej pewności nie mamy. Zgadzają się nazwisko, czas i prawie te same słowa. Książka o Hansie nic o Lędyczku nie mówi. Podaje, że Wilhelm von Osten urodził się koło Torunia, a od 1866 roku mieszkał w Berlinie. [137](https://archive.org/details/denkendetierebei00kral) Co mógł robić w Lędyczku latem 1900 roku, nie wiemy. W sierpniu 1900 roku szukał jeszcze miejsca, gdzie „starszy pan” mógłby polować na kaczki i bekasy. Chciał płacić dwie marki dziennie za utrzymanie. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YNRGMJMTHBRW6TCCVSECOXRXC3Z3VFFX?issuepage=10) Wilhelm von Osten miał wtedy 61 lat. [137](https://archive.org/details/denkendetierebei00kral)
+
+### Nie dostał sali
+
+W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. Kandydował Böckler, antysemita, czyli człowiek, który szczuł na Żydów. To najpewniej ten sam Otto Böckler, o którym pisze [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900). Gazeta jego obozu skarżyła się, że w Lędyczku „w ogóle nie mógł dostać sali” na zebranie. Oddano tu na niego 42 głosy. Jego przeciwnik, liberał Wagner, dostał 81. W Czarnem było odwrotnie: 292 głosy dla Böcklera i 82 dla Wagnera. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
+
+W sierpniu 1904 roku Böckler był już posłem i przyjechał przemawiać. Zebranie odbyło się, ale nie w mieście. Urządzono je tuż obok, w Lędyczku Szlacheckim, gdzie niedawno zbudowano dużą salę. Prowadził je sołtys tamtej wsi, a obok niego siedział ślusarz z miasta. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIKPKDXKQYEDDP74LP6DJKXJMHKAYRDK?issuepage=2) Gazeta pisała o żywych oklaskach. To jednak gazeta samych antysemitów.
+
+### Kupcy od drewna
+
+W kwietniu 1889 roku Hermann i Adolf Schoenfeldtowie zapisali w sądowym rejestrze wspólną firmę z siedzibą w Lędyczku. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ODW4BFU743DXIAPCLQES76XLSWO47VS?issuepage=22) Piętnaście lat później handlowała ona drewnem na wielką skalę. Jesienią 1904 roku w nadleśnictwie Neumühl sprzedawano dziesięć tysięcy metrów sześciennych drewna. Firma z Lędyczka kupiła z tego około ośmiu tysięcy. Miała tam własne tartaki, w Neumühl-Kutzdorf w Brandenburgii. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DKCVMSU2OTH6KKUILZKEACKN4BYJLV6?issuepage=5)
+
+W marcu 1906 roku prawo podpisywania umów za firmę dostała też Regina, żona Adolfa. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UFANNMUQ4GUPPZ7GOXXM7NTWYNEGSW7Q?issuepage=34) Od września 1907 roku firma miała nowego wspólnika z Kostrzyna i oddział w Charlottenburgu pod Berlinem. W październiku prawo Reginy do podpisywania umów wygasło. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Y4HK5BZZVCQ4AJ5EWEX56GRU6KEYIO2?issuepage=18)
+
 ### Syn aptekarza i syn kupca
 
 W 1907 roku gimnazjum w Szczecinku spisało, co robią jego dawni uczniowie. Eduard Keller, syn aptekarza z Lędyczka, był lekarzem zakładowym w Plötzensee pod Berlinem. [84](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) Stało tam wielkie więzienie. Adolf Rothenberg, syn kupca, z żydowskiej rodziny, został adwokatem w Berlinie. Umarł około 1904 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n44)
@@ -332,6 +370,14 @@ Na listach z 1914 roku: Wilhelm Schwalbe, Karl Hardke. Z 1915 roku: Karl Buc
 
 Jedna wiadomość była dobra. Adolf Baer był 15 września 1914 roku na liście zaginionych. Lista z 25 września podała, że wrócił. [106](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Ziemia pod fabryki
+
+W listopadzie 1924 roku magistrat Lędyczka szukał przez berlińską gazetę kogoś, kto założy tu zakład. Można było kupić około siedemdziesięciu [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) ziemi. Najchętniej widziałby lekki przemysł. Chwalił bogate lasy i dobry transport. Dodał, że kolei „jeszcze nie ma”. W mieście działał wtedy jeden tartak. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4) Czy ktoś się zgłosił, nie wiemy.
+
+![Siedemdziesiąt mórg pod fabryki](assets/u_przemysl1924.webp)
+
+Magistrat Lędyczka szuka przemysłu, listopad 1924 roku. Kolei „jeszcze nie ma”. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4)
+
 ### Trzy klasy
 
 W 1887 roku miejska szkoła miała 139 uczniów i trzech nauczycieli. Najstarszy, Theodor Roth, miał 65 lat. Pomagali mu Gustav Bußian i Eugen Schulz. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) Bußian kilka lat wcześniej wysłał syna do progimnazjum w Debrznie. Szkole podarował dwa piękne kawałki łupku z odciskami roślin i ryb. [80](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) [83](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
@@ -341,6 +387,18 @@ W 1927 roku do szkoły chodziło 85 dzieci. Większość była ewangelicka. Tr
 ![„Landeck/Grenzmark. Ev. Kirche”](assets/pocztowka.webp)
 
 Ten sam kościół na przedwojennej albo wojennej pocztówce. Przed drzewami stoi kilka osób. Zbiory Biblioteki Narodowej, domena publiczna. [43](https://polona.pl/item-view/cb0e1aad-7f44-4e90-a333-2f2c1ce1b5a1)
+
+### Ślusarz z medalem
+
+Jesienią 1932 roku rząd Prus nagrodził ślusarza Kurta Hetebrücka z Lędyczka. Dostał medal pamiątkowy „za ratunek z niebezpieczeństwa”. Kogo ratował i jak, gazeta urzędowa nie podała. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1)
+
+### Skreśleni
+
+Naziści odbierali obywatelstwo ludziom, którzy byli za granicą, a potem zabierali ich majątek. Tak okradali Żydów, którzy uciekli z Niemiec. [152](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Nazwiska drukowała gazeta urzędowa. W kwietniu 1938 roku na liście byli Richard Falck, badacz grzybów z Lędyczka, i jego żona Olga. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QW4C7GFZHBNIVKHDBSU76WRIX32G7GHS?issuepage=1) W marcu 1941 roku wydrukowano nazwiska Emila Krafta, też urodzonego w Lędyczku, i jego żony Elfriede. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DEYIAFWJEQHL4SJBOOGGQGD46NIWISM?issuepage=1) Po pogromie w listopadzie 1938 roku Krafta zamknięto w obozie Buchenwald. W marcu 1939 roku uciekł z żoną do Holandii. Potem zajęły ją Niemcy. Krafta wywieziono do Auschwitz i tam zamordowano we wrześniu 1943 roku. [150](https://de.wikipedia.org/wiki/Emil_Kraft_(Politiker,_1871))
+
+Adwokat Herbert Schönfeldt urodził się w Lędyczku 26 maja 1895 roku. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Pięć dni później gazeta podała, że Adolfowi Schoenfeldowi z Lędyczka urodził się syn. To najpewniej on. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TKHAEILHRUI3ISVR3BEPICVTJ2K2JMUC?issuepage=3) Mieszkał w Berlinie i wyjechał do Szwajcarii. W lipcu 1939 roku urząd skarbowy zajął jego majątek i ogłosił za nim „podatkowy list gończy”. Jako powód podano, że nie zapłacił podatku za wyjazd. Chodziło o ponad dziesięć tysięcy marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Tym podatkiem naziści odbierali majątek Żydom, którzy uciekali. [153](https://de.wikipedia.org/wiki/Reichsfluchtsteuer) W maju 1940 roku Schönfeldt też stracił obywatelstwo. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PSS4JIGHYUZYIBK5MZQTIH2PDVDMHK2J?issuepage=2)
+
+Niektórzy przeżyli. W listopadzie 1945 roku gazeta „Aufbau” z Nowego Jorku zaczęła drukować listę Żydów, którzy żyli w Berlinie. Są na niej trzy osoby urodzone w Lędyczku: Dorothea Bärsdorf z 1866 roku, Doris Bähr z 1872 i Hermann Blum z 1875. Znak przy nazwiskach mówi, że cała trójka wróciła z obozów. Pod adresem Doris Bähr zapisano jeszcze trzy osoby o tym samym nazwisku. One około trzech lat się ukrywały. Czy to krewni, lista nie mówi. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) Znamy tylko pierwszą część listy, z nazwiskami na początku alfabetu.
 
 ### Zima 1945 roku
 
@@ -498,6 +556,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1891** — Pstrągi po cztery kilogramy i pułapka na węgorze. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
+**XI 1891** — H. Sachs wysyła z Lędyczka sukno na ubrania. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6)
+
 **1 I 1894** — Dwa pożary w jedną noc. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n4)
 
 **VI 1894** — Narada landrata o szkołach na wybudowaniach. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4)
@@ -530,6 +590,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 VI 1900** — Tłum wybija szyby w żydowskich mieszkaniach. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4)
 
+**VII 1900** — Von Osten szuka w Lędyczku mądrego ogiera. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGZHZUUPKGBHP3GZZY6X3DRZOV7XK5CV?issuepage=8)
+
+**VI 1903** — Antysemita Böckler nie dostaje w mieście sali na zebranie. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
+
+**XI 1904** — Firma Schönfeldtów kupuje osiem tysięcy metrów sześciennych drewna. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DKCVMSU2OTH6KKUILZKEACKN4BYJLV6?issuepage=5)
+
 **1909** — Przewodnik poleca Lędyczek letnikom. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
 
 **IX 1910** — Członkowie magistratu chcą odejść z urzędów. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_231_165362/page/n5)
@@ -542,11 +608,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [106](https://doi.org/10.5281/zenodo.18330751)
 
+**XI 1924** — Magistrat szuka kogoś, kto założy zakład. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4)
+
 **1 V 1927** — Trzy klasy i 85 dzieci. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
+
+**Jesień 1932** — Medal za ratunek dla ślusarza Kurta Hetebrücka. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1)
+
+**21 IV 1938** — Richard Falck traci niemieckie obywatelstwo. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QW4C7GFZHBNIVKHDBSU76WRIX32G7GHS?issuepage=1)
 
 **XI 1938** — Naziści palą synagogę. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
 
+**21 III 1941** — Obywatelstwo tracą Emil i Elfriede Kraftowie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DEYIAFWJEQHL4SJBOOGGQGD46NIWISM?issuepage=1)
+
 **31 I 1945** — Kompania zwiadowców nie wraca. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763)
+
+**9 XI 1945** — Troje ocalonych z Lędyczka na liście w nowojorskiej gazecie. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21)
 
 **29 VI 1946** — Kościół poświęcono jako katolicki. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
@@ -1142,6 +1218,87 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Głos Koszaliński, nr 58 z 27 II 1970, s. 3](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70239) · PL  
    Porządkowanie grobów wojennych, prochy siedemnastu ułanów spod Lędyczka — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 4 X 1844](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IZHHOF73BU2BNU7BLOSWX2BEJVDY2ZCR?issuepage=4) · DE  
+   s. 4: magistrat Lędyczka szuka lekarza. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+128. [Norddeutsche Allgemeine Zeitung (Berlin), 3 IV 1888, wydanie wieczorne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2ZABP5B5BMF62A432QJKLDERA6ISRKY?issuepage=2) · DE  
+   s. 2: wiadomość z Lędyczka z 1 kwietnia o powodzi. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 IV 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ODW4BFU743DXIAPCLQES76XLSWO47VS?issuepage=22) · DE  
+   s. 22: wpis firmy H. Schoenfeldt w Lędyczku do rejestru — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Berliner Abendpost, 6 XI 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6) · DE  
+   s. 6: ogłoszenie H. Sachsa z Lędyczka, sukno na ubranie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+131. [Berliner Abendpost, 18 II 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VYTCOTAVB5FYM7CIRBQDFAYLI6HYEDMF?issuepage=8) · DE  
+   s. 8: ogłoszenie H. Sachsa, „Kaiser-Anzug”. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+132. [Berliner Morgen-Zeitung, 31 V 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TKHAEILHRUI3ISVR3BEPICVTJ2K2JMUC?issuepage=3) · DE  
+   s. 3: wiadomości rodzinne, syn u Adolfa Schoenfelda w Lędyczku — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Deutsche Tageszeitung (Berlin), 20 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGZHZUUPKGBHP3GZZY6X3DRZOV7XK5CV?issuepage=8) · DE  
+   s. 8: ogłoszenie von Ostena z Lędyczka, który chce kupić ogiera. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+134. [Deutsche Tageszeitung (Berlin), 18 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JFS5RUYO6ZVQPTMRIADAU6O527IKNUTZ?issuepage=11) · DE  
+   s. 11: to samo ogłoszenie dwa dni wcześniej. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+135. [Deutsche Tageszeitung (Berlin), 7 VIII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YNRGMJMTHBRW6TCCVSECOXRXC3Z3VFFX?issuepage=10) · DE  
+   s. 10: ogłoszenie von Ostena z Lędyczka, który szuka miejsca do polowania. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+136. [Hamburger Fremdenblatt, 3 VII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AUNQL2EY7H52XXVFWECAPAI4USGYAW5C?issuepage=18) · DE  
+   s. 18: przedruk ogłoszenia von Ostena z Berlina o sprzedaży ogiera — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Karl Krall, Denkende Tiere, Lipsk 1912, s. 10–13 i 277](https://archive.org/details/denkendetierebei00kral) · DE  
+   Życie Wilhelma von Ostena i kupno Mądrego Hansa jesienią 1900 roku — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Oskar Pfungst, Clever Hans, Nowy Jork 1911](https://www.gutenberg.org/ebooks/33936) · EN  
+   Badanie, które wyjaśniło, skąd koń brał odpowiedzi — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Staatsbürger-Zeitung (Berlin), 18 VI 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2) · DE  
+   s. 2: wyniki wyborów w miastach okręgu. To gazeta antysemicka. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+140. [Staatsbürger-Zeitung (Berlin), 12 VIII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIKPKDXKQYEDDP74LP6DJKXJMHKAYRDK?issuepage=2) · DE  
+   s. 2: zebranie posła Böcklera w Lędyczku Szlacheckim. To gazeta antysemicka. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+141. [Berliner Tageblatt, 8 XI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DKCVMSU2OTH6KKUILZKEACKN4BYJLV6?issuepage=5) · DE  
+   s. 5: firma H. Schönfeldt z Lędyczka kupuje drewno. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+142. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UFANNMUQ4GUPPZ7GOXXM7NTWYNEGSW7Q?issuepage=34) · DE  
+   s. 34: prokura dla Reginy Schoenfeldt — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 X 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Y4HK5BZZVCQ4AJ5EWEX56GRU6KEYIO2?issuepage=18) · DE  
+   s. 18: nowy wspólnik i oddział firmy H. Schoenfeldt w Charlottenburgu — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Deutsche Allgemeine Zeitung (Berlin), 4 XI 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4) · DE  
+   s. 4: magistrat Lędyczka ma ziemię pod przemysł. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+145. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 11 XI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1) · DE  
+   s. 1: medale za ratunek, wśród nagrodzonych Kurt Hetebrück z Lędyczka. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+146. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 IV 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QW4C7GFZHBNIVKHDBSU76WRIX32G7GHS?issuepage=1) · DE  
+   s. 1: lista ludzi pozbawionych obywatelstwa, Richard i Olga Falckowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+147. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) · DE  
+   s. 4: podatkowy list gończy i zajęcie majątku Herberta Schönfeldta. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+148. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 10 V 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PSS4JIGHYUZYIBK5MZQTIH2PDVDMHK2J?issuepage=2) · DE  
+   s. 2: lista ludzi pozbawionych obywatelstwa, Herbert Schoenfeldt. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+149. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DEYIAFWJEQHL4SJBOOGGQGD46NIWISM?issuepage=1) · DE  
+   s. 1: lista ludzi pozbawionych obywatelstwa, Emil i Elfriede Kraftowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+150. [Wikipedia niemiecka, hasło „Emil Kraft (Politiker, 1871)”](https://de.wikipedia.org/wiki/Emil_Kraft_(Politiker,_1871)) · DE  
+   Życie Emila Krafta: Buchenwald, ucieczka do Holandii w 1939 roku, śmierć w Auschwitz 24 IX 1943 — Opracowanie wtórne · odczyt XII 2026
+
+151. [Aufbau (Nowy Jork), 9 XI 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) · DE  
+   s. 28 (w portalu strona 21): lista Żydów żyjących w Berlinie, stan z 15 sierpnia 1945 roku — Tekst rozpoznany maszynowo · XII 2026
+
+152. [Wikipedia, ustawa z 14 lipca 1933 roku o odbieraniu obywatelstwa](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) · DE  
+   Kogo dotyczyła i jak naziści używali jej przeciw Żydom na emigracji — Sprawdzone · XII 2026
+
+153. [Wikipedia, Reichsfluchtsteuer](https://de.wikipedia.org/wiki/Reichsfluchtsteuer) · DE  
+   Podatek od wyjazdu z Niemiec i jego użycie przeciw Żydom — Sprawdzone · XII 2026
 
 ## O opracowaniu
 
