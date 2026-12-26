@@ -256,6 +256,14 @@ Notatka o sprzedaży apteki. Zaczyna się od słów „Schon wieder”, czyli �
 
 W październiku tego samego roku ktoś wlał naftę do studni. Należała do gospodarza Trappa z Lędyczka Szlacheckiego, wsi za rzeką. Gazeta napisała, że zrobiono to z zemsty. Za co, nie wyjaśniła. Sprawcy jeszcze nie znano. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 160 wpisów z miejscem Landeck w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Laudeck. To 133 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 33 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [106](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Wilhelm Schwalbe, Karl Hardke. Z 1915 roku: Karl Buchholz, Alfred Riedel, Wilh. Klagge, Alfr. Leisdorf, Carl Friedrich Woike, Emil Nimtz, Willi Lewy, Friedr. Bendlin, Robert Krüger. Z 1916 roku: Otto Vogler, Rudolf Köhnke, Robert Rothenberg, August Krumrey, Otto Malchow, Emil Hartmann, Oskar Rechner, Max Zawadtke, August Kaps. Z 1917 roku: Adolf Rechner, Bruno Brehmer, Hermann Schallhorn, Max Woydziak, Paul Cörlin, Bruno Holländer, Johann Schulz. Z 1918 roku: Friedrich Dummer, Moritz Lippmann, Willi Holznagel. Z 1919 roku: Hans Templin, Paul Kaleschke, Wilhelm Kath. [106](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Jedna wiadomość była dobra. Adolf Baer był 15 września 1914 roku na liście zaginionych. Lista z 25 września podała, że wrócił. [106](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ### Trzy klasy
 
 W 1887 roku miejska szkoła miała 139 uczniów i trzech nauczycieli. Najstarszy, Theodor Roth, miał 65 lat. Pomagali mu Gustav Bußian i Eugen Schulz. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) Bußian kilka lat wcześniej wysłał syna do progimnazjum w Debrznie. Szkole podarował dwa piękne kawałki łupku z odciskami roślin i ryb. [80](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) [83](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
@@ -427,6 +435,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1912** — Apteka sprzedana za 74 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
 
 **X 1912** — Nafta w studni w Lędyczku Szlacheckim. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8)
+
+**1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [106](https://doi.org/10.5281/zenodo.18330751)
 
 **1 V 1927** — Trzy klasy i 85 dzieci. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
@@ -961,6 +971,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [„Die Presse”, Toruń, nr 245, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8) · DE  
    Wiadomość z Lędyczka z 14 października: nafta w studni — Odczyt ze skanu · XII 2026
+
+106. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 160 wpisów z miejscem Landeck, Kreis Schlochau, 133 różne nazwiska z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Laudeck. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
