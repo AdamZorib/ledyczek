@@ -186,7 +186,7 @@ Wiosną 1888 roku śnieg stopniał nagle. Szczyra, Debrzynka i Gwda wylały i�
 
 W Lędyczku woda przyszła 29 marca, w czwartek przed Wielkanocą. Przez dwa następne dni ciągle rosła i zerwała cztery duże mosty. Z trzech domów ludzie ledwo zdążyli wyjść, zanim runęły. Czternaście rodzin zostało bez dachu nad głową. Mieszkańcy pracowali dzień i noc i nikt nie zginął. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2ZABP5B5BMF62A432QJKLDERA6ISRKY?issuepage=2)
 
-Jesienią 1891 roku pochowano dawnego burmistrza Joppena. Rządził miastem dwanaście lat. W czerwcu zdążył jeszcze obchodzić złote wesele. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_232_245808)
+Jesienią 1891 roku pochowano dawnego burmistrza Joppena. Rządził miastem dwanaście lat. W czerwcu zdążył jeszcze obchodzić złote wesele. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_232_245808) Innego burmistrza, Hempela, miasto straciło, bo wybrano go gdzie indziej. 26 lipca 1890 roku radni [Czarnego](https://adamzorib.github.io/czarne/miasto/index.html) wybrali go na swojego burmistrza. [154](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1) Najpewniej był to Bernhard Hempel, urodzony w [Strzeczonie](https://adamzorib.github.io/strzeczona/#burmistrz) w 1860 roku. Z Czarnego przeszedł w 1896 roku do Jastrowia. [155](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=245) [156](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49)
 
 ### Kościół, którego pastor nie zobaczył
 
@@ -553,6 +553,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 IX 1886** — Poświęcenie nowego kościoła. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 **III 1888** — Wylewają trzy rzeki. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
+
+**26 VII 1890** — Czarne wybiera burmistrza Hempela z Lędyczka na swojego burmistrza. [154](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
 
 **II 1891** — Pstrągi po cztery kilogramy i pułapka na węgorze. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
@@ -1299,6 +1301,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 153. [Wikipedia, Reichsfluchtsteuer](https://de.wikipedia.org/wiki/Reichsfluchtsteuer) · DE  
    Podatek od wyjazdu z Niemiec i jego użycie przeciw Żydom — Sprawdzone · XII 2026
+
+154. [„Der Gesellige”, Grudziądz, nr 174, 29 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1) · DE  
+   Wiadomość z Czarnego z 27 lipca: wybór burmistrza Hempela z Lędyczka — Odczyt ze skanu · XII 2026
+
+155. [Amtsblatt der Regierung zu Marienwerder, 1896](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=245) · DE  
+   S. 117: burmistrz Hempel z Czarnego wybrany na burmistrza Jastrowia — Odczyt ze skanu · XII 2026
+
+156. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49) · DE  
+   S. 48: Bernhard Hempel, urodzony w Strzeczonie w 1860 roku, burmistrz Jastrowia — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
