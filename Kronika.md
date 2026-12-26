@@ -20,7 +20,7 @@ Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znalezion
 
 ### Clawko Kaszuba
 
-11 stycznia 1350 roku komtur, czyli krzyżacki zarządca [Człuchowa](https://adamzorib.github.io/czluchow/), dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i ryby na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+11 stycznia 1350 roku komtur, czyli krzyżacki zarządca Człuchowa, dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i ryby na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![Młyn dla Clawka Kaszuby](assets/mlyn1350.webp)
 
@@ -70,6 +70,18 @@ Młynarz Ertman Szmet pokazał urzędnikom stary przywilej. Płacił czynsz, a 
 
 Zapis o młynie na Szczyrze, tu nazwanej Cerą. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
+### Trasa numer 52
+
+W 1686 roku wyszedł po niemiecku przewodnik dla podróżnych. Są w nim listy miejscowości, a przy nazwach odległości w milach. Trasa numer 52 prowadzi z Gdańska do Frankfurtu nad Odrą. Do Skarszew jest pięć mil, stamtąd do Człuchowa piętnaście, a z Człuchowa do Lędyczka cztery, czyli około trzydziestu kilometrów. Lędyczek jest trzeci na tej liście. [108](https://www.digitale-sammlungen.de/de/view/bsb11249612?page=1129)
+
+Przy wielu nazwach stoi skrót „st.”, najpewniej od niemieckiego słowa „Stadt”, miasto. Przy Człuchowie jest „sch.”, najpewniej od słowa „Schloss”, zamek. Przy Lędyczku nie ma żadnego skrótu, tak jak przy trzech innych nazwach na tej trasie. [108](https://www.digitale-sammlungen.de/de/view/bsb11249612?page=1129)
+
+![„52. Von Danzig nach Frankfurt an der Oder”](assets/u_poczta1686.webp)
+
+Po polsku: 52. Z Gdańska do Frankfurtu nad Odrą. Trzeci od góry jest Landeck, czyli Lędyczek. [108](https://www.digitale-sammlungen.de/de/view/bsb11249612?page=1129)
+
+W 1900 roku gazeta z Grudziądza opisała jeszcze starszą drogę. W 1616 roku Jan Zygmunt, władca Brandenburgii, urządził kurs gońców z Berlina do Królewca. Przez późniejsze Prusy Zachodnie wiódł od Landeck przez Neuhof, Gardeję i Kwidzyn do Dzierzgonia. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_053_260152/page/n1) Powiatu gazeta nie podała. Najpewniej chodzi o Lędyczek. Leżał na skraju tej prowincji, a droga z Berlina do Królewca prowadziła tędy także w 1836 roku. [88](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14)
+
 ### Rozebrany kościół
 
 Mieszkańcy byli ewangelikami, ale wieś należała do katolickiego króla. W połowie XVII wieku drewniany kościół katolicki stał otwarty i pusty. Na początku XVIII wieku ewangelicy bez zgody władz postawili własny we dworze za rzeką. W 1721 roku musieli go rozebrać, a pastor wyjechał za granicę. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Nazywał się Jakob Grützmacher. Po nim w niedziele czytał ludziom kazania nauczyciel. W 1740 roku i on musiał wyjechać. Szkolny druk z 1894 roku, z którego to wiemy, pisze o domu modlitwy zniszczonym w 1722 roku. [98](https://www.digitale-sammlungen.de/de/view/bsb11495564?page=19) Potem ewangelicy chodzili na nabożeństwa na Pomorze, do Wallachsee albo Lumzow. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
@@ -77,6 +89,8 @@ Mieszkańcy byli ewangelikami, ale wieś należała do katolickiego króla. W p
 ### Drugi Lędyczek
 
 Za Debrzynką leżała osobna wieś z dworem: Adl. Landeck, Lędyczek Szlachecki, dawniej zwany też Downicą. Miała innego pana i inny powiat. Oba Lędyczki połączono dopiero po drugiej wojnie światowej. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+
+W lesie koło Sierpowa stała jeszcze jedna wieś o tej nazwie, Lędyczek III. Po wojnie zostały z niej fundamenty i cegły ze spalonych domów. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) Opisujemy ją w [kronice Sierpowa](https://adamzorib.github.io/sierpowo/#ledyczek3).
 
 ## 1772–1871 · Miasteczko, które tkało sukno
 
@@ -131,6 +145,14 @@ Fragment opisu podróży. „Landeck, Schlochau” na początku trzeciego wiersz
 ### Trzy dary
 
 Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpowo](https://adamzorib.github.io/sierpowo/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i Ostrza. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Pierwszym pastorem był Gustav Adolf Henkel. Służył tu około czterdziestu lat. Jedno źródło podaje, że do 1866 roku, drugie, że do 1868. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [81](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n21) [82](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n10) W 1839 roku kościół wypiękniał. Rolnik Johann Hahlweg dał szklany żyrandol. Młynarz Johann Räther przyniósł zielony jedwab na ołtarz. Sukiennik Andreas Zöpke zza rzeki kupił żyrandol z mosiądzu, najdroższy, za około 25 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687) [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+
+### Czeladnik w jeziorze
+
+1 sierpnia 1846 roku Carl Zupke z Lędyczka tonął w jeziorze pod Człuchowem. Był czeladnikiem siodlarskim. Wyciągnął go Michael Gottlieb Schulz, uczeń młynarski z Czarnego. Ryzykował przy tym własne życie. Urząd w Kwidzynie dał mu nagrodę w pieniądzach i pochwalił go w swoim dzienniku. [111](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617) Jak Zupke znalazł się w wodzie, nie wiemy.
+
+![„Vom Ertrinken gerettet”](assets/u_zupke1846.webp)
+
+Po polsku: uratował przed utonięciem. Pochwała urzędu dla ucznia młynarskiego z Czarnego. [111](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617)
 
 ### Trzy mile krócej
 
@@ -196,7 +218,13 @@ Przed Bożym Narodzeniem 1894 roku pewna firma z Berlina ogłaszała się w g
 
 ### Bal i rachunek
 
-1 czerwca 1897 roku ulicami szedł uroczysty pochód. Żydzi przenosili się ze starego domu modlitwy do nowej synagogi. Kazanie powiedział rabin Grabowski z Chojnic. Potem był obiad, a wieczorem koncert i bal. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
+Stara synagoga groziła zawaleniem. 25 lipca 1895 roku policja zamknęła ją na wniosek powiatowego inspektora budowlanego. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_175_257457/page/n5) Gmina żydowska dokupiła ziemi, żeby powiększyć plac budowy. Na początku stycznia 1896 roku chciała już na dobre zacząć. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4) W maju stara synagoga była rozebrana. Nowa miała być gotowa do 1 października. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_112_257675/page/n4)
+
+![„Polizeilich geschlossen”](assets/u_synagoga1895.webp)
+
+Po polsku: zamknięta przez policję. Wiadomość o starej synagodze. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_175_257457/page/n5)
+
+Otwarto ją 1 czerwca 1897 roku. Ulicami szedł uroczysty pochód ze „starego domu Bożego”, jak pisze gazeta, do nowej synagogi. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500) Dawnej synagogi już wtedy nie było. Przez ten czas Żydzi modlili się najpewniej w innym domu. Kazanie powiedział rabin Grabowski z Chojnic. Potem był obiad, a wieczorem koncert i bal. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
 
 ![Pochód, kazanie, obiad i bal](assets/synagoga1897.webp)
 
@@ -214,6 +242,22 @@ W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł ry
 
 O lekarza nie było łatwo. W marcu 1876 roku miasto szukało go przez ogłoszenie w piśmie dla lekarzy. [95](https://www.digitale-sammlungen.de/de/view/bsb11325985?page=164) W sierpniu 1899 roku, prawie rok po ogłoszeniu piekarza, doktor Tiburtius zawiadomił w gazecie, że osiadł w Lędyczku. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3) Czy zamieszkał u Liesacka, nie wiemy.
 
+### Wiklina i sto książek
+
+Na początku września 1897 roku gazeta opisała nowy pomysł burmistrza Hessego. Na jego prośbę izba rolnicza przysłała nauczyciela uprawy wikliny, czyli wierzby na kosze. Na wykład przyszło wielu słuchaczy. Nauczyciel ocenił, że tutejsza ziemia bardzo się do tego nadaje. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_210_264726/page/n2) Na początku grudnia kilku gospodarzy miało już przekopane małe kawałki pola. Sadzonki chcieli wsadzić wiosną. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4) Czy wiklina się udała, nie wiemy.
+
+W październiku 1898 roku Lędyczek miał już bibliotekę ludową. Postarał się o nią Hesse. Sto tomów dało towarzystwo, które szerzyło oświatę. Kosztowało to sześć marek rocznie. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_249_259310/page/n1)
+
+### Zasypany śniegiem
+
+Pod koniec listopada 1897 roku wędrowny czeladnik zobaczył wieczorem w lesie ognisko. Palili je robotnicy leśni z Wallachsee. Usiadł obok, żeby się ogrzać, i zasnął. W nocy spadł śnieg. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4)
+
+Rano robotnicy znaleźli go zasypanego i prawie zamarzniętego. Ocucili go. Gazeta napisała, że to śnieg go uratował. Zawieziono go do gospody w Lędyczku, a następnego dnia mógł wędrować dalej. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4) Jak się nazywał, nie wiemy.
+
+![„Der in der Nacht gefallene Schnee war sein Retter”](assets/u_czeladnik1897.webp)
+
+Po polsku: uratował go śnieg, który spadł w nocy. Na początku jest wiadomość o wiklinie. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4)
+
 ### Ognisty miecz
 
 We wtorek wieczorem, 11 października 1898 roku, zobaczono w Lędyczku światło na wschodnim niebie. Miało kształt ognistego miecza i stało w gwiazdozbiorze Woźnicy. Trwało około pół godziny. O 22.50 zgasło. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Co to było, gazeta nie napisała.
@@ -227,6 +271,14 @@ Notatka o świetle „w kształcie ognistego miecza”. [94](https://archive.o
 30 listopada 1898 roku aptekarz Keller z Lędyczka świętował pięćdziesiąt lat pracy. Miał siedemdziesiąt dwa lata. Rano zaśpiewał mu chór. Koło południa przyszli landrat Kersten, przedstawiciele miasta, rada kościelna i nauczyciele. Landrat wręczył mu order Czerwonego Orła czwartej klasy. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4)
 
 Keller był radnym i zastępcą burmistrza, kierował też komisją szkolną. Zrezygnował dwa lata wcześniej, bo chorował. Gazeta napisała, że szczególnie zasłużył się przy budowie nowego kościoła. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4)
+
+### Noc wybitych szyb
+
+W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę. Antysemici opowiadali, że zabili go Żydzi dla krwi. To było kłamstwo. Najwyższe komisje lekarskie orzekły później, że chłopca uduszono. [120](https://www.digitale-sammlungen.de/de/view/bsb00000906?page=336) Na początku maja w sąsiednich [Cierzniach](https://adamzorib.github.io/cierznie/#wesele1900) ludzie obrzucili kamieniami dom żydowskiego handlarza. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) O całej sprawie piszemy w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#rok1900).
+
+W czwartek 21 czerwca wieczorem zamieszki wybuchły w Lędyczku. Hałaśliwy tłum wybił okna w kilku żydowskich mieszkaniach. Policja w miasteczku była bezsilna. Pomógł jej dopiero żandarm z Cierzni. Około pierwszej w nocy przywrócono spokój. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4)
+
+Gazeta z Grudziądza powtórzyła zarzut przeciw żydowskiemu szklarzowi. Dzień wcześniej miał o drobiazg poranić twarz podpitemu woźnicy i tym rozzłościć ludzi. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4) Czy tak było, nie wiemy. Co mówił szklarz, gazeta nie podała. Szyby wybito jednak kilku rodzinom, nie jednemu człowiekowi. O Chojnicach w tej wiadomości nie ma ani słowa. Nie wiemy też, czy ktoś odpowiedział za wybite szyby.
 
 ### Syn aptekarza i syn kupca
 
@@ -316,9 +368,19 @@ W 1966 roku ciężko zachorował Stanisław Stój, starszy już człowiek. Żo
 
 Usłyszała ich Halinka Gajewska, czternastoletnia harcerka. Weszła i została. Sprzątała, gotowała, chodziła do sklepu. Pan Stanisław napisał o niej do komendy harcerzy w Złotowie. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66211)
 
+### Wełna na Kościelnej
+
+W kwietniu 1967 roku w Lędyczku przerabiano wełnę, tak jak w czasach sukienników. Wytwórnia przy ulicy Kościelnej 2 ogłosiła w gazecie, że grępluje i przędzie wełnę dla hodowców owiec. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66457) Gręplować to znaczy rozczesywać wełnę przed przędzeniem.
+
 ### O dwadzieścia dwa procent więcej
 
 Latem 1967 roku w Lędyczku mieszkały 532 osoby. 3 lipca do szkoły przyjechała kolonia dla młodzieży z gdańskiego przedsiębiorstwa robót czerpalnych i podwodnych. Do 27 lipca w mieście było więc 651 osób. Gazeta żartowała, że ludność najmniejszego miasta w kraju wzrosła o ponad 22 procent. Potem na cztery dni wróciła do normy, a od 1 sierpnia znowu przybyło ponad 22 procent. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698) Najpewniej przyjechała następna grupa.
+
+### „Saragossa”
+
+Latem 1968 roku gazeta pytała gości o wakacje w województwie. Wykładowca filozofii i logiki ze szkoły muzycznej w Łodzi trzeci rok z rzędu przyjechał do Lędyczka. Znosił niewygody, „byle być jak najbliżej ryb”. W Gwdzie łowił pstrągi na muchę. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68629)
+
+„Lędyczek przypomina mi nocą… Saragossę”, powiedział. Saragossa to wielkie miasto w Hiszpanii. W dzień, jego zdaniem, miasteczko nie zachwycało. Do porządku na chodnikach i skwerach wystarczyłyby „łopaty i chętne ręce”. Najbardziej złościło go, że autobus do Gdańska w ogóle się tu nie zatrzymywał. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68629)
 
 ### Autobus na sylwestra
 
@@ -331,6 +393,8 @@ W czerwcu 1970 roku przyjechał reporter. „Nie miasteczko, a miasto”, pop
 ### Osiemnaście osób
 
 W 1969 roku mieszkańcy odnowili pokoje, bo „Gromada” obiecała wczasowiczów. Nie przyjechał nikt. W 1971 roku spróbowali jeszcze raz, z Funduszem Wczasów Pracowniczych. Na pierwszy turnus przyjechało osiemnaście osób. Na drugi osiemdziesiąt trzy, na trzeci siedemdziesiąt osiem. Gospodynie witały ich gorącym mlekiem i pożyczały garnki. Poza nadleśnictwem nikt nie miał łazienki ani wodociągu, więc wczasowicz z Bytomia radził, żeby myć się w łaźni betoniarni. Goście chcieli wysłać kartki z najmniejszego miasta w Polsce. Nie było ani jednej. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061) Tego samego lata przyjechali młodzi ludzie z Warszawy. Ich spotkanie z miasteczkiem nazwano „Spotkanie liliputa z gigantem”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71073)
+
+W czerwcu 1972 roku młodzież z Warszawy przyjechała znowu. W niedzielę był film i koncert dla mieszkańców. W poniedziałek goście porządkowali miasteczko i zagrali w piłkę z miejscową młodzieżą. To był rewanż, bo rok wcześniej Warszawa przegrała. Gazeta nazwała tamtą porażkę „sromotną”. Wieczorem było ognisko „Lędyczek w gościnie w Warszawie”. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71823) Jaki był wynik rewanżu, gazeta nie podała.
 
 ### Koniec miasta
 
@@ -386,6 +450,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1664** — Dziewięć rodzin wraca z Pomorza. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
+**1686** — Przewodnik prowadzi z Gdańska do Frankfurtu przez Lędyczek. [108](https://www.digitale-sammlungen.de/de/view/bsb11249612?page=1129)
+
 **1721** — Ewangelicy muszą rozebrać swój kościół. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 **5 V 1773** — Żydzi z trzech miasteczek piszą do króla. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453)
@@ -408,6 +474,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1839** — Dwa żyrandole i zielony jedwab. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
 
+**1 VIII 1846** — Uczeń młynarski z Czarnego ratuje czeladnika z Lędyczka. [111](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617)
+
 **3 XI 1849** — Sejm w Berlinie rozmawia o kolei przez Lędyczek. [91](https://www.digitale-sammlungen.de/de/view/bsb10517734?page=420)
 
 **9 IV 1869** — Rada wychodzi z sali. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
@@ -428,13 +496,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 VI 1895** — Rolnik Holländer zostaje królem strzelców. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384)
 
+**25 VII 1895** — Policja zamyka starą synagogę. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_175_257457/page/n5)
+
+**V 1896** — Stara synagoga jest rozebrana. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_112_257675/page/n4)
+
 **1 VI 1897** — Otwarcie nowej synagogi. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
 
+**IX 1897** — Gazeta pisze o wykładzie o uprawie wikliny. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_210_264726/page/n2)
+
+**XI 1897** — Robotnicy leśni ratują zasypanego śniegiem czeladnika. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4)
+
 **11 X 1898** — Światło na niebie w kształcie ognistego miecza. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4)
+
+**X 1898** — Biblioteka ludowa, sto tomów. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_249_259310/page/n1)
 
 **30 XI 1898** — Aptekarz Keller świętuje pięćdziesiąt lat pracy. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4)
 
 **VIII 1899** — W mieście osiada doktor Tiburtius. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3)
+
+**21 VI 1900** — Tłum wybija szyby w żydowskich mieszkaniach. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4)
 
 **1909** — Przewodnik poleca Lędyczek letnikom. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
 
@@ -474,9 +554,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1967** — Kolonia powiększa miasto o ponad 22 procent. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66698)
 
+**VII 1968** — Gość z Łodzi porównuje Lędyczek nocą do Saragossy. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68629)
+
 **1 I 1970** — Porzucony autobus. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
 
 **lato 1971** — Pierwsi wczasowicze z Funduszu Wczasów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061)
+
+**12 VI 1972** — Warszawa gra z Lędyczkiem rewanż w piłkę. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71823)
 
 **1 I 1973** — Lędyczek przestaje być miastem. [53](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19720500327)
 
@@ -987,6 +1071,54 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Die Presse”, Toruń, nr 231, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_231_165362/page/n5) · DE  
    Wiadomość z Lędyczka z 29 września: członkowie magistratu chcą odejść — Odczyt ze skanu · XII 2026
+
+108. [Der getreue Reiß-Gefert durch Ober- und Nieder-Teutschland, 1686](https://www.digitale-sammlungen.de/de/view/bsb11249612?page=1129) · DE  
+   S. 19, trasa 52 „Von Danzig nach Frankfurt an der Oder”: Schoneck 5, Schlochau 15, Landeck 4 mile — Odczyt ze skanu · XII 2026
+
+109. [„Der Gesellige”, Grudziądz, nr 53, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_053_260152/page/n1) · DE  
+   Artykuł o dziejach poczty: kurs gońców Berlin–Królewiec z 1616 roku przez Landeck. Powiatu przy Landeck nie podano, źródła artykuł nie wymienia — Odczyt ze skanu · XII 2026
+
+110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, nr 9 z 2 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) · PL  
+   S. 4: reportaż o spalonej wsi Lędyczek III — Odczyt ze skanu · XII 2026
+
+111. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617) · DE  
+   S. 163 drugiej części tomu, ogłoszenie z 18 września: pochwała i nagroda dla ucznia młynarskiego, który uratował czeladnika z Landeck — Odczyt ze skanu · XII 2026
+
+112. [„Der Gesellige”, Grudziądz, nr 175, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_175_257457/page/n5) · DE  
+   Wiadomość z Landeck z 26 lipca: policja zamknęła synagogę. Powiatu nie podano, ale notatka pasuje do budowy z lat 1896–1897 — Odczyt ze skanu · XII 2026
+
+113. [„Der Gesellige”, Grudziądz, nr 4, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_004_257363/page/n4) · DE  
+   Wiadomość z Landeck z 2 stycznia: gmina żydowska dokupiła ziemi pod nową synagogę — Odczyt ze skanu · XII 2026
+
+114. [„Der Gesellige”, Grudziądz, nr 112, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_112_257675/page/n4) · DE  
+   Wiadomość z Landeck z 9 maja: stara synagoga rozebrana. W tej samej notatce aptekarz Keller, znany z Lędyczka — Odczyt ze skanu · XII 2026
+
+115. [„Der Gesellige”, Grudziądz, nr 210, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_210_264726/page/n2) · DE  
+   Wiadomość z Landeck z 6 września: wykład o uprawie wikliny — Odczyt ze skanu · XII 2026
+
+116. [„Der Gesellige”, Grudziądz, nr 283, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4) · DE  
+   Wiadomość z Landeck z 1 grudnia, koniec na następnej stronie: pola pod wiklinę i czeladnik zasypany śniegiem — Odczyt ze skanu · XII 2026
+
+117. [„Der Gesellige”, Grudziądz, nr 249, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_249_259310/page/n1) · DE  
+   Wiadomość z Landeck z 20 października: biblioteka ludowa — Odczyt ze skanu · XII 2026
+
+118. [„Der Gesellige”, Grudziądz, nr 145, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4) · DE  
+   Wiadomość z Landeck z 22 czerwca: wybite szyby w żydowskich mieszkaniach. Powiatu nie podano, na Lędyczek wskazuje żandarm z Peterswalde, czyli Cierzni — Odczyt ze skanu · XII 2026
+
+119. [„Der Gesellige”, Grudziądz, nr 104, 5 V 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) · DE  
+   Wiadomość z 3 maja o napadzie na dom handlarza Lewinskiego w Peterswalde, czyli w Cierzniach — Odczyt ze skanu · XII 2026
+
+120. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 1902](https://www.digitale-sammlungen.de/de/view/bsb00000906?page=336) · DE  
+   Sprawa zabójstwa w Chojnicach. To samo źródło podaje kronika Człuchowa w rozdziale „Rok 1900: kłamstwo” — Odczyt ze skanu · XII 2026
+
+121. [Głos Koszaliński, nr 101 (4519) z 27 IV 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66457) · PL  
+   Ogłoszenia drobne: gręplowanie i przędzenie wełny, Lędyczek, Kościelna 2 — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Głos Koszaliński, nr 176 (4896) z 23 VII 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68629) · PL  
+   S. 4, „O Ziemi Koszalińskiej powiedzieli nam”: gość z Łodzi o Lędyczku — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Głos Koszaliński, nr 165 (6206) z 13 VI 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71823) · PL  
+   Młodzież z Warszawy w Lędyczku, „Spotkanie liliputa z gigantem” — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
