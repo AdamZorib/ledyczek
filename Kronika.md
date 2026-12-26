@@ -414,13 +414,35 @@ Jesienią 1932 roku rząd Prus nagrodził ślusarza Kurta Hetebrücka z Lędyc
 
 Naziści odbierali obywatelstwo ludziom, którzy byli za granicą, a potem zabierali ich majątek. Tak okradali Żydów, którzy uciekli z Niemiec. [152](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Nazwiska drukowała gazeta urzędowa. W kwietniu 1938 roku na liście byli Richard Falck, badacz grzybów z Lędyczka, i jego żona Olga. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QW4C7GFZHBNIVKHDBSU76WRIX32G7GHS?issuepage=1) W marcu 1941 roku wydrukowano nazwiska Emila Krafta, też urodzonego w Lędyczku, i jego żony Elfriede. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DEYIAFWJEQHL4SJBOOGGQGD46NIWISM?issuepage=1) Po pogromie w listopadzie 1938 roku Krafta zamknięto w obozie Buchenwald. W marcu 1939 roku uciekł z żoną do Holandii. Potem zajęły ją Niemcy. Krafta wywieziono do Auschwitz i tam zamordowano we wrześniu 1943 roku. [150](https://de.wikipedia.org/wiki/Emil_Kraft_(Politiker,_1871))
 
-Adwokat Herbert Schönfeldt urodził się w Lędyczku 26 maja 1895 roku. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Pięć dni później gazeta podała, że Adolfowi Schoenfeldowi z Lędyczka urodził się syn. To najpewniej on. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TKHAEILHRUI3ISVR3BEPICVTJ2K2JMUC?issuepage=3) Mieszkał w Berlinie i wyjechał do Szwajcarii. W lipcu 1939 roku urząd skarbowy zajął jego majątek i ogłosił za nim „podatkowy list gończy”. Jako powód podano, że nie zapłacił podatku za wyjazd. Chodziło o ponad dziesięć tysięcy marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Tym podatkiem naziści odbierali majątek Żydom, którzy uciekali. [153](https://de.wikipedia.org/wiki/Reichsfluchtsteuer) W maju 1940 roku Schönfeldt też stracił obywatelstwo. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PSS4JIGHYUZYIBK5MZQTIH2PDVDMHK2J?issuepage=2)
+Adwokat Herbert Schönfeldt urodził się w Lędyczku 26 maja 1895 roku. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Pięć dni później gazeta podała, że Adolfowi Schoenfeldowi z Lędyczka urodził się syn. To najpewniej on. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TKHAEILHRUI3ISVR3BEPICVTJ2K2JMUC?issuepage=3) Mieszkał w Berlinie i wyjechał do Szwajcarii. W lipcu 1939 roku urząd skarbowy zajął jego majątek i ogłosił za nim „podatkowy list gończy”. Jako powód podano, że nie zapłacił podatku za wyjazd. Chodziło o ponad dziesięć tysięcy marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Tym podatkiem naziści odbierali majątek Żydom, którzy uciekali. [153](https://de.wikipedia.org/wiki/Reichsfluchtsteuer) W maju 1940 roku Schönfeldt też stracił obywatelstwo. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PSS4JIGHYUZYIBK5MZQTIH2PDVDMHK2J?issuepage=2) W grudniu na takiej liście był Georg Falck, urodzony w Lędyczku 10 sierpnia 1878 roku. [177](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MSSY6H5BMNXFMYXXZGL2MYMJA7M7XQC?issuepage=1) Czy był rodziną badacza grzybów, nie wiemy.
 
 Niektórzy przeżyli. W listopadzie 1945 roku gazeta „Aufbau” z Nowego Jorku zaczęła drukować listę Żydów, którzy żyli w Berlinie. Są na niej trzy osoby urodzone w Lędyczku: Dorothea Bärsdorf z 1866 roku, Doris Bähr z 1872 i Hermann Blum z 1875. Znak przy nazwiskach mówi, że cała trójka wróciła z obozów. Pod adresem Doris Bähr zapisano jeszcze trzy osoby o tym samym nazwisku. One około trzech lat się ukrywały. Jeden z tej trójki, Salli Bähr, urodził się w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#bahr1945). Czy to krewni, lista nie mówi. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) Znamy tylko pierwszą część listy, z nazwiskami na początku alfabetu.
 
 ### Olszowa Łąka
 
 Na początku 1939 roku murarz Richard Ristow z Lędyczka poprosił sąd, żeby wykreślić z ksiąg dawnego właściciela małej łąki. Nazywała się Ellerwiese, czyli Olszowa Łąka, i miała niecałe dziewięć arów. W księgach wciąż zapisany był Karl Dumke. Sąd wezwał jego albo spadkobierców na 2 maja, na dziesiątą rano. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWXFY57ATE5BAMSK4VRD4D73X4X55TAU?issuepage=6) Czy ktoś przyszedł, nie wiemy.
+
+### Rodziny Bähr i Gerwin
+
+Bracia Sally i Leo Bährowie urodzili się w Lędyczku, Sally w 1886 roku, Leo w 1895. Ich żony, Selma i Erna z domu Freundlich, były siostrami i pochodziły z [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). [173](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) [175](https://spurenimvest.de/2024/03/09/gerwin-klara/) Henny, córka Sally’ego i Selmy, przyszła na świat w [Czarnem](https://adamzorib.github.io/czarne/miasto/) w 1920 roku. Edith, córka Leo i Erny, urodziła się w Lędyczku dwa lata później. [172](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) W maju 1939 roku obie rodziny mieszkały w Czarnem. Trzecia siostra, Klara, mieszkała wtedy w Lędyczku z mężem Siegfriedem Gerwinem. [175](https://spurenimvest.de/2024/03/09/gerwin-klara/)
+
+Obie dziewczyny pracowały w Szczecinie, jako pomoce domowe. 13 lutego 1940 roku wywieziono je stamtąd pod Lublin. Edith miała siedemnaście lat, Henny dziewiętnaście. Trafiły do getta w Piaskach. Przy obu ktoś dopisał na liście po niemiecku: „wysiedlona, kwiecień 1942”. [172](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) Dokąd je zabrano, lista nie mówi. Od marca 1942 roku Niemcy wywozili Żydów z Lublina do obozu zagłady w Bełżcu. [176](https://de.wikipedia.org/wiki/Ghetto_Lublin)
+
+21 lutego 1940 roku także rodziców i Gerwinów zabrano do Piły, a następnego dnia do Neuendorf w Brandenburgii. [175](https://spurenimvest.de/2024/03/09/gerwin-klara/) Dawniej uczono tam żydowską młodzież rolnictwa. Od 1941 roku był to obóz pracy przymusowej. [173](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Wśród wywiezionych była Johanna Gerwin z domu Lachmann, szwagierka Klary, urodzona w Lędyczku w 1895 roku. Tu przyszło też na świat czworo młodych Gerwinów, w latach 1923–1928. 2 kwietnia 1942 roku zatrzymano wszystkich i ciężarówkami zawieziono do sali gimnastycznej we Frankfurcie nad Odrą. [175](https://spurenimvest.de/2024/03/09/gerwin-klara/) Następnego dnia wywieziono ich do getta w Warszawie, także Hildegard Bähr, urodzoną w Lędyczku w 1923 roku. [173](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Późniejszych wiadomości o nich nie znaleźliśmy.
+
+Tym samym transportem, z obozu pracy leśnej w Treplinie, wywieziono Ludwiga Schönfelda i Paulę Schönfeld z domu Brenner. Paula urodziła się najpewniej w Lędyczku w 1904 roku. [173](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html)
+
+Blume Jastrow z domu Bähr miała 62 lata, kiedy w 1940 roku trzymano ją w obozie przejściowym w Poznaniu. Przywożono tam Żydów z Piły. [170](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Potem trafiła do „żydowskiego domu pracy” w Radinkendorf, pod nadzór gestapo. [171](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) 14 kwietnia 1942 roku ją też wywieziono do Warszawy. [174](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html)
+
+Na listach stoi samo „Landeck”, a miast o tej nazwie było kilka. Przy Gerwinach opracowanie dodaje powiat człuchowski. [175](https://spurenimvest.de/2024/03/09/gerwin-klara/) Blume przywieziono do Poznania z rejencji pilskiej, a do niej należał Lędyczek. [170](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Do Treplina też trafiali Żydzi z tej rejencji. Dlatego piszemy o Pauli „najpewniej”. [175](https://spurenimvest.de/2024/03/09/gerwin-klara/)
+
+### Z Lędyczka do Berlina
+
+Dora Jacoby z domu Bottstein, córka krawca, urodziła się w Lędyczku w 1862 roku. Kiedy miała około ośmiu lat, rodzina przeniosła się do Berlina. Dora też została krawcową. W czerwcu 1942 roku w obozie Sachsenhausen zamordowano jej męża Bertholda. W sierpniu wywieziono ją do getta w Terezinie, a 23 września do obozu zagłady w Treblince i tam zamordowano. Miała osiemdziesiąt lat. [178](https://www.stolpersteine-berlin.de/de/zellestrasse/9-10/dora-jacoby)
+
+Julius Lieber, urodzony w 1875 roku, miał w berlińskiej dzielnicy Spandau dobry sklep z tkaninami. W 1936 roku musiał go zamknąć. Handlował potem na targu. W 1938 roku wszystko mu zniszczono i zmuszono go do pracy w fabryce broni. [180](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Spandau) 17 marca 1943 roku wywieziono go z żoną Liną do Terezina, a 16 maja 1944 roku do Auschwitz. Tam oboje zamordowano. [179](https://www.stolpersteine-berlin.de/de/breite-str/15-16/julius-lieber) [180](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Spandau) Jacques Lieber był o dziesięć lat młodszy. Do Auschwitz wywieziono go 3 marca 1943 roku i tam zamordowano. [181](https://www.stolpersteine-berlin.de/de/perleberger-strasse/52/jacques-lieber) Czy byli rodziną, nie wiemy.
+
+Kurt Pinkus, urodzony w 1900 roku, też mieszkał w Berlinie. Opis jego kamienia podaje „Landeck” i dzisiejszą nazwę Lędyczek, ale powiatu nie wymienia. 9 grudnia 1942 roku wywieziono go do Auschwitz i tam zamordowano. [182](https://www.stolpersteine-berlin.de/de/giesebrechtstr/16/kurt-pinkus)
 
 ### Zima 1945 roku
 
@@ -672,7 +694,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 V 1939** — Termin w sądzie w sprawie Olszowej Łąki. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWXFY57ATE5BAMSK4VRD4D73X4X55TAU?issuepage=6)
 
+**13 II 1940** — Ze Szczecina pod Lublin wywieziono Edith Bähr, urodzoną w Lędyczku. [172](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
 **21 III 1941** — Obywatelstwo tracą Emil i Elfriede Kraftowie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DEYIAFWJEQHL4SJBOOGGQGD46NIWISM?issuepage=1)
+
+**3 IV 1942** — Rodziny Bähr i Gerwin wywieziono do getta w Warszawie. [173](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html)
+
+**23 IX 1942** — Do obozu zagłady w Treblince wywieziono krawcową Dorę Jacoby, urodzoną w Lędyczku. [178](https://www.stolpersteine-berlin.de/de/zellestrasse/9-10/dora-jacoby)
 
 **31 I 1945** — Kompania zwiadowców nie wraca. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763)
 
@@ -772,6 +800,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Rabin Grabowski** — z Chojnic, przemawiał w 1897 roku
 
 **Richard Falck** — badacz grzybów, urodzony w Lędyczku
+
+**Leo, Erna, Edith i Hildegard Bähr** — rodzina z Lędyczka, ofiary Zagłady
+
+**Johanna i Klara Gerwin, Paula Schönfeld, Blume Jastrow** — wywiezione w 1942 roku do getta w Warszawie
+
+**Dora Jacoby, Julius i Jacques Lieberowie, Kurt Pinkus** — urodzeni w Lędyczku, wywiezieni z Berlina
 
 **Tiburtius** — lekarz od 1899 roku
 
@@ -1411,6 +1445,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 169. [Vossische Zeitung, Berlin, 1 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) · DE  
    ten sam list w drugiej berlińskiej gazecie, niektóre nazwiska inaczej — Odczyt ze skanu · XII 2026
+
+170. [Statistik des Holocaust, rejencja pilska 1940](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+   zestawienie z 9 kwietnia 1940 roku o ludziach zebranych w Pile i listy wyjazdów z obozu Główna w Poznaniu — Odczyt ze skanu · XII 2026
+
+171. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+   „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
+
+172. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   poz. 44 i 45: Henny i Edith Bähr; dopisek „ausges. 4.42” — Odczyt ze skanu · XII 2026
+
+173. [Lista wywiezionych do Warszawy, 3 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) · DE  
+   rodziny Bähr i Gerwin z Neuendorf, Paula i Ludwig Schönfeld z Treplina; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+174. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+   Blume Jastrow z domu Bähr; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+175. [Spuren im Vest, Klara Gerwin](https://spurenimvest.de/2024/03/09/gerwin-klara/) · DE  
+   biogram: Krzemieniewo, Lędyczek, Neuendorf, getto w Warszawie — Strona internetowa · XII 2026
+
+176. [Wikipedia, getto w Lublinie](https://de.wikipedia.org/wiki/Ghetto_Lublin) · DE  
+   getta w Piaskach, Głusku i Bełżycach; wywózki do obozu zagłady w Bełżcu od marca 1942 roku — Strona internetowa · XII 2026
+
+177. [„Deutscher Reichsanzeiger”, 13 XII 1940, s. 1](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MSSY6H5BMNXFMYXXZGL2MYMJA7M7XQC?issuepage=1) · DE  
+   lista osób, którym odebrano obywatelstwo, poz. 51: Georg Falck, ur. 10 VIII 1878 w Lędyczku — Odczyt ze skanu · XII 2026
+
+178. [Kamienie pamięci w Berlinie, Dora Jacoby](https://www.stolpersteine-berlin.de/de/zellestrasse/9-10/dora-jacoby) · DE  
+   z domu Bottstein, krawcowa, ur. 1862 w Lędyczku; Theresienstadt, Treblinka — Strona internetowa · XII 2026
+
+179. [Kamienie pamięci w Berlinie, Julius Lieber](https://www.stolpersteine-berlin.de/de/breite-str/15-16/julius-lieber) · DE  
+   ur. 1875 w Lędyczku; Theresienstadt, Auschwitz — Strona internetowa · XII 2026
+
+180. [Wikipedia, kamienie pamięci w Berlinie-Spandau](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Spandau) · DE  
+   Julius Lieber i jego sklep z tkaninami — Strona internetowa · XII 2026
+
+181. [Kamienie pamięci w Berlinie, Jacques Lieber](https://www.stolpersteine-berlin.de/de/perleberger-strasse/52/jacques-lieber) · DE  
+   ur. 1885 w Lędyczku, wywieziony do Auschwitz — Strona internetowa · XII 2026
+
+182. [Kamienie pamięci w Berlinie, Kurt Pinkus](https://www.stolpersteine-berlin.de/de/giesebrechtstr/16/kurt-pinkus) · DE  
+   ur. 1900 w Lędyczku, wywieziony do Auschwitz — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
