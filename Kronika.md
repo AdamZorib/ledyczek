@@ -1324,7 +1324,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 2: wiadomość z Lędyczka z 1 kwietnia o powodzi. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 IV 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5ODW4BFU743DXIAPCLQES76XLSWO47VS?issuepage=22) · DE  
-   s. 22: wpis firmy H. Schoenfeldt w Lędyczku do rejestru — Tekst rozpoznany maszynowo · XII 2026
+   s. 22: wpis firmy H. Schoenfeldt w Lędyczku do rejestru — Odczyt ze skanu · XII 2026
 
 130. [Berliner Abendpost, 6 XI 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6) · DE  
    s. 6: ogłoszenie H. Sachsa z Lędyczka, sukno na ubranie. Skan obejrzany — Odczyt ze skanu · XII 2026
@@ -1333,7 +1333,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 8: ogłoszenie H. Sachsa, „Kaiser-Anzug”. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 132. [Berliner Morgen-Zeitung, 31 V 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TKHAEILHRUI3ISVR3BEPICVTJ2K2JMUC?issuepage=3) · DE  
-   s. 3: wiadomości rodzinne, syn u Adolfa Schoenfelda w Lędyczku — Tekst rozpoznany maszynowo · XII 2026
+   s. 3: wiadomości rodzinne, syn u Adolfa Schoenfelda w Lędyczku — Odczyt ze skanu · XII 2026
 
 133. [Deutsche Tageszeitung (Berlin), 20 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGZHZUUPKGBHP3GZZY6X3DRZOV7XK5CV?issuepage=8) · DE  
    s. 8: ogłoszenie von Ostena z Lędyczka, który chce kupić ogiera. Skan obejrzany — Odczyt ze skanu · XII 2026
@@ -1363,10 +1363,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 5: firma H. Schönfeldt z Lędyczka kupuje drewno. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 142. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UFANNMUQ4GUPPZ7GOXXM7NTWYNEGSW7Q?issuepage=34) · DE  
-   s. 34: prokura dla Reginy Schoenfeldt — Tekst rozpoznany maszynowo · XII 2026
+   s. 34: prokura dla Reginy Schoenfeldt — Odczyt ze skanu · XII 2026
 
 143. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 X 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Y4HK5BZZVCQ4AJ5EWEX56GRU6KEYIO2?issuepage=18) · DE  
-   s. 18: nowy wspólnik i oddział firmy H. Schoenfeldt w Charlottenburgu — Tekst rozpoznany maszynowo · XII 2026
+   s. 18: nowy wspólnik i oddział firmy H. Schoenfeldt w Charlottenburgu — Odczyt ze skanu · XII 2026
 
 144. [Deutsche Allgemeine Zeitung (Berlin), 4 XI 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4) · DE  
    s. 4: magistrat Lędyczka ma ziemię pod przemysł. Skan obejrzany — Odczyt ze skanu · XII 2026
