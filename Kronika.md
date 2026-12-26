@@ -188,6 +188,10 @@ Była jeszcze jedna szansa. W 1898 roku planowano małą kolejkę z Człuchow
 
 Od 1912 roku starano się o inną kolej, z Jastrowia przez Lędyczek do [Biskupnicy](https://adamzorib.github.io/biskupnica/). W listopadzie 1930 roku posłowie w Berlinie chcieli sprawdzić, czy taki tor się opłaci. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) W lutym 1931 roku pruski sejm poprosił rząd, żeby zbadał, czy nie trzeba go szybko zbudować. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) Co rząd odpowiedział, nie wiemy.
 
+### Pastwisko w królewskim lesie
+
+Miasto miało prawo paść zwierzęta w lasach królewskich. W kwietniu 1887 roku urząd ogłosił, że to prawo zostanie wykupione. Kto miał w tej sprawie coś do powiedzenia, musiał się zgłosić do 1 lipca. Ile miasto dostało, ogłoszenie nie podaje. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
+
 ### Trzy rzeki naraz
 
 Wiosną 1888 roku śnieg stopniał nagle. Szczyra, Debrzynka i Gwda wylały i zalały Lędyczek. W [Czarnem](https://adamzorib.github.io/czarne/miasto/) wylała Czernica. W obu miastach zawaliło się kilka domów. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
@@ -675,6 +679,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 V 1873** — Rodzi się Richard Falck, badacz grzybów. [70](https://de.wikipedia.org/wiki/Richard_Falck)
 
 **29 IX 1886** — Poświęcenie nowego kościoła. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+
+**23 IV 1887** — Urząd zapowiada wykup prawa wypasu, które ma miasto. [208](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 **III 1888** — Wylewają trzy rzeki. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
 
@@ -1633,6 +1639,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 207. [„Die Presse”, Toruń, nr 192, VIII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1) · DE  
    Wiadomość ze Złotowa z 15 sierpnia: ślub w Lędyczku, do którego nie doszło. — Odczyt ze skanu · XII 2026
+
+208. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
+   S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi miasta Landeck. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
