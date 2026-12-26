@@ -246,6 +246,14 @@ Hasło „Landeck Westpr.” w przewodniku po uzdrowiskach i letniskach. [97](
 
 W lipcu 1910 roku 67-letni krawiec Schlaak czekał na rentę. Miał dostać osiem marek. Tego samego dnia spadł ze schodów z wiadrem i zmarł. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_159_165286)
 
+### Magistrat chce odejść
+
+We wrześniu 1910 roku członkowie magistratu poprosili o zwolnienie z urzędów. Burmistrz Puhlmann odpowiedział, że pisma dopiero przyszły i na tym posiedzeniu nie można się nimi zająć. Potem zrobiło się gorąco. W czasie sporu zrezygnował także C. Templin, przewodniczący rady miejskiej. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_231_165362/page/n5) O co poszło, gazeta nie napisała.
+
+![„Anträge auf Enthebung von ihren Ämtern”](assets/u_dymisje1910.webp)
+
+Po polsku: wnioski o zwolnienie z urzędów. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_231_165362/page/n5)
+
 ### Apteka i nafta w studni
 
 W lutym 1912 roku gazeta napisała, że apteka znowu zmienia właściciela. Aptekarz Niestroy miał ją dopiero od około pół roku. Sprzedał ją za 74 000 marek aptekarzowi Reinschowi ze Szczecina i dostał o 12 000 więcej, niż sam zapłacił. Reinsch miał ją przejąć 1 maja. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
@@ -429,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1899** — W mieście osiada doktor Tiburtius. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3)
 
 **1909** — Przewodnik poleca Lędyczek letnikom. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
+
+**IX 1910** — Członkowie magistratu chcą odejść z urzędów. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_231_165362/page/n5)
 
 **XII 1910** — Najmniejsze miasto Prus Zachodnich. [23](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481)
 
@@ -974,6 +984,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: 160 wpisów z miejscem Landeck, Kreis Schlochau, 133 różne nazwiska z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Laudeck. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+107. [„Die Presse”, Toruń, nr 231, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_231_165362/page/n5) · DE  
+   Wiadomość z Lędyczka z 29 września: członkowie magistratu chcą odejść — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
