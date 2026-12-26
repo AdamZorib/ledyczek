@@ -418,6 +418,20 @@ W sierpniu 1916 roku gazeta opisała ślub, do którego nie doszło. Przed urz
 
 Po polsku: „On się rozmyśla”. Wiadomość z 15 sierpnia 1916 roku. Landeck to Lędyczek. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
 
+### Najmniej i najwięcej
+
+W styczniu 1917 roku gazeta opisała podatki w miastach Prus Zachodnich. Liczby były sprzed wojny, z 1913 roku. Lędyczek był na liście dwa razy. Ze wszystkich miast i większych gmin prowincji najmniej podatku na mieszkańca wypadało tutaj, 6 marek i 44 fenigi. Zarazem miasto brało najwyższy dodatek do podatku dochodowego, 430 procent. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+
+Taki dodatek liczono od podatku dla państwa. Kto płacił państwu dziesięć marek, w Lędyczku oddawał jeszcze miastu 43 marki. Najpewniej mało kto zarabiał tu na tyle dużo, żeby w ogóle płacić podatek dochodowy. Najniższy dodatek w prowincji, 120 procent, miało [Czarne](https://adamzorib.github.io/czarne/miasto/) w tym samym powiecie. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+
+![Podatki w miastach](assets/u_podatki1917.webp)
+
+Pod koniec dwa razy Landeck, czyli Lędyczek: najmniej podatku na mieszkańca i najwyższy dodatek, 430 procent. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+
+### Krzyż pierwszej klasy
+
+We wrześniu 1917 roku gazeta podała, że Krzyż Żelazny pierwszej klasy dostał Erich Holländer z Lędyczka. Był wicewachmistrzem. Jego ojciec był rolnikiem i miał prawa mieszczanina. [210](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1) Rolnik Holländer był w 1895 roku królem strzelców. Czy to jego ojciec, nie wiemy. Za co Erich dostał krzyż, gazeta nie napisała.
+
 ### Ziemia pod fabryki
 
 W listopadzie 1924 roku magistrat Lędyczka szukał przez berlińską gazetę kogoś, kto założy tu zakład. Można było kupić około siedemdziesięciu [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) ziemi. Najchętniej widziałby lekki przemysł. Chwalił bogate lasy i dobry transport. Dodał, że kolei „jeszcze nie ma”. W mieście działał wtedy jeden tartak. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4) Czy ktoś się zgłosił, nie wiemy.
@@ -749,6 +763,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [106](https://doi.org/10.5281/zenodo.18330751)
 
 **VIII 1916** — Gazeta: żołnierz rozmyślił się tuż przed ślubem. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
+
+**I 1917** — Gazeta podaje, że w 1913 roku Lędyczek miał najwyższy dodatek do podatku dochodowego w prowincji. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+
+**IX 1917** — Erich Holländer dostaje Krzyż Żelazny pierwszej klasy. [210](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1)
 
 **II 1918** — Firma Schoenfeldtów przenosi siedzibę do Charlottenburga. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHTLQVEAYNKEU3TMQZ6SYQIXWKLADQTN?issuepage=30)
 
@@ -1642,6 +1660,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 208. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
    S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi miasta Landeck. — Odczyt ze skanu · XII 2026
+
+209. [„Die Presse”, Toruń, nr 21, I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2) · DE  
+   Podatki i długi miast w Prusach Zachodnich w latach 1913–1914. — Odczyt ze skanu · XII 2026
+
+210. [„Die Presse”, Toruń, nr 212, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1) · DE  
+   Krzyż Żelazny pierwszej klasy dla Ericha Holländera. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
