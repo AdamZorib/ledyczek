@@ -292,6 +292,8 @@ Notatka o świetle „w kształcie ognistego miecza”. [94](https://archive.o
 
 Keller był radnym i zastępcą burmistrza, kierował też komisją szkolną. Zrezygnował dwa lata wcześniej, bo chorował. Gazeta napisała, że szczególnie zasłużył się przy budowie nowego kościoła. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_284_259349/page/n4)
 
+W październiku 1866 roku zbankrutowała Louise Rogosinska, która handlowała w Lędyczku ozdobami do kobiecych strojów. Sąd powierzył jej majątek na początek aptekarzowi Kellerowi. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5M4UKOR3X65644BH2PB3AMRDY2GLAYMT?issuepage=3) To najpewniej ten sam Keller. Miał wtedy około czterdziestu lat.
+
 ### Noc wybitych szyb
 
 W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę. Antysemici opowiadali, że zabili go Żydzi dla krwi. To było kłamstwo. Najwyższe komisje lekarskie orzekły później, że chłopca uduszono. [120](https://www.digitale-sammlungen.de/de/view/bsb00000906?page=336) Na początku maja w sąsiednich [Cierzniach](https://adamzorib.github.io/cierznie/#wesele1900) ludzie obrzucili kamieniami dom żydowskiego handlarza. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) O całej sprawie piszemy w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#rok1900).
@@ -388,6 +390,12 @@ W 1927 roku do szkoły chodziło 85 dzieci. Większość była ewangelicka. Tr
 
 Ten sam kościół na przedwojennej albo wojennej pocztówce. Przed drzewami stoi kilka osób. Zbiory Biblioteki Narodowej, domena publiczna. [43](https://polona.pl/item-view/cb0e1aad-7f44-4e90-a333-2f2c1ce1b5a1)
 
+### Kolonia, Buffalo, Nowy Jork
+
+W sierpniu 1930 roku gazeta urzędowa wydrukowała pozew doktora Raua, lekarza z Kolonii. Pozew dotyczył pięciu osób. Przy dwóch zapisano Lędyczek: przy handlarzu Alexandrze Zanderze i przy Zarine Mandel, z domu Rau. Dalej był fabrykant Israel Rau z Buffalo w Ameryce, Dora Meyer z Berlina i Hermann Lewy z Nowego Jorku. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JRSY7NMKI5NWGMPKZRFRGUK75F5BTKVS?issuepage=4)
+
+Nikomu nie zarzucał niczego złego. Chciał, żeby wszyscy przystąpili do umowy o podziale z 1926 roku. Co dzielono, nie napisano. Może spadek. Rozprawę wyznaczono na 29 października w Debrznie. Troje pozwanych wezwano przez gazetę, bo sąd nie wiedział, gdzie są. Była wśród nich Zarine Mandel, choć wyżej stoi przy niej Lędyczek. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JRSY7NMKI5NWGMPKZRFRGUK75F5BTKVS?issuepage=4)
+
 ### Ślusarz z medalem
 
 Jesienią 1932 roku rząd Prus nagrodził ślusarza Kurta Hetebrücka z Lędyczka. Dostał medal pamiątkowy „za ratunek z niebezpieczeństwa”. Kogo ratował i jak, gazeta urzędowa nie podała. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1)
@@ -398,7 +406,11 @@ Naziści odbierali obywatelstwo ludziom, którzy byli za granicą, a potem zabi
 
 Adwokat Herbert Schönfeldt urodził się w Lędyczku 26 maja 1895 roku. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Pięć dni później gazeta podała, że Adolfowi Schoenfeldowi z Lędyczka urodził się syn. To najpewniej on. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TKHAEILHRUI3ISVR3BEPICVTJ2K2JMUC?issuepage=3) Mieszkał w Berlinie i wyjechał do Szwajcarii. W lipcu 1939 roku urząd skarbowy zajął jego majątek i ogłosił za nim „podatkowy list gończy”. Jako powód podano, że nie zapłacił podatku za wyjazd. Chodziło o ponad dziesięć tysięcy marek. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Tym podatkiem naziści odbierali majątek Żydom, którzy uciekali. [153](https://de.wikipedia.org/wiki/Reichsfluchtsteuer) W maju 1940 roku Schönfeldt też stracił obywatelstwo. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PSS4JIGHYUZYIBK5MZQTIH2PDVDMHK2J?issuepage=2)
 
-Niektórzy przeżyli. W listopadzie 1945 roku gazeta „Aufbau” z Nowego Jorku zaczęła drukować listę Żydów, którzy żyli w Berlinie. Są na niej trzy osoby urodzone w Lędyczku: Dorothea Bärsdorf z 1866 roku, Doris Bähr z 1872 i Hermann Blum z 1875. Znak przy nazwiskach mówi, że cała trójka wróciła z obozów. Pod adresem Doris Bähr zapisano jeszcze trzy osoby o tym samym nazwisku. One około trzech lat się ukrywały. Czy to krewni, lista nie mówi. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) Znamy tylko pierwszą część listy, z nazwiskami na początku alfabetu.
+Niektórzy przeżyli. W listopadzie 1945 roku gazeta „Aufbau” z Nowego Jorku zaczęła drukować listę Żydów, którzy żyli w Berlinie. Są na niej trzy osoby urodzone w Lędyczku: Dorothea Bärsdorf z 1866 roku, Doris Bähr z 1872 i Hermann Blum z 1875. Znak przy nazwiskach mówi, że cała trójka wróciła z obozów. Pod adresem Doris Bähr zapisano jeszcze trzy osoby o tym samym nazwisku. One około trzech lat się ukrywały. Jeden z tej trójki, Salli Bähr, urodził się w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#bahr1945). Czy to krewni, lista nie mówi. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) Znamy tylko pierwszą część listy, z nazwiskami na początku alfabetu.
+
+### Olszowa Łąka
+
+Na początku 1939 roku murarz Richard Ristow z Lędyczka poprosił sąd, żeby wykreślić z ksiąg dawnego właściciela małej łąki. Nazywała się Ellerwiese, czyli Olszowa Łąka, i miała niecałe dziewięć arów. W księgach wciąż zapisany był Karl Dumke. Sąd wezwał jego albo spadkobierców na 2 maja, na dziesiątą rano. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWXFY57ATE5BAMSK4VRD4D73X4X55TAU?issuepage=6) Czy ktoś przyszedł, nie wiemy.
 
 ### Zima 1945 roku
 
@@ -614,11 +626,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — Trzy klasy i 85 dzieci. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
+**VIII 1930** — Lekarz z Kolonii pozywa pięć osób, dwie z Lędyczka. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JRSY7NMKI5NWGMPKZRFRGUK75F5BTKVS?issuepage=4)
+
 **Jesień 1932** — Medal za ratunek dla ślusarza Kurta Hetebrücka. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1)
 
 **21 IV 1938** — Richard Falck traci niemieckie obywatelstwo. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QW4C7GFZHBNIVKHDBSU76WRIX32G7GHS?issuepage=1)
 
 **XI 1938** — Naziści palą synagogę. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
+
+**2 V 1939** — Termin w sądzie w sprawie Olszowej Łąki. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWXFY57ATE5BAMSK4VRD4D73X4X55TAU?issuepage=6)
 
 **21 III 1941** — Obywatelstwo tracą Emil i Elfriede Kraftowie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6DEYIAFWJEQHL4SJBOOGGQGD46NIWISM?issuepage=1)
 
@@ -1310,6 +1326,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49) · DE  
    S. 48: Bernhard Hempel, urodzony w Strzeczonie w 1860 roku, burmistrz Jastrowia — Odczyt ze skanu · XII 2026
+
+157. [National-Zeitung, 17 X 1866](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5M4UKOR3X65644BH2PB3AMRDY2GLAYMT?issuepage=3) · DE  
+   S. 3: upadłość Louise Rogosinskiej, zarządca aptekarz Keller. — Odczyt ze skanu · XII 2026
+
+158. [Deutscher Reichsanzeiger, 22 VIII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JRSY7NMKI5NWGMPKZRFRGUK75F5BTKVS?issuepage=4) · DE  
+   S. 4: pozew doktora Raua. — Odczyt ze skanu · XII 2026
+
+159. [Deutscher Reichsanzeiger, 28 II 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWXFY57ATE5BAMSK4VRD4D73X4X55TAU?issuepage=6) · DE  
+   S. 6: Richard Ristow i łąka Ellerwiese. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
