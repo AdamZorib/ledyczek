@@ -238,7 +238,7 @@ Richard Falck urodził się w Lędyczku 7 maja 1873 roku. Jego ojciec, Julius,
 
 ### Król strzelców i piekarz
 
-W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł rycerza zdobył bednarz Oehring. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) We wrześniu 1898 roku piekarz Liesack szukał lokatora. Miał wolne mieszkanie, w którym przez wiele lat mieszkał lekarz. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268)
+W czerwcu 1895 roku królem strzelców został rolnik Holländer, a tytuł rycerza zdobył bednarz Oehring. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_141_257384) 20 października złote wesele świętowali Karl Liesack i jego żona z Lędyczka Szlacheckiego za rzeką. Od cesarza dostali 30 marek. [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_248_257554/page/n1) Takie samo nazwisko nosił piekarz z Lędyczka. Czy byli rodziną, nie wiemy. We wrześniu 1898 roku piekarz Liesack szukał lokatora. Miał wolne mieszkanie, w którym przez wiele lat mieszkał lekarz. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_208_259268)
 
 O lekarza nie było łatwo. W marcu 1876 roku miasto szukało go przez ogłoszenie w piśmie dla lekarzy. [95](https://www.digitale-sammlungen.de/de/view/bsb11325985?page=164) W sierpniu 1899 roku, prawie rok po ogłoszeniu piekarza, doktor Tiburtius zawiadomił w gazecie, że osiadł w Lędyczku. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n3) Czy zamieszkał u Liesacka, nie wiemy.
 
@@ -257,6 +257,14 @@ Rano robotnicy znaleźli go zasypanego i prawie zamarzniętego. Ocucili go. Gaz
 ![„Der in der Nacht gefallene Schnee war sein Retter”](assets/u_czeladnik1897.webp)
 
 Po polsku: uratował go śnieg, który spadł w nocy. Na początku jest wiadomość o wiklinie. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4)
+
+### Fałszywa dwumarkówka
+
+Na początku lipca 1898 roku poczta w Lędyczku zatrzymała fałszywą monetę. Udawała dwie marki z 1883 roku. Dźwięczała prawie jak prawdziwa. Była jednak jaśniejsza i niezgrabnie wybita, a brzegi głowy i orła miejscami się zlewały. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_159_259215/page/n4) Kto nią zapłacił, gazeta nie napisała. Powiatu nie podała, ale to najpewniej nasz Lędyczek. Wiadomość ma ten sam znak korespondenta, literę E, co notatka o złotym weselu w Lędyczku Szlacheckim. [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_248_257554/page/n1)
+
+![„Ein falsches Zweimarkstück”](assets/u_dwumarkowka1898.webp)
+
+Po polsku: fałszywa dwumarkówka. Wiadomość z Lędyczka z 8 lipca. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_159_259215/page/n4)
 
 ### Ognisty miecz
 
@@ -337,6 +345,8 @@ Ten sam kościół na przedwojennej albo wojennej pocztówce. Przed drzewami sto
 ### Zima 1945 roku
 
 31 stycznia kompania polskich zwiadowców wyszła w stronę szosy z Lędyczka do Jastrowia. Po kilku godzinach słychać było strzały. Nikt nie wrócił. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kościuszkowcy ruszyli potem na Podgaje i zdobyli je dopiero 3 lutego, po ciężkich walkach. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70763) Kiedy dokładnie zdobyto sam Lędyczek, nie jest pewne. Źródła podają 30 stycznia, 31 stycznia i 4 lutego. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65724) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70207) [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek) Kalendarz walk z 1970 roku ma nawet datę 26 lutego. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+W lutym 1970 roku gazeta pisała o grobach żołnierzy. Poległych przenoszono na cmentarze wojenne. Pod Lędyczkiem wydobyto prochy siedemnastu ułanów. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70239) Kiedy zginęli i gdzie ich potem pochowano, gazeta nie podała.
 
 ## 1945–1973 · „Nie miasteczko, a miasto”
 
@@ -498,6 +508,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VII 1895** — Policja zamyka starą synagogę. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_175_257457/page/n5)
 
+**20 X 1895** — Złote wesele Liesacków w Lędyczku Szlacheckim. [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_248_257554/page/n1)
+
 **V 1896** — Stara synagoga jest rozebrana. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_112_257675/page/n4)
 
 **1 VI 1897** — Otwarcie nowej synagogi. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
@@ -505,6 +517,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1897** — Gazeta pisze o wykładzie o uprawie wikliny. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_210_264726/page/n2)
 
 **XI 1897** — Robotnicy leśni ratują zasypanego śniegiem czeladnika. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_283_264824/page/n4)
+
+**VII 1898** — Poczta zatrzymuje fałszywą dwumarkówkę. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_159_259215/page/n4)
 
 **11 X 1898** — Światło na niebie w kształcie ognistego miecza. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4)
 
@@ -1119,6 +1133,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [Głos Koszaliński, nr 165 (6206) z 13 VI 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71823) · PL  
    Młodzież z Warszawy w Lędyczku, „Spotkanie liliputa z gigantem” — Tekst rozpoznany maszynowo · XII 2026
+
+124. [„Der Gesellige”, Grudziądz, nr 248, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_248_257554/page/n1) · DE  
+   Wiadomość z Lędyczka z 20 października: złote wesele małżonków Liesack — Odczyt ze skanu · XII 2026
+
+125. [„Der Gesellige”, Grudziądz, nr 159, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_159_259215/page/n4) · DE  
+   Wiadomość z Lędyczka z 8 lipca: fałszywa dwumarkówka na poczcie — Odczyt ze skanu · XII 2026
+
+126. [Głos Koszaliński, nr 58 z 27 II 1970, s. 3](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70239) · PL  
+   Porządkowanie grobów wojennych, prochy siedemnastu ułanów spod Lędyczka — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
