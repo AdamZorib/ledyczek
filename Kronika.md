@@ -154,6 +154,12 @@ Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpo
 
 Po polsku: uratował przed utonięciem. Pochwała urzędu dla ucznia młynarskiego z Czarnego. [111](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617)
 
+### Podpisy z miasteczka
+
+26 marca 1848 roku około dwudziestu osób z Lędyczka podpisało list do gazet w Berlinie. Sprawa była ta sama co w okolicznych wsiach: nowe prawo wyborcze. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Treść listu jest w [kronice Prusinowa](https://adamzorib.github.io/prusinowo/).
+
+Podpisali się między innymi burmistrz Krüger, aptekarz Zimmermann, kupcy Leiser i Joseph Rothenberg, garncarz Schnaller, farbiarz Eduard Falck, bednarz Carl Rettkowsky, karczmarz Kraft i przewodniczący rady miejskiej Templin. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Był też lekarz. W jednej gazecie nazywa się Budring, w drugiej Stübing. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) [169](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13)
+
 ### Trzy mile krócej
 
 3 listopada 1849 roku pruski sejm spierał się o wielką kolej na wschód. Rząd chciał ją prowadzić z Piły przez Bydgoszcz. Poseł von Kleist-Retzow żałował prostszej drogi: przez Lędyczek i Chojnice do Tczewa. Byłaby krótsza o prawie trzy mile, czyli o jakieś dwadzieścia kilometrów. Z Lędyczka można by też zbudować odnogę do Kołobrzegu. Szosa do Bydgoszczy, mówił poseł, zarosła trawą. A jednak poparł plan rządu. Wojskowi uważali trasę przez Bydgoszcz za lepszą, a prace już się zaczęły. [91](https://www.digitale-sammlungen.de/de/view/bsb10517734?page=420) Tamtędy poszła kolej.
@@ -581,6 +587,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1839** — Dwa żyrandole i zielony jedwab. [29](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=687)
 
 **1 VIII 1846** — Uczeń młynarski z Czarnego ratuje czeladnika z Lędyczka. [111](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617)
+
+**26 III 1848** — Burmistrz, kupcy i rzemieślnicy podpisują list o prawie wyborczym. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
 
 **3 XI 1849** — Sejm w Berlinie rozmawia o kolei przez Lędyczek. [91](https://www.digitale-sammlungen.de/de/view/bsb10517734?page=420)
 
@@ -1397,6 +1405,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 167. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
    S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich karczmarz Otto Nitz z Lędyczka. — Odczyt ze skanu · XII 2026
+
+168. [Berlinische Nachrichten, 3 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) · DE  
+   list z powiatu człuchowskiego z 26 marca 1848 roku w sprawie prawa wyborczego, z podpisami — Odczyt ze skanu · XII 2026
+
+169. [Vossische Zeitung, Berlin, 1 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) · DE  
+   ten sam list w drugiej berlińskiej gazecie, niektóre nazwiska inaczej — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
