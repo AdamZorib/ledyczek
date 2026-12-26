@@ -234,6 +234,8 @@ W styczniu 1893 roku gazety podały, że urzędnik miejski z Berlina został 
 
 Gazety napisały najpierw, że chodzi o [Człuchów](https://adamzorib.github.io/czluchow/). Kilka dni później jedna z nich to sprostowała. Chodziło o Lędyczek, „najmniejsze miasto powiatu człuchowskiego”. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UIUALVUWH75FNAAKU3O33U7VOX7RJV3S?issuepage=2) Nazwiska nie podała. W sierpniu 1896 roku inna gazeta napisała, że burmistrz Lędyczka Noack przechodzi do Barcian w Prusach Wschodnich. [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3BEP4JK6NBLR7Q66JQFCKNS5FKC2OOZJ?issuepage=2) Czy to ten sam człowiek, nie wiemy.
 
+Wcześniej, w styczniu 1889 roku, burmistrzem Lędyczka był Schlüter. Został wtedy zastępcą przewodniczącego w związku rolników z Lędyczka, [Cierzni](https://adamzorib.github.io/cierznie/#zwiazki1889) i [Prusinowa](https://adamzorib.github.io/prusinowo/). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Dwa alarmy w jedną noc
 
 1 stycznia 1894 roku po dziesiątej wieczorem w Lędyczku uderzył dzwon na pożar. Płonęła stodoła i stajnie mieszczanina W., który miał gospodarstwo za miastem. Dom ocalał i rodzina wniosła rzeczy z powrotem. O wpół do czwartej w nocy znowu podniesiono alarm. Choć czuwała straż, zapalił się słomiany dach domu. Po kilku godzinach został z niego popiół. Gazeta żałowała ubogiej żydowskiej rodziny, która tam mieszkała. Półtora roku wcześniej dotknął ją już inny pożar. Skąd wziął się ogień, nie wiedziano. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n4)
@@ -404,6 +406,14 @@ Na listach z 1914 roku: Wilhelm Schwalbe, Karl Hardke. Z 1915 roku: Karl Buc
 
 Jedna wiadomość była dobra. Adolf Baer był 15 września 1914 roku na liście zaginionych. Lista z 25 września podała, że wrócił. [106](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Pan młody zmienia zdanie
+
+W sierpniu 1916 roku gazeta opisała ślub, do którego nie doszło. Przed urząd stanu cywilnego w Lędyczku zajechali wozem narzeczeni z okolicy. On był żołnierzem i miał na sobie polowy mundur. Miał to być ślub wojenny, czyli przyspieszony. W ostatniej chwili pan młody oświadczył, że jednak nie chce się jeszcze żenić. Namawiano go, ale bez skutku. Goście weselni musieli wrócić do domu. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1) Nazwisk ani dnia gazeta nie podała.
+
+![„Er überlegt sich’s”](assets/u_slub1916.webp)
+
+Po polsku: „On się rozmyśla”. Wiadomość z 15 sierpnia 1916 roku. Landeck to Lędyczek. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
+
 ### Ziemia pod fabryki
 
 W listopadzie 1924 roku magistrat Lędyczka szukał przez berlińską gazetę kogoś, kto założy tu zakład. Można było kupić około siedemdziesięciu [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) ziemi. Najchętniej widziałby lekki przemysł. Chwalił bogate lasy i dobry transport. Dodał, że kolei „jeszcze nie ma”. W mieście działał wtedy jeden tartak. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4) Czy ktoś się zgłosił, nie wiemy.
@@ -493,6 +503,18 @@ W lutym 1970 roku gazeta pisała o grobach żołnierzy. Poległych przenoszon
 Przyjeżdżali nowi, nie wszyscy z własnej woli. W 1947 roku w akcji „Wisła” wojsko wysiedliło Ukraińców i Łemków z południowego wschodu Polski. We wrześniu tego roku w Lędyczku mieszkało 99 rodzin polskich i 45 ukraińskich, prawie co trzecia. [72](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 Miasto miało jednak dalej własną radę i własnego przewodniczącego. W 1953 roku przeniesiono je z powiatu człuchowskiego do złotowskiego. [52](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19530410194)
+
+### Tartak, młyn i żwir
+
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [204](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n0/mode/1up) Z Lędyczka są tam tartak parowy, młyn elektryczny, piekarnia, dachówczarnia i żwirownia. [202](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [203](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+
+Tartak zapisano na Kurta „Wilmowa”. [202](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) To najpewniej Kurt Villmow, którego firmę sąd wpisał do rejestru w kwietniu 1942 roku. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2P6ECRVMX4KJCFVWZBL7BI6DOAIBVYMU?issuepage=18) W książce telefonicznej z tego samego roku tartak parowy ma jeszcze G. Bielinski. [205](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up) Czy Villmow przejął jego zakład, nie wiemy.
+
+![Tartak w „Landyczku”](assets/u_wilmow1947.webp)
+
+W ostatnim wierszu tartak parowy Kurta „Wilmowa”. Wykaz wydrukowano 14 lutego 1947 roku. [202](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up)
+
+Młyn zapisano na Wilhelma Schewego. W książce z 1942 roku młynarzem jest Karl Schewe, może ktoś z rodziny. Wilhelm Schewe miał według wykazu także młyn w [Buszkowie](https://adamzorib.github.io/cierznie/#piotrowice1947). Piekarz Adolf Kleist miał wtedy w miasteczku cukiernię. [203](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [205](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up)
 
 ### 83 tysiące
 
@@ -720,6 +742,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [106](https://doi.org/10.5281/zenodo.18330751)
 
+**VIII 1916** — Gazeta: żołnierz rozmyślił się tuż przed ślubem. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
+
 **II 1918** — Firma Schoenfeldtów przenosi siedzibę do Charlottenburga. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHTLQVEAYNKEU3TMQZ6SYQIXWKLADQTN?issuepage=30)
 
 **XI 1924** — Magistrat szuka kogoś, kto założy zakład. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4)
@@ -757,6 +781,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 VI 1946** — Kościół poświęcono jako katolicki. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 **8 VII 1946** — Rada powiatu radzi, żeby miasto stało się wsią. [48](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+
+**II–III 1947** — Tartak, młyn i żwirownia na wykazach przedsiębiorstw, które przejmuje państwo. [202](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [203](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 **14 IX 1947** — 99 rodzin polskich i 45 ukraińskich. [72](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1589,6 +1615,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 201. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
    S. 22: podział żydowskiego związku pomocy z siedzibą w Pile, ważny od 24 września 1937 roku. Landeck jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
+
+202. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+   Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1639: tartak parowy, Landeck, „Kurt Wilmow”. — Odczyt ze skanu · XII 2026
+
+203. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4156: młyn elektryczny, Schewe Wilhelm; s. 146, nr 3729: piekarnia, Adolf Kleist; s. 123 i 124, nr 3021 i 3026: dachówczarnia i żwirownia. — Odczyt ze skanu · XII 2026
+
+204. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n0/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni na zarzuty. — Odczyt ze skanu · XII 2026
+
+205. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up) · DE  
+   S. 353, centrala Landeck (üb. Jastrow): Bielinski, tartak parowy; Kleist, cukiernia; Schewe Karl, młyn. — Odczyt ze skanu · XII 2026
+
+206. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W czwartym Lędyczek, Cierznie i Prusinowo, zastępca burmistrz Schlüter. — Odczyt ze skanu · XII 2026
+
+207. [„Die Presse”, Toruń, nr 192, VIII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1) · DE  
+   Wiadomość ze Złotowa z 15 sierpnia: ślub w Lędyczku, do którego nie doszło. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
