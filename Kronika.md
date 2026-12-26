@@ -246,6 +246,16 @@ Hasło „Landeck Westpr.” w przewodniku po uzdrowiskach i letniskach. [97](
 
 W lipcu 1910 roku 67-letni krawiec Schlaak czekał na rentę. Miał dostać osiem marek. Tego samego dnia spadł ze schodów z wiadrem i zmarł. [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_159_165286)
 
+### Apteka i nafta w studni
+
+W lutym 1912 roku gazeta napisała, że apteka znowu zmienia właściciela. Aptekarz Niestroy miał ją dopiero od około pół roku. Sprzedał ją za 74 000 marek aptekarzowi Reinschowi ze Szczecina i dostał o 12 000 więcej, niż sam zapłacił. Reinsch miał ją przejąć 1 maja. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
+
+![„Schon wieder”](assets/u_apteka1912.webp)
+
+Notatka o sprzedaży apteki. Zaczyna się od słów „Schon wieder”, czyli „już znowu”. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
+
+W październiku tego samego roku ktoś wlał naftę do studni. Należała do gospodarza Trappa z Lędyczka Szlacheckiego, wsi za rzeką. Gazeta napisała, że zrobiono to z zemsty. Za co, nie wyjaśniła. Sprawcy jeszcze nie znano. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8)
+
 ### Trzy klasy
 
 W 1887 roku miejska szkoła miała 139 uczniów i trzech nauczycieli. Najstarszy, Theodor Roth, miał 65 lat. Pomagali mu Gustav Bußian i Eugen Schulz. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) Bußian kilka lat wcześniej wysłał syna do progimnazjum w Debrznie. Szkole podarował dwa piękne kawałki łupku z odciskami roślin i ryb. [80](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) [83](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n15)
@@ -413,6 +423,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1909** — Przewodnik poleca Lędyczek letnikom. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
 
 **XII 1910** — Najmniejsze miasto Prus Zachodnich. [23](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_300_165481)
+
+**II 1912** — Apteka sprzedana za 74 000 marek. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
+
+**X 1912** — Nafta w studni w Lędyczku Szlacheckim. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8)
 
 **1 V 1927** — Trzy klasy i 85 dzieci. [25](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n81/mode/1up)
 
@@ -754,7 +768,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 52: 767 mieszkańców, 116 domów, 880,5 ha. — Odczyt ze skanu · XII 2026
 
 41. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 z pomiarów 1796–1802: Landeck, karczma za mostem („Krug”), młyn landecki i tartak, Adel. Landeck. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 z pomiarów 1796–1802: Landeck, karczma za mostem („Krug”), młyn landecki i tartak, Adel. Landeck. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
 
 42. [Karte des Deutschen Reiches 1:100 000, arkusz 160 Friedland i. Westpr., Biblioteka Narodowa, sygn. ZZK S-4 547](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
    Pomiar z 1874 r. z późniejszymi uzupełnieniami, druk bez daty: LANDECK u zbiegu szos, dwa młyny, Adl. Landeck za Dobrinką, wysokość 106 m. — Odczyt ze skanu · XII 2026
@@ -941,6 +955,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [„Der Gesellige”, Grudziądz, nr 297, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_297_247898/page/n4) · DE  
    Wiadomość z Lędyczka z 17 grudnia: przestroga przed tandetą — Odczyt ze skanu · XII 2026
+
+104. [„Die Presse”, Toruń, nr 41, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5) · DE  
+   Wiadomość z Lędyczka z 14 lutego: sprzedaż apteki — Odczyt ze skanu · XII 2026
+
+105. [„Die Presse”, Toruń, nr 245, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8) · DE  
+   Wiadomość z Lędyczka z 14 października: nafta w studni — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
