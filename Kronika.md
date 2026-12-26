@@ -96,11 +96,11 @@ W lesie koło Sierpowa stała jeszcze jedna wieś o tej nazwie, Lędyczek III.
 
 ### Od kiedy miasto?
 
-Dokumentu, który zrobił z Lędyczka miasto, nie znaleźliśmy. W 1657 roku pisano, że „podobno” jest tu miasteczko. [14](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) Siedem lat później królewski spis mówił o wsi. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1772 roku ziemie te zajęły Prusy. W 1775 roku urzędował już burmistrz, a w 1809 roku pierwszy magistrat i ośmiu deputowanych. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) W herbie było złote winogrono. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck)
+Dokumentu, który zrobił z Lędyczka miasto, nie znaleźliśmy. W 1657 roku pisano, że „podobno” jest tu miasteczko. [14](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) Siedem lat później królewski spis mówił o wsi. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1772 roku ziemie te zajęły Prusy. W 1775 roku urzędował już burmistrz, a w 1809 roku pierwszy magistrat i ośmiu deputowanych. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) W herbie było złote winogrono. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Benwitz z Chojnic napisał jednak w 1830 roku, że na pieczęci miasta jest baranek. [210](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) Czy miasto zmieniło znak, czy Benwitz się pomylił, nie wiemy.
 
 ### 1400 sztuk sukna
 
-W 1777 roku urzędnicy policzyli mieszkańców miast w tej części Prus. Lędyczek miał ich 446, najmniej ze wszystkich. Czterdziestu dwóch było mistrzami sukiennictwa. [49](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755) Tkał więc prawie każdy dom.
+W 1777 roku urzędnicy policzyli mieszkańców miast w tej części Prus. Lędyczek miał ich 446, najmniej ze wszystkich. Cztery lata wcześniej było ich jednak tylko 344. Żadne inne z tych miast nie rosło tak szybko. [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) W 1777 roku czterdziestu dwóch mieszkańców było mistrzami sukiennictwa. [49](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755) Tkał więc prawie każdy dom.
 
 W 1789 roku Landeck nazwano „małym, niepokaźnym” miasteczkiem, ale takim, które daje utrzymanie. Stało tu 60 lichych drewnianych domów, krytych słomą, gontem i deskami. Większość mieszkańców tkała sukno. W 1778 roku sukienników było czterdziestu pięciu. Robili 1400 sztuk rocznie i sprzedawali je kupcom w Chojnicach. Most miał 26 prętów, czyli prawie sto metrów. Dwie „landeckie karczmy” stały za nim, już na Pomorzu. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
@@ -110,7 +110,7 @@ Landeck w topografii Goldbecka. [16](https://www.digitale-sammlungen.de/de/view
 
 ### Ci, którzy przywozili wełnę
 
-Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1724 roku. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1773 roku Żydzi z Człuchowa, Lędyczka i Czarnego napisali do króla Prus z prośbą. Odmówił. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) Zostali jednak, bo bez nich sukiennicy nie mieliby z czego tkać. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1831 roku prawie co czwarty mieszkaniec był Żydem. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
+Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1724 roku. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1773 roku Żydzi z Człuchowa, Lędyczka i Czarnego napisali do króla Prus z prośbą. Odmówił. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) Zostali jednak, bo bez nich sukiennicy nie mieliby z czego tkać. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1777 roku mieszkało tu trzydziestu Żydów. [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) W 1831 roku prawie co czwarty mieszkaniec był Żydem. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
 
 ### Zgubiona pieczęć
 
@@ -844,6 +844,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1773 | 344 | [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
+| 1777 | 446 | W tym 30 Żydów. [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
 | 1783 | 400 | W tym 10 katolików i 24 Żydów. 60 domów. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) |
 | 1821 | 568 | 59 domów. [17](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316) |
 | 1831 | 609 | W tym 143 Żydów. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
@@ -1648,6 +1650,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 208. [„Die Presse”, Toruń, nr 212, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1) · DE  
    Krzyż Żelazny pierwszej klasy dla Ericha Holländera. — Odczyt ze skanu · XII 2026
+
+209. [A. Groth, Die pommerellischen Kleinstädte in den Jahren 1777–1778, „Zeitschrift für Ostmitteleuropa-Forschung” 54, 2005](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) · DE  
+   S. 364, tabela 4: ludność szesnastu miast w 1773 i 1777 roku, z liczbą Żydów. Na podstawie pruskich akt. — Odczyt ze skanu · XII 2026
+
+210. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 3, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) · DE  
+   S. 28: pieczęcie miast, przy Landeck „ein Lamm”, czyli baranek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
