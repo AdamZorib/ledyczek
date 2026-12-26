@@ -338,6 +338,8 @@ W kwietniu 1889 roku Hermann i Adolf Schoenfeldtowie zapisali w sądowym rej
 
 W marcu 1906 roku prawo podpisywania umów za firmę dostała też Regina, żona Adolfa. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UFANNMUQ4GUPPZ7GOXXM7NTWYNEGSW7Q?issuepage=34) Od września 1907 roku firma miała nowego wspólnika z Kostrzyna i oddział w Charlottenburgu pod Berlinem. W październiku prawo Reginy do podpisywania umów wygasło. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Y4HK5BZZVCQ4AJ5EWEX56GRU6KEYIO2?issuepage=18)
 
+Już w maju 1901 roku sąd zapisał, że Hermann odszedł ze spółki. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6353MGRZAFSNEZR7XAS2XSQSFZN4MUP?issuepage=20) W lutym 1918 roku siedzibę firmy przeniesiono do Charlottenburga, a główny zakład w Lędyczku zniesiono. Jedynym właścicielem był odtąd Adolf. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHTLQVEAYNKEU3TMQZ6SYQIXWKLADQTN?issuepage=30)
+
 ### Syn aptekarza i syn kupca
 
 W 1907 roku gimnazjum w Szczecinku spisało, co robią jego dawni uczniowie. Eduard Keller, syn aptekarza z Lędyczka, był lekarzem zakładowym w Plötzensee pod Berlinem. [84](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) Stało tam wielkie więzienie. Adolf Rothenberg, syn kupca, z żydowskiej rodziny, został adwokatem w Berlinie. Umarł około 1904 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n44)
@@ -366,13 +368,23 @@ Po polsku: wnioski o zwolnienie z urzędów. [107](https://archive.org/details
 
 ### Apteka i nafta w studni
 
-W lutym 1912 roku gazeta napisała, że apteka znowu zmienia właściciela. Aptekarz Niestroy miał ją dopiero od około pół roku. Sprzedał ją za 74 000 marek aptekarzowi Reinschowi ze Szczecina i dostał o 12 000 więcej, niż sam zapłacił. Reinsch miał ją przejąć 1 maja. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
+W lutym 1912 roku gazeta napisała, że apteka znowu zmienia właściciela. Aptekarz Niestroy miał ją dopiero od około pół roku. Sprzedał ją za 74 000 marek aptekarzowi Reinschowi ze Szczecina i dostał o 12 000 więcej, niż sam zapłacił. Reinsch miał ją przejąć 1 maja. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5) Potem był w zarządzie miejscowej kasy oszczędności i pożyczek. W listopadzie 1916 roku zastąpił go tam hotelarz Emil Nitz. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6UNAWIZV3KTGXOGTDD7FYEIW5XSX2QIS?issuepage=24)
 
 ![„Schon wieder”](assets/u_apteka1912.webp)
 
 Notatka o sprzedaży apteki. Zaczyna się od słów „Schon wieder”, czyli „już znowu”. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
 
 W październiku tego samego roku ktoś wlał naftę do studni. Należała do gospodarza Trappa z Lędyczka Szlacheckiego, wsi za rzeką. Gazeta napisała, że zrobiono to z zemsty. Za co, nie wyjaśniła. Sprawcy jeszcze nie znano. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8)
+
+### Ogrodnik, który umie polować
+
+Koło Lędyczka, ale już w powiecie złotowskim, leżał majątek Bergelau. To dzisiejsze Grodno. Tak samo nazywały się po niemiecku [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/), więc łatwo je pomylić. Majątek miał około 1200 mórg, czyli około 300 hektarów. W czerwcu 1913 roku miał go już J. Schütz i szukał do niego pracownika. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUSLLSSGIFUBNCD2C6QOXR2XUWGJKF74?issuepage=4) Wcześniej gospodarzył w Trabehn, dziś Drawieniu, w powiecie szczecineckim. Gazeta podała, że za Bergelau zapłacił 440 000 marek razem z całym wyposażeniem. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGT6O7HVY4PUNCORFAMW5UOVDSGVXKYW?issuepage=3)
+
+Potem wybuchła wojna, a majątek szukał ludzi do pracy. W grudniu 1914 roku potrzebował nadzorcy obory. Było w niej 40 krów i 90 sztuk młodego bydła. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3BULWGEGS47FI5GOUWUAWIHMO6OXKW?issuepage=4) W lipcu 1915 roku Schütz szukał nieżonatego mężczyzny, który będzie ogrodnikiem i myśliwym. Dawał 40 marek miesięcznie i dopłatę za ustrzeloną zwierzynę. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7YTMVJIIWUYHMHXZWKMOIVBFN57AO4QU?issuepage=4)
+
+![„Gärtner und Jäger”](assets/u_grodno1915.webp)
+
+Po polsku: ogrodnik i myśliwy. Ogłoszenie Schütza z majątku Bergelau, lipiec 1915 roku. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7YTMVJIIWUYHMHXZWKMOIVBFN57AO4QU?issuepage=4)
 
 ### Listy strat
 
@@ -389,6 +401,8 @@ W listopadzie 1924 roku magistrat Lędyczka szukał przez berlińską gazetę 
 ![Siedemdziesiąt mórg pod fabryki](assets/u_przemysl1924.webp)
 
 Magistrat Lędyczka szuka przemysłu, listopad 1924 roku. Kolei „jeszcze nie ma”. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4)
+
+W kwietniu 1942 roku sąd wpisał do rejestru tartak parowy Kurta Villmowa w Lędyczku. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2P6ECRVMX4KJCFVWZBL7BI6DOAIBVYMU?issuepage=18) Czy to ten sam tartak, nie wiemy.
 
 ### Trzy klasy
 
@@ -409,6 +423,10 @@ Nikomu nie zarzucał niczego złego. Chciał, żeby wszyscy przystąpili do umow
 ### Ślusarz z medalem
 
 Jesienią 1932 roku rząd Prus nagrodził ślusarza Kurta Hetebrücka z Lędyczka. Dostał medal pamiątkowy „za ratunek z niebezpieczeństwa”. Kogo ratował i jak, gazeta urzędowa nie podała. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1)
+
+### Prąd na wybudowaniach
+
+Wokół miasta stały gospodarstwa rozrzucone wśród pól. Jedna ich część nazywała się Abbau Landeck I i miała własną spółdzielnię elektryczną. 23 stycznia 1937 roku członkowie postanowili ją rozwiązać. Jej sprawy zamykał dotychczasowy zarząd: Gustav Hörnke, Hermann Geffe i Karl Schulz. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDPO2KYU4A6DK3ZR6HJIBUCZL7S6A7YK?issuepage=28) Kiedy spółdzielnia powstała i kto potem dostarczał prąd, nie wiemy.
 
 ### Skreśleni
 
@@ -678,7 +696,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1912** — Nafta w studni w Lędyczku Szlacheckim. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n8)
 
+**VI 1913** — Majątek Bergelau, dziś Grodno, ma już nowego właściciela, Schütza. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUSLLSSGIFUBNCD2C6QOXR2XUWGJKF74?issuepage=4)
+
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [106](https://doi.org/10.5281/zenodo.18330751)
+
+**II 1918** — Firma Schoenfeldtów przenosi siedzibę do Charlottenburga. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHTLQVEAYNKEU3TMQZ6SYQIXWKLADQTN?issuepage=30)
 
 **XI 1924** — Magistrat szuka kogoś, kto założy zakład. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CQT2MW6MTOZX4DVRKDI7ORE6LHPOSUVH?issuepage=4)
 
@@ -687,6 +709,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1930** — Lekarz z Kolonii pozywa pięć osób, dwie z Lędyczka. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JRSY7NMKI5NWGMPKZRFRGUK75F5BTKVS?issuepage=4)
 
 **Jesień 1932** — Medal za ratunek dla ślusarza Kurta Hetebrücka. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1)
+
+**23 I 1937** — Koniec spółdzielni elektrycznej na wybudowaniach. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDPO2KYU4A6DK3ZR6HJIBUCZL7S6A7YK?issuepage=28)
 
 **21 IV 1938** — Richard Falck traci niemieckie obywatelstwo. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QW4C7GFZHBNIVKHDBSU76WRIX32G7GHS?issuepage=1)
 
@@ -1484,6 +1508,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 182. [Kamienie pamięci w Berlinie, Kurt Pinkus](https://www.stolpersteine-berlin.de/de/giesebrechtstr/16/kurt-pinkus) · DE  
    ur. 1900 w Lędyczku, wywieziony do Auschwitz — Strona internetowa · XII 2026
+
+183. [Deutscher Reichsanzeiger, 5 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6353MGRZAFSNEZR7XAS2XSQSFZN4MUP?issuepage=20) · DE  
+   S. 20, sąd w Debrznie, 28 V 1901: kupiec Hermann Schoenfeldt odszedł ze spółki. — Odczyt ze skanu · XII 2026
+
+184. [Deutscher Reichsanzeiger, 1 III 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHTLQVEAYNKEU3TMQZ6SYQIXWKLADQTN?issuepage=30) · DE  
+   S. 30, sąd w Debrznie, 19 II 1918: siedziba firmy H. Schoenfeldt przeniesiona do Charlottenburga, zakład główny w Lędyczku zniesiony. — Odczyt ze skanu · XII 2026
+
+185. [Deutscher Reichsanzeiger, 1 XII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6UNAWIZV3KTGXOGTDD7FYEIW5XSX2QIS?issuepage=24) · DE  
+   S. 24, rejestr spółdzielni sądu w Debrznie, 28 XI 1916: aptekarza Reinscha zastąpił w zarządzie kasy hotelarz Emil Nitz. — Odczyt ze skanu · XII 2026
+
+186. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 III 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDPO2KYU4A6DK3ZR6HJIBUCZL7S6A7YK?issuepage=28) · DE  
+   S. 28, rejestr spółdzielni sądu w Debrznie, 12 III 1937: spółdzielnia elektryczna z wybudowań Abbau Landeck I rozwiązana 23 I 1937. — Odczyt ze skanu · XII 2026
+
+187. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 V 1942](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2P6ECRVMX4KJCFVWZBL7BI6DOAIBVYMU?issuepage=18) · DE  
+   S. 18, sąd w Debrznie, wpis z 24 IV 1942: „Dampfsägewerk Landeck”, właściciel Kurt Villmow. — Odczyt ze skanu · XII 2026
+
+188. [Deutsche Tageszeitung, 12 VI 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUSLLSSGIFUBNCD2C6QOXR2XUWGJKF74?issuepage=4) · DE  
+   S. 4: J. Schütz szuka pracownika do swojego majątku Bergelau koło Lędyczka, 1200 mórg. — Odczyt ze skanu · XII 2026
+
+189. [Königsberger Hartungsche Zeitung, 2 VII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGT6O7HVY4PUNCORFAMW5UOVDSGVXKYW?issuepage=3) · DE  
+   S. 3: majątek Bergelau koło Lędyczka kupuje Schütz. — Odczyt ze skanu · XII 2026
+
+190. [Deutsche Tageszeitung, 18 XII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3BULWGEGS47FI5GOUWUAWIHMO6OXKW?issuepage=4) · DE  
+   S. 4: majątek Bergelau szuka nadzorcy obory. — Odczyt ze skanu · XII 2026
+
+191. [Berliner Morgen-Zeitung, 2 VII 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7YTMVJIIWUYHMHXZWKMOIVBFN57AO4QU?issuepage=4) · DE  
+   S. 4: Schütz z Bergelau szuka ogrodnika i myśliwego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
