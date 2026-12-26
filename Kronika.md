@@ -438,6 +438,10 @@ W 1965 roku miasto postanowiło zarobić na tym, że jest najmniejsze. Kupiono
 
 Dziennikarz radził, żeby sprzedawać nalepki na szyby: „Byłem w Lędyczku, najmniejszym mieście w Polsce”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900) Na 1 kwietnia 1966 roku, na godzinę dwudziestą, telewizja zapowiedziała program „Dziś – Lędyczek”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
 
+### Lepsi od banku
+
+W sobotę i niedzielę, 29 i 30 stycznia 1966 roku, w powiecie złotowskim były zawody strzeleckie. Wśród ośmiu zespołów z zakładów pracy wygrało koło Ligi Obrony Kraju z Lędyczka. Zdobyło 482 punkty. Bank ze Złotowa był drugi i miał 451. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66116)
+
 ### Pięćset lat
 
 W 1966 roku minęło pięćset lat, odkąd Lędyczek razem z ziemią człuchowską przypadł Polsce po pokoju w Toruniu. Pamiętali o tym harcerze ze Złotowa. Ich „Klub Odkrywców” szykował na początek czerwca uroczystości w miasteczku. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213) Jak wypadły, nie wiemy.
@@ -462,6 +466,10 @@ Latem 1968 roku gazeta pytała gości o wakacje w województwie. Wykładowca 
 
 „Lędyczek przypomina mi nocą… Saragossę”, powiedział. Saragossa to wielkie miasto w Hiszpanii. W dzień, jego zdaniem, miasteczko nie zachwycało. Do porządku na chodnikach i skwerach wystarczyłyby „łopaty i chętne ręce”. Najbardziej złościło go, że autobus do Gdańska w ogóle się tu nie zatrzymywał. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68629)
 
+### Pług w zaspie
+
+W sobotę wieczorem, 15 lutego 1969 roku, przyszła śnieżyca. Koło Lędyczka pług utknął w zaspie. Jeszcze w niedzielę nie dało się przejechać ze Szczecinka do Złotowa. Autobusy z Koszalina do Złotowa jechały przez Jastrowie. [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69665) W marcu było podobnie. Na drodze z Lędyczka do Złotowa zaspy miały dwa, trzy metry wysokości. [162](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69623)
+
 ### Autobus na sylwestra
 
 W noc sylwestrową, gdy zaczynał się rok 1970, kilku podochoconych gości zabrało w Lędyczku autobus, jelcza z PKS. „Nie ujechali daleko”. Rano kierowca zgłosił kradzież, a autobus stał porzucony na drodze. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
@@ -475,6 +483,10 @@ W czerwcu 1970 roku przyjechał reporter. „Nie miasteczko, a miasto”, pop
 W 1969 roku mieszkańcy odnowili pokoje, bo „Gromada” obiecała wczasowiczów. Nie przyjechał nikt. W 1971 roku spróbowali jeszcze raz, z Funduszem Wczasów Pracowniczych. Na pierwszy turnus przyjechało osiemnaście osób. Na drugi osiemdziesiąt trzy, na trzeci siedemdziesiąt osiem. Gospodynie witały ich gorącym mlekiem i pożyczały garnki. Poza nadleśnictwem nikt nie miał łazienki ani wodociągu, więc wczasowicz z Bytomia radził, żeby myć się w łaźni betoniarni. Goście chcieli wysłać kartki z najmniejszego miasta w Polsce. Nie było ani jednej. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061) Tego samego lata przyjechali młodzi ludzie z Warszawy. Ich spotkanie z miasteczkiem nazwano „Spotkanie liliputa z gigantem”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71073)
 
 W czerwcu 1972 roku młodzież z Warszawy przyjechała znowu. W niedzielę był film i koncert dla mieszkańców. W poniedziałek goście porządkowali miasteczko i zagrali w piłkę z miejscową młodzieżą. To był rewanż, bo rok wcześniej Warszawa przegrała. Gazeta nazwała tamtą porażkę „sromotną”. Wieczorem było ognisko „Lędyczek w gościnie w Warszawie”. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71823) Jaki był wynik rewanżu, gazeta nie podała.
+
+### Teatr w bagażniku
+
+W marcu 1972 roku gazeta opisała dwoje aktorów Bałtyckiego Teatru Dramatycznego z Koszalina. Ludwik Paczyński i Barbara Dejmek jeździli po małych klubach i grali Fredrę. Wyjeżdżali w poniedziałki, kiedy teatr był nieczynny. Kostiumy i rekwizyty mieściły się w bagażniku samochodu. Byli też w Lędyczku. Przedstawienie było dla dorosłych i starszej młodzieży, ale małe dzieci tak hałasowały pod oknem, że wpuszczono je na salę. „Tym maluchom potrzeba przedstawień dla nich”, napisała gazeta. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71532)
 
 ### Koniec miasta
 
@@ -490,6 +502,12 @@ Na wzgórzu koło Okonka stoi trzydziestometrowa wieża. W 1973 roku był na n
 
 Jesienią tego samego roku bibliotekarka z Lędyczka, Zofia Lewandowska, dostała Złoty Krzyż Zasługi. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72786)
 
+### Lato 1973
+
+W czerwcu 1973 roku młodzież z Warszawy znów przyjechała do Lędyczka. Stąd ruszała na rajd „Szlakiem zdobywców Wału Pomorskiego”, czyli śladami żołnierzy z 1945 roku. Urządzał go Związek Młodzieży Socjalistycznej. Zaczynała tu także grupa z Człuchowa. Na pierwszym ognisku był konkurs wiedzy o ziemi koszalińskiej. Wygrali człuchowianie. Gazeta zapowiadała koncert dla mieszkańców i upominki dla szkoły. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72764)
+
+W tym samym miesiącu gazeta narzekała, że w powiecie złotowskim trudno o nocleg bez rezerwacji. Także w ośrodku „Relax” w Lędyczku miejsca były tylko dla grup, które umówiły się wcześniej. [165](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72837)
+
 ### Nazwa wraca
 
 W 1974 roku utworzono parafię w [Prusinowie](https://adamzorib.github.io/prusinowo/). Kościół w Lędyczku był w niej tym drugim. Sześć lat później odwrócono kolejność i parafia nosi odtąd nazwę Lędyczek. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [28](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Od 1977 roku wieś należy do gminy Okonek, a od 1999 roku do województwa wielkopolskiego. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
@@ -501,6 +519,10 @@ Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [44](https://commons.wikimedi
 ### Wykrywacz metalu
 
 W 2004 roku burmistrz Debrzna szukał pod Lędyczkiem skarbów. Chodził z wykrywaczem metalu, a za nim szedł dziennikarz. W lesie ktoś był przed nimi. Nad Gwdą, gdzie pod koniec wojny wysadzono most, wykrywacz zapiszczał. Wykopali pustą tubkę po paście do zębów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+### Nowa droga od Chrząstowa
+
+W czwartek 18 grudnia 2008 roku oficjalnie otwarto przebudowaną drogę nr 22 od [Chrząstowa](https://adamzorib.github.io/chrzastowo/) do Lędyczka. Odcinek miał osiemnaście kilometrów i kosztował 50 milionów złotych. Otwarcie było na granicy województw pomorskiego i wielkopolskiego. [166](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591)
 
 ### Dziś
 
@@ -654,6 +676,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1965** — Kemping na cudzej ziemi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65900)
 
+**29–30 I 1966** — Koło z Lędyczka wygrywa zawody zakładów pracy w strzelaniu. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66116)
+
 **1 IV 1966** — Program w telewizji. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66124)
 
 **V 1966** — Harcerze szykują na czerwiec obchody pięciuset lat od pokoju w Toruniu. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66213)
@@ -664,9 +688,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1968** — Gość z Łodzi porównuje Lędyczek nocą do Saragossy. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68629)
 
+**15 II 1969** — Śnieżyca. Pług utknął w zaspie koło Lędyczka. [161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69665)
+
 **1 I 1970** — Porzucony autobus. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70153)
 
 **lato 1971** — Pierwsi wczasowicze z Funduszu Wczasów. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71061)
+
+**III 1972** — Gazeta opisuje „teatr w bagażniku”. [163](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71532)
 
 **12 VI 1972** — Warszawa gra z Lędyczkiem rewanż w piłkę. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71823)
 
@@ -674,7 +702,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1973** — Wanda Superson i Gacuś pilnują lasu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72676)
 
+**VI 1973** — Młodzież z Warszawy i Człuchowa rusza stąd na rajd. [164](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72764)
+
 **13 IX 1980** — Parafia nosi nazwę Lędyczek. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+
+**18 XII 2008** — Otwarcie przebudowanej drogi z Chrząstowa. [166](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591)
 
 ## Liczby, nazwy, osoby
 
@@ -1335,6 +1367,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 159. [Deutscher Reichsanzeiger, 28 II 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZWXFY57ATE5BAMSK4VRD4D73X4X55TAU?issuepage=6) · DE  
    S. 6: Richard Ristow i łąka Ellerwiese. — Odczyt ze skanu · XII 2026
+
+160. [Głos Koszaliński / Głos Słupski, 31 I 1966, nr 26 (4163)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66116) · PL  
+   S. 5: zawody strzeleckie powiatu złotowskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+161. [Głos Koszaliński / Głos Słupski, 17 II 1969, nr 41 (5084)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69665) · PL  
+   S. 2: „Śnieżyce zakłóciły komunikację”. — Tekst rozpoznany maszynowo · XII 2026
+
+162. [Głos Koszaliński / Głos Słupski, 18 III 1969, nr 66 (5109)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69623) · PL  
+   S. 1: zaspy na drodze z Lędyczka do Złotowa. — Tekst rozpoznany maszynowo · XII 2026
+
+163. [Głos Koszaliński / Głos Słupski, 11 III 1972, nr 71 (6192)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71532) · PL  
+   S. 6: S. Zajkowska, „Teatr w bagażniku”. — Tekst rozpoznany maszynowo · XII 2026
+
+164. [Głos Koszaliński / Głos Słupski, 12 VI 1973, nr 163 (6650)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72764) · PL  
+   S. 1–2: początek rajdu młodzieży. — Tekst rozpoznany maszynowo · XII 2026
+
+165. [Głos Koszaliński / Głos Słupski, 26 VI 1973, nr 177 (6664)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72837) · PL  
+   S. 6: noclegi dla turystów w powiecie złotowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+166. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   S. 7: otwarcie przebudowanej drogi nr 22 od Chrząstowa do Lędyczka. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
