@@ -206,6 +206,10 @@ Opis rzeki i młyna w Lędyczku. „Bogata w pstrągi od sześciu do ośmiu f
 
 Młyn miał już wtedy turbinę i pułapkę na węgorze. Najwięcej łapało się ich w lipcu i sierpniu. W Szczyrze łowiono tylko na własny stół. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
+### Karczmarz w sądzie
+
+W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Wśród pracodawców był karczmarz Otto Nitz z Lędyczka. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) W 1900 roku w hotelu Nitza w Lędyczku jedli obiad goście uroczystości w [Prusinowie](https://adamzorib.github.io/prusinowo/#kamien). [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_133_260240) Czy to ten sam Nitz, nie wiemy.
+
 ### Sukno w paczce
 
 „Nikt nie robi nam konkurencji!” Tak jesienią 1891 roku zachwalał swój towar H. Sachs z Lędyczka. Ogłoszenie dał do gazety w Berlinie. Za siedem i pół marki wysyłał trzy i ćwierć metra niebieskiego szewiotu, czyli wełnianej tkaniny na ubranie. Spodnie kosztowały pięć marek. Klient płacił przy odbiorze. Sachs obiecywał, że odda pieniądze, jeśli towar się nie spodoba. Sachs pisał też, że chwalą go nauczyciele szkół średnich i inspektorzy telegrafu. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6)
@@ -510,7 +514,7 @@ W tym samym miesiącu gazeta narzekała, że w powiecie złotowskim trudno o 
 
 ### Nazwa wraca
 
-W 1974 roku utworzono parafię w [Prusinowie](https://adamzorib.github.io/prusinowo/). Kościół w Lędyczku był w niej tym drugim. Sześć lat później odwrócono kolejność i parafia nosi odtąd nazwę Lędyczek. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [28](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Od 1977 roku wieś należy do gminy Okonek, a od 1999 roku do województwa wielkopolskiego. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
+W 1974 roku utworzono parafię w Prusinowie. Kościół w Lędyczku był w niej tym drugim. Sześć lat później odwrócono kolejność i parafia nosi odtąd nazwę Lędyczek. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [28](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Od 1977 roku wieś należy do gminy Okonek, a od 1999 roku do województwa wielkopolskiego. [1](https://pl.wikipedia.org/wiki/L%C4%99dyczek)
 
 ![Ulica dawnego miasta](assets/ulica2016.webp)
 
@@ -591,6 +595,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 VII 1890** — Czarne wybiera burmistrza Hempela z Lędyczka na swojego burmistrza. [154](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
 
 **II 1891** — Pstrągi po cztery kilogramy i pułapka na węgorze. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
+**V 1891** — Karczmarz Nitz jest ławnikiem w sądzie do spraw rent. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
 **XI 1891** — H. Sachs wysyła z Lędyczka sukno na ubrania. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6)
 
@@ -1388,6 +1394,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 166. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
    S. 7: otwarcie przebudowanej drogi nr 22 od Chrząstowa do Lędyczka. — Tekst rozpoznany maszynowo · XII 2026
+
+167. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich karczmarz Otto Nitz z Lędyczka. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
