@@ -172,6 +172,12 @@ Podpisali się między innymi burmistrz Krüger, aptekarz Zimmermann, kupcy Leis
 
 Notatka w „Posener Zeitung”. Ostatnie zdanie mówi, że radny pozwał burmistrza. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
 
+### Wszyscy nauczyciele do Berlina
+
+W maju 1869 roku, w tygodniu po Zielonych Świątkach, w Berlinie miał być zjazd nauczycieli z całych Niemiec. Ze Złotowa wybierało się pięciu, z Jastrowia dwóch, z Człuchowa pięciu. Z parafii w Lędyczku mieli jechać wszyscy, z pastorem Hartwichem na czele. Gazeta napisała, że o żadnym innym pastorze z okolicy, który tak zachęcałby nauczycieli, nie słyszała. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1)
+
+Sześć lat później nauczyciel Schwalbe z Lędyczka miał wykład na naradzie w [Człuchowie](https://adamzorib.github.io/czluchow/#nauczyciele1875). Mówił, do czego służy szkolna czytanka. Radca szkolny z Kwidzyna uznał to za liberalne frazesy. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2)
+
 ## 1871–1945 · Miasto, które się kurczyło
 
 ### Bez kolei
@@ -203,6 +209,10 @@ Miasto miało prawo paść zwierzęta w lasach królewskich. W kwietniu 1887 
 Wiosną 1888 roku śnieg stopniał nagle. Szczyra, Debrzynka i Gwda wylały i zalały Lędyczek. W [Czarnem](https://adamzorib.github.io/czarne/miasto/) wylała Czernica. W obu miastach zawaliło się kilka domów. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
 
 W Lędyczku woda przyszła 29 marca, w czwartek przed Wielkanocą. Przez dwa następne dni ciągle rosła i zerwała cztery duże mosty. Z trzech domów ludzie ledwo zdążyli wyjść, zanim runęły. Czternaście rodzin zostało bez dachu nad głową. Mieszkańcy pracowali dzień i noc i nikt nie zginął. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2ZABP5B5BMF62A432QJKLDERA6ISRKY?issuepage=2)
+
+### Nowa rzeźnia
+
+1 grudnia 1888 roku otwarto w Lędyczku nową miejską rzeźnię. [211](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1) W większym [Białym Borze](https://adamzorib.github.io/bialy-bor/#rada1897) radni jeszcze w 1897 roku nie chcieli budować rzeźni.
 
 ### Pstrągi po cztery kilogramy
 
@@ -682,6 +692,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 IV 1869** — Rada wychodzi z sali. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
 
+**V 1869** — Wszyscy nauczyciele z parafii mają jechać na zjazd do Berlina. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1)
+
 **7 V 1873** — Rodzi się Richard Falck, badacz grzybów. [70](https://de.wikipedia.org/wiki/Richard_Falck)
 
 **29 IX 1886** — Poświęcenie nowego kościoła. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
@@ -689,6 +701,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IV 1887** — Urząd zapowiada wykup prawa wypasu, które ma miasto. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 **III 1888** — Wylewają trzy rzeki. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
+
+**1 XII 1888** — Otwarcie miejskiej rzeźni. [211](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1)
 
 **26 VII 1890** — Czarne wybiera burmistrza Hempela z Lędyczka na swojego burmistrza. [153](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
 
@@ -1656,6 +1670,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 210. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 3, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) · DE  
    S. 28: pieczęcie miast, przy Landeck „ein Lamm”, czyli baranek. — Odczyt ze skanu · XII 2026
+
+211. [„Thorner Presse”, nr 289, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1) · DE  
+   S. 2, wiadomość z Lędyczka z 5 grudnia: otwarcie miejskiej rzeźni 1 grudnia. — Odczyt ze skanu · XII 2026
+
+212. [„Danziger Zeitung”, nr 5446, 12 V 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) · DE  
+   Wiadomość ze Złotowa z 10 maja: kto z okolicy jedzie na zjazd nauczycieli w Berlinie. — Odczyt ze skanu · XII 2026
+
+213. [„Danziger Zeitung”, nr 9222, 15 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2) · DE  
+   Za gazetą nauczycieli z prowincji Preußen: urzędowa narada nauczycieli powiatu w Człuchowie 18 czerwca, rektor Treichel, radca Henske i nauczyciel Schwalbe z Lędyczka. Artykuł jest po stronie Schwalbego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
