@@ -132,7 +132,7 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 ### Budki ze słomy
 
-W 1831 roku nadeszła cholera. Wojsko obstawiło linię od Człuchowa do Lędyczka. Żołnierze mieszkali w budkach ze słomy albo z desek. [18](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) W tym samym roku żołnierz przypadkiem postrzelił tutejszego karczmarza. Karczmarz umarł. Nazywał się Friedrich Nik albo Nitz. Druk jest tu niewyraźny. [19](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599)
+W 1831 roku cholera zbliżała się od Noteci. Wojsko obstawiło linię od Człuchowa do Lędyczka. Powiat człuchowski choroba [ominęła](https://adamzorib.github.io/czluchow/#kwarantanna). Żołnierze mieszkali w budkach ze słomy albo z desek. [18](https://www.digitale-sammlungen.de/de/view/bsb10595168?page=416) W tym samym roku żołnierz przypadkiem postrzelił tutejszego karczmarza. Karczmarz umarł. Nazywał się Friedrich Nik albo Nitz. Druk jest tu niewyraźny. [19](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=599)
 
 ### Francuz czeka na zieleń
 
@@ -260,9 +260,9 @@ Otwarto ją 1 czerwca 1897 roku. Ulicami szedł uroczysty pochód ze „starego
 
 ![Pochód, kazanie, obiad i bal](assets/synagoga1897.webp)
 
-Notatka z 1 czerwca 1897 roku w gazecie „Der Gesellige”. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
+Notatka z gazety „Der Gesellige”, 4 czerwca 1897 roku. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
 
-W 1937 roku żydowski związek pomocy wciąż wymieniał gminę żydowską w Lędyczku. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W listopadzie 1938 roku synagogę spalono. Następnego dnia naziści przynieśli gminie żydowskiej rachunek za benzynę, którą ją podpalili. W 1939 roku ostatni Żydzi musieli wyjechać. Co najmniej szesnaście osób urodzonych w Lędyczku zginęło w Zagładzie. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) Wśród ofiar był Emil Kraft. Za miastem został cmentarz z dziesięcioma nagrobkami. [3](https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_L%C4%99dyczku)
+W 1937 roku żydowski związek pomocy wciąż wymieniał gminę żydowską w Lędyczku. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W listopadzie 1938 roku synagogę spalono. Następnego dnia naziści przynieśli gminie żydowskiej rachunek za benzynę, którą ją podpalili. W maju 1939 roku mieszkało tu jeszcze trzydziestu czterech Żydów. W tym samym roku musieli opuścić miasto, a większość wyjechała do Berlina. Tych, którzy zostali, zamknięto w obozie koło Piły i niedługo potem wywieziono. O rodzinie Gerwinów piszemy w rozdziale Rodziny Bähr i Gerwin. Co najmniej szesnaście osób urodzonych w Lędyczku zginęło w Zagładzie. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) Wśród ofiar był Emil Kraft. Za miastem został cmentarz z dziesięcioma nagrobkami. [3](https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_L%C4%99dyczku)
 
 ### Syn farbiarza
 
@@ -486,7 +486,7 @@ Bracia Sally i Leo Bährowie urodzili się w Lędyczku, Sally w 1886 roku, L
 
 Obie dziewczyny pracowały w Szczecinie, jako pomoce domowe. 13 lutego 1940 roku wywieziono je stamtąd pod Lublin. Edith miała siedemnaście lat, Henny dziewiętnaście. Trafiły do getta w Piaskach. Przy obu ktoś dopisał na liście po niemiecku: „wysiedlona, kwiecień 1942”. [170](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) Dokąd je zabrano, lista nie mówi. Od marca 1942 roku Niemcy wywozili Żydów z Lublina do obozu zagłady w Bełżcu. [174](https://de.wikipedia.org/wiki/Ghetto_Lublin)
 
-21 lutego 1940 roku także rodziców i Gerwinów zabrano do Piły, a następnego dnia do Neuendorf w Brandenburgii. [173](https://spurenimvest.de/2024/03/09/gerwin-klara/) Dawniej uczono tam żydowską młodzież rolnictwa. Od 1941 roku był to obóz pracy przymusowej. [171](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Wśród wywiezionych była Johanna Gerwin z domu Lachmann, szwagierka Klary, urodzona w Lędyczku w 1895 roku. Tu przyszło też na świat czworo młodych Gerwinów, w latach 1923–1928. 2 kwietnia 1942 roku zatrzymano wszystkich i ciężarówkami zawieziono do sali gimnastycznej we Frankfurcie nad Odrą. [173](https://spurenimvest.de/2024/03/09/gerwin-klara/) Następnego dnia wywieziono ich do getta w Warszawie, także Hildegard Bähr, urodzoną w Lędyczku w 1923 roku. [171](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Późniejszych wiadomości o nich nie znaleźliśmy.
+21 lutego 1940 roku także rodziców i Gerwinów zabrano do Piły, a następnego dnia do Neuendorf w Brandenburgii. [173](https://spurenimvest.de/2024/03/09/gerwin-klara/) Dawniej uczono tam żydowską młodzież rolnictwa. Od 1941 roku był to obóz pracy przymusowej. [171](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Wśród wywiezionych była Johanna Gerwin z domu Lachmann, szwagierka Klary, urodzona w Lędyczku w 1895 roku. Tu przyszło też na świat czworo młodych Gerwinów, w latach 1923–1928: Lea, Bernhard, Isbert i Inge. Piąta, Hella, córka Klary, urodziła się 10 stycznia 1923 roku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/#losy). 2 kwietnia 1942 roku zatrzymano wszystkich i ciężarówkami zawieziono do sali gimnastycznej we Frankfurcie nad Odrą. [173](https://spurenimvest.de/2024/03/09/gerwin-klara/) Następnego dnia wywieziono ich do getta w Warszawie, także Hildegard Bähr, urodzoną w Lędyczku w 1923 roku. [171](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Późniejszych wiadomości o nich nie znaleźliśmy.
 
 Tym samym transportem, z obozu pracy leśnej w Treplinie, wywieziono Ludwiga Schönfelda i Paulę Schönfeld z domu Brenner. Paula urodziła się najpewniej w Lędyczku w 1904 roku. [171](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html)
 
