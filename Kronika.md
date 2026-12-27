@@ -40,7 +40,7 @@ Gdzie dokładnie stał ten zamek? Archeolodzy chodzili po polach i nic nie znal
 
 ### Ogień
 
-W lutym 1454 roku zaczęła się wojna Polski z Krzyżakami. Około 20 marca komtur z Człuchowa przyszedł z czterystoma ludźmi i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Kiedy zniknął zamek, nie wiemy.
+W lutym 1454 roku zaczęła się wojna Polski z Krzyżakami. Krzyżacy [stracili wtedy zamek w Człuchowie](https://adamzorib.github.io/czluchow/#luty1454). Około 20 marca tamtejszy były komtur wrócił z czterystoma ludźmi. Zaatakował [Debrzno](https://adamzorib.github.io/debrzno/#wojna1454), wezwał Czarne do poddania i spalił Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) Kiedy zniknął zamek, nie wiemy.
 
 ## 1454–1772 · Wieś na piasku
 
@@ -148,7 +148,7 @@ Od 1827 roku Lędyczek miał własną parafię. Należały do niej też [Sierpo
 
 ### Czeladnik w jeziorze
 
-1 sierpnia 1846 roku Carl Zupke z Lędyczka tonął w jeziorze pod Człuchowem. Był czeladnikiem siodlarskim. Wyciągnął go Michael Gottlieb Schulz, uczeń młynarski z Czarnego. Ryzykował przy tym własne życie. Urząd w Kwidzynie dał mu nagrodę w pieniądzach i pochwalił go w swoim dzienniku. [110](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617) Jak Zupke znalazł się w wodzie, nie wiemy.
+1 sierpnia 1846 roku Carl Zupke z Lędyczka tonął w jeziorze pod Człuchowem. Był czeladnikiem siodlarskim. Wyciągnął go Michael Gottlieb Schulz, uczeń młynarski z [Czarnego](https://adamzorib.github.io/czarne/miasto/#szewcy86). Ryzykował przy tym własne życie. Urząd w Kwidzynie dał mu nagrodę w pieniądzach i pochwalił go w swoim dzienniku. [110](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=617) Jak Zupke znalazł się w wodzie, nie wiemy.
 
 ![„Vom Ertrinken gerettet”](assets/u_zupke1846.webp)
 
@@ -640,7 +640,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 I 1447** — Seiffridt von Melen dostaje zamek na całe życie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**ok. 20 III 1454** — Komtur z Człuchowa pali Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
+**ok. 20 III 1454** — Były komtur z Człuchowa pali Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
 **11 XI 1553** — Martin Betke może postawić młyn. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
