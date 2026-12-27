@@ -20,7 +20,7 @@ Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znalezion
 
 ### Clawko Kaszuba
 
-11 stycznia 1350 roku komtur, czyli krzyżacki zarządca Człuchowa, dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i wolny połów ryb, na pożytek albo na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+11 stycznia 1350 roku komtur, czyli krzyżacki zarządca Człuchowa, dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. W drugim należała się połowa czynszu, a potem dwie i pół grzywny cztery razy w roku. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i wolny połów ryb, na pożytek albo na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-26)
 
@@ -40,7 +40,7 @@ Nadanie zamku. W szóstym wierszu zamek i wieś, w ósmym cło z mostu. [7](
 
 Rozmowy trwały już ponad rok wcześniej. W listopadzie 1445 roku komturowie z Człuchowa i Tucholi układali się z von Melenem o Lędyczek. [223](https://www.deutsche-digitale-bibliothek.de/item/GFKPGXU4N4IF7U6UT5CGQS5AYRQSCSMY) 6 grudnia do wielkiego mistrza poszedł odpis przywileju na zamek i wieś, wystawionego dla von Melena. [224](https://www.deutsche-digitale-bibliothek.de/item/46V2ZUOQWRDTQIBNFUFG662IX4XNWCMU) Był więc jakiś dokument starszy niż ten z 1447 roku. Kto go wydał i co w nim było, [katalog archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-8970) nie mówi.
 
-Nic nie było za darmo. Von Melen miał służyć trzema końmi i w zbroi. Miał też prowadzić wielkiego mistrza przez puszczę, a łowczych z Człuchowa gościć i dzielić się z nimi rybami. Zamek w Człuchowie dawał mu za to co roku po łaszcie żyta, słodu i owsa. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Łaszt to dawna miara zboża, w przybliżeniu dwie tony.
+Nic nie było za darmo. Von Melen miał służyć trzema końmi i w zbroi. Miał też prowadzić przez puszczę wielkiego mistrza i jego ludzi, sam albo przez konnego strzelca, a łowczych z Człuchowa gościć i dzielić się z nimi rybami. Na utrzymanie zamku komtur człuchowski dawał mu co roku po łaszcie żyta, słodu i owsa. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Łaszt to dawna miara zboża, w przybliżeniu dwie tony.
 
 Gdzie dokładnie stał ten zamek? Książka o zamkach Pomorza, wydana po 1975 roku, podaje, że w terenie nie ma po nim śladu. Jej autorzy domyślali się, że stał na wzniesieniu nad ujściem Debrzynki. [50](https://archive.org/details/ZamkiPomorzarodkowego) W 2007 roku pismo archeologów ogłosiło jednak, że zamek odnaleziono. [216](https://zenon.dainst.org/Record/001053088) Tego artykułu jeszcze nie czytaliśmy.
 
@@ -674,7 +674,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 XII 1445** — Do wielkiego mistrza idzie odpis przywileju dla von Melena. [224](https://www.deutsche-digitale-bibliothek.de/item/46V2ZUOQWRDTQIBNFUFG662IX4XNWCMU)
 
-**4 I 1447** — Seiffridt von Melen dostaje zamek na całe życie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**4 I 1447** — Seiffridt von Melen dostaje zamek, najdłużej do końca życia. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **ok. 20 III 1454** — Były komtur z Człuchowa pali Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
@@ -1057,7 +1057,7 @@ Za rzeką zaczynał się inny powiat. [69](http://maps.mapywig.org/m/German_maps
 
 ## Landeck in Westpreußen
 
-Landeck, heute Lędyczek, liegt an der Mündung der Dobrinka in die Küddow. Hier trafen sich drei Grenzen. [36](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) 1447 gab der Hochmeister Schloss, Dorf und Brückenzoll dem Seiffridt von Melen auf Lebenszeit. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1454 brannte der Ort nieder. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
+Landeck, heute Lędyczek, liegt an der Mündung der Dobrinka in die Küddow. Hier trafen sich drei Grenzen. [36](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_11_242953) 1447 gab der Hochmeister Schloss, Dorf und Brückenzoll dem Seiffridt von Melen, höchstens auf Lebenszeit. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1454 brannte der Ort nieder. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
 1778 arbeiteten hier 45 Tuchmacher. 1809 überstanden nur 18 Häuser einen Brand. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Die evangelische Kirche wurde 1886 geweiht, die neue Synagoge 1897. Sie wurde im November 1938 zerstört. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500) [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen)
 
