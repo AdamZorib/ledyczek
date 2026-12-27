@@ -20,7 +20,9 @@ Ludzie mieszkali tu na długo przed Krzyżakami. Na polu Augusta Zilma znalezion
 
 ### Clawko Kaszuba
 
-11 stycznia 1350 roku komtur, czyli krzyżacki zarządca Człuchowa, dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i ryby na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+11 stycznia 1350 roku komtur, czyli krzyżacki zarządca Człuchowa, dał młyn nad Szczyrą człowiekowi, który nazywał się Clawko Kaszuba. Pierwszy rok był bez opłat. Do młyna należały dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i wolny połów ryb, na pożytek albo na własny stół. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-26)
 
 ![Młyn dla Clawka Kaszuby](assets/mlyn1350.webp)
 
@@ -28,15 +30,23 @@ Początek dokumentu w wydaniu Pawła Panskego. Wydawca dopisał: „przy Landec
 
 ### Zamek za służbę
 
-Krzyżacy mieli tu zamek. W 1378 roku pilnował go Sybold Lewe, rok później Ludolff. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 5 stycznia 1447 roku wielki mistrz oddał zamek w zarząd Seiffridtowi von Melen, do końca życia. Razem z nim dał wieś przed zamkiem, czynsz z karczem i ogrodów, cło z mostu i ryby z dwóch jezior. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Krzyżacy mieli tu zamek. W 1378 roku pilnował go Sybold Lewe, rok później Ludolff. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 4 stycznia 1447 roku wielki mistrz oddał zamek w zarząd Seiffridtowi von Melen, najdłużej do końca życia i tylko dopóki „będzie się podobał” zakonowi. Razem z nim dał wieś przed zamkiem, czynsz z karczem i ogrodów, cło z mostu i ryby z dwóch jezior. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-186)
 
 ![„Unser slos Lantecke”](assets/zamek1447.webp)
 
 Nadanie zamku. W szóstym wierszu zamek i wieś, w ósmym cło z mostu. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+Rozmowy trwały już ponad rok wcześniej. W listopadzie 1445 roku komturowie z Człuchowa i Tucholi układali się z von Melenem o Lędyczek. [223](https://www.deutsche-digitale-bibliothek.de/item/GFKPGXU4N4IF7U6UT5CGQS5AYRQSCSMY) 6 grudnia do wielkiego mistrza poszedł odpis przywileju na zamek i wieś, wystawionego dla von Melena. [224](https://www.deutsche-digitale-bibliothek.de/item/46V2ZUOQWRDTQIBNFUFG662IX4XNWCMU) Był więc jakiś dokument starszy niż ten z 1447 roku. Kto go wydał i co w nim było, [katalog archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-8970) nie mówi.
+
 Nic nie było za darmo. Von Melen miał służyć trzema końmi i w zbroi. Miał też prowadzić wielkiego mistrza przez puszczę, a łowczych z Człuchowa gościć i dzielić się z nimi rybami. Zamek w Człuchowie dawał mu za to co roku po łaszcie żyta, słodu i owsa. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Łaszt to dawna miara zboża, w przybliżeniu dwie tony.
 
-Gdzie dokładnie stał ten zamek? Archeolodzy chodzili po polach i nic nie znaleźli. Najpewniej na wzniesieniu nad ujściem Debrzynki, ale to tylko domysł. [50](https://archive.org/details/ZamkiPomorzarodkowego)
+Gdzie dokładnie stał ten zamek? Książka o zamkach Pomorza, wydana po 1975 roku, podaje, że w terenie nie ma po nim śladu. Jej autorzy domyślali się, że stał na wzniesieniu nad ujściem Debrzynki. [50](https://archive.org/details/ZamkiPomorzarodkowego) W 2007 roku pismo archeologów ogłosiło jednak, że zamek odnaleziono. [216](https://zenon.dainst.org/Record/001053088) Tego artykułu jeszcze nie czytaliśmy.
+
+### Bydło, konie i siano
+
+Na granicy często ginęło czyjeś dobro. W kwietniu 1430 roku komtur z Człuchowa doniósł, że Polacy zrabowali bydło koło Lędyczka. [220](https://www.deutsche-digitale-bibliothek.de/item/BGCXLNUBXTQ3N4Y7HMUSDAWDJ7A747FA) W sierpniu pisał już z samego Lędyczka, o służbie i strzelcach wysłanych z Prus do Drezdenka. [221](https://www.deutsche-digitale-bibliothek.de/item/S5GL65Z6YNCFKZIEI7QAZQTYZDUQVAR3) W lutym 1445 roku skarżył się, że Polacy schwytali mu trzech sług i zabrali trzy konie. Siedem koni i siano zabrał mu ktoś bliższy, burgrabia z Lędyczka, czyli zarządca zamku. Dlaczego, opis nie mówi. [222](https://www.deutsche-digitale-bibliothek.de/item/3JYOB2ZVQH2B6CNBPT7S7SGQT6MJGQSN) W 1451 roku komtur dogadał się w sprawie ludzi z Lędyczka z wójtem ze Szczecinka. [225](https://www.deutsche-digitale-bibliothek.de/item/O43XHUAURRHKV3LUZFDZGR2QJQOOAPDK) Wszystko to znamy z [opisów w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-5348).
 
 ### Ogień
 
@@ -96,11 +106,11 @@ W lesie koło Sierpowa stała jeszcze jedna wieś o tej nazwie, Lędyczek III.
 
 ### Od kiedy miasto?
 
-Dokumentu, który zrobił z Lędyczka miasto, nie znaleźliśmy. W 1657 roku pisano, że „podobno” jest tu miasteczko. [14](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) Siedem lat później królewski spis mówił o wsi. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1772 roku ziemie te zajęły Prusy. W 1775 roku urzędował już burmistrz, a w 1809 roku pierwszy magistrat i ośmiu deputowanych. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) W herbie było złote winogrono. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Benwitz z Chojnic napisał jednak w 1830 roku, że na pieczęci miasta jest baranek. [210](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) Czy miasto zmieniło znak, czy Benwitz się pomylił, nie wiemy.
+Dokumentu, który zrobił z Lędyczka miasto, nie znaleźliśmy. W 1657 roku pisano, że „podobno” jest tu miasteczko. [14](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=196) Siedem lat później królewski spis mówił o wsi. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1772 roku ziemie te zajęły Prusy. W 1775 roku urzędował już burmistrz, a w 1809 roku pierwszy magistrat i ośmiu deputowanych. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) W herbie było złote winogrono. [4](https://www.schlochau.de/index.php/kreis-schlochau/staedte/landeck) Benwitz z Chojnic napisał jednak w 1830 roku, że na pieczęci miasta jest baranek. [211](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) Czy miasto zmieniło znak, czy Benwitz się pomylił, nie wiemy.
 
 ### 1400 sztuk sukna
 
-W 1777 roku urzędnicy policzyli mieszkańców miast w tej części Prus. Lędyczek miał ich 446, najmniej ze wszystkich. Cztery lata wcześniej było ich jednak tylko 344. Żadne inne z tych miast nie rosło tak szybko. [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) W 1777 roku czterdziestu dwóch mieszkańców było mistrzami sukiennictwa. [49](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755) Tkał więc prawie każdy dom.
+W 1777 roku urzędnicy policzyli mieszkańców miast w tej części Prus. Lędyczek miał ich 446, najmniej ze wszystkich. Cztery lata wcześniej było ich jednak tylko 344. Żadne inne z tych miast nie rosło tak szybko. [210](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) W 1777 roku czterdziestu dwóch mieszkańców było mistrzami sukiennictwa. [49](https://polona.pl/preview/b693ab70-1231-424e-b6b2-9d24177af755) Tkał więc prawie każdy dom.
 
 W 1789 roku Landeck nazwano „małym, niepokaźnym” miasteczkiem, ale takim, które daje utrzymanie. Stało tu 60 lichych drewnianych domów, krytych słomą, gontem i deskami. Większość mieszkańców tkała sukno. W 1778 roku sukienników było czterdziestu pięciu. Robili 1400 sztuk rocznie i sprzedawali je kupcom w Chojnicach. Most miał 26 prętów, czyli prawie sto metrów. Dwie „landeckie karczmy” stały za nim, już na Pomorzu. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89)
 
@@ -110,7 +120,7 @@ Landeck w topografii Goldbecka. [16](https://www.digitale-sammlungen.de/de/view
 
 ### Ci, którzy przywozili wełnę
 
-Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1724 roku. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1773 roku Żydzi z Człuchowa, Lędyczka i Czarnego napisali do króla Prus z prośbą. Odmówił. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) Zostali jednak, bo bez nich sukiennicy nie mieliby z czego tkać. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1777 roku mieszkało tu trzydziestu Żydów. [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) W 1831 roku prawie co czwarty mieszkaniec był Żydem. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
+Wełnę dowozili żydowscy kupcy. Pierwsza rodzina miała tu mieszkać już w 1724 roku. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1773 roku Żydzi z Człuchowa, Lędyczka i Czarnego napisali do króla Prus z prośbą. Odmówił. [15](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) Zostali jednak, bo bez nich sukiennicy nie mieliby z czego tkać. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) W 1777 roku mieszkało tu trzydziestu Żydów. [210](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) W 1831 roku prawie co czwarty mieszkaniec był Żydem. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) [2](https://de.wikipedia.org/wiki/L%C4%99dyczek)
 
 ### Zgubiona pieczęć
 
@@ -164,6 +174,8 @@ Podpisali się między innymi burmistrz Krüger, aptekarz Zimmermann, kupcy Leis
 
 3 listopada 1849 roku pruski sejm spierał się o wielką kolej na wschód. Rząd chciał ją prowadzić z Piły przez Bydgoszcz. Poseł von Kleist-Retzow żałował prostszej drogi: przez Lędyczek i Chojnice do Tczewa. Byłaby krótsza o prawie trzy mile, czyli o jakieś dwadzieścia kilometrów. Z Lędyczka można by też zbudować odnogę do Kołobrzegu. Szosa do Bydgoszczy, mówił poseł, zarosła trawą. A jednak poparł plan rządu. Wojskowi uważali trasę przez Bydgoszcz za lepszą, a prace już się zaczęły. [91](https://www.digitale-sammlungen.de/de/view/bsb10517734?page=420) Tamtędy poszła kolej.
 
+Kleist-Retzow pewnie znał te strony. Jego ojciec, landrat z Białogardu, miał majątek w [Konarzynach](https://adamzorib.github.io/konarzyny/#licytacja). [217](https://www.deutsche-biographie.de/pnd119283301.html#adbcontent)
+
 ### Rada wychodzi z sali
 
 9 kwietnia 1869 roku na posiedzenie rady nie przyszedł ani przewodniczący, ani jego zastępca. Burmistrz uznał, że poprowadzi je sam i sam napisze protokół. Jeden z radnych zaprotestował. Burmistrz kazał policjantowi go wyprowadzić. Policjant się wahał, więc burmistrz zagroził mu karą pięciu [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Wtedy wstali wszyscy radni i wyszli. Radny pozwał burmistrza, a wiadomość trafiła do gazet, także w Poznaniu. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
@@ -174,9 +186,9 @@ Notatka w „Posener Zeitung”. Ostatnie zdanie mówi, że radny pozwał burmi
 
 ### Wszyscy nauczyciele do Berlina
 
-W maju 1869 roku, w tygodniu po Zielonych Świątkach, w Berlinie miał być zjazd nauczycieli z całych Niemiec. Ze Złotowa wybierało się pięciu, z Jastrowia dwóch, z Człuchowa pięciu. Z parafii w Lędyczku mieli jechać wszyscy, z pastorem Hartwichem na czele. Gazeta napisała, że o żadnym innym pastorze z okolicy, który tak zachęcałby nauczycieli, nie słyszała. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1)
+W maju 1869 roku, w tygodniu po Zielonych Świątkach, w Berlinie miał być zjazd nauczycieli z całych Niemiec. Ze Złotowa wybierało się pięciu, z Jastrowia dwóch, z Człuchowa pięciu. Z parafii w Lędyczku mieli jechać wszyscy, z pastorem Hartwichem na czele. Gazeta napisała, że o żadnym innym pastorze z okolicy, który tak zachęcałby nauczycieli, nie słyszała. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1)
 
-Sześć lat później nauczyciel Schwalbe z Lędyczka miał wykład na naradzie w [Człuchowie](https://adamzorib.github.io/czluchow/#nauczyciele1875). Mówił, do czego służy szkolna czytanka. Radca szkolny z Kwidzyna uznał to za liberalne frazesy. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2)
+Sześć lat później nauczyciel Schwalbe z Lędyczka miał wykład na naradzie w [Człuchowie](https://adamzorib.github.io/czluchow/#nauczyciele1875). Mówił, do czego służy szkolna czytanka. Radca szkolny z Kwidzyna uznał to za liberalne frazesy. [214](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2)
 
 ## 1871–1945 · Miasto, które się kurczyło
 
@@ -190,11 +202,11 @@ Landeck na północ od Debrzynki, Adl. Landeck na południe. [42](http://maps.ma
 
 Była jeszcze jedna szansa. W 1898 roku planowano małą kolejkę z Człuchowa przez [Barkowo](https://adamzorib.github.io/barkowo/), [Uniechów](https://adamzorib.github.io/uniechow/) i Lędyczek do Jastrowia. Wcześniejszy plan, z torem do Okonka, minister już zatwierdził. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) W 1901 roku pozwolono na prace wstępne. [93](https://www.digitale-sammlungen.de/de/view/bsb12048224?page=265) Mimo to w 1909 roku na najbliższą stację nadal jechało się jedenaście kilometrów, do Okonka. [97](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34503_300.14804400/page/n24)
 
-Od 1912 roku starano się o inną kolej, z Jastrowia przez Lędyczek do [Biskupnicy](https://adamzorib.github.io/biskupnica/). W listopadzie 1930 roku posłowie w Berlinie chcieli sprawdzić, czy taki tor się opłaci. [196](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) W lutym 1931 roku pruski sejm poprosił rząd, żeby zbadał, czy nie trzeba go szybko zbudować. [197](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) Co rząd odpowiedział, nie wiemy.
+Od 1912 roku starano się o inną kolej, z Jastrowia przez Lędyczek do [Biskupnicy](https://adamzorib.github.io/biskupnica/). W listopadzie 1930 roku posłowie w Berlinie chcieli sprawdzić, czy taki tor się opłaci. [197](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) W lutym 1931 roku pruski sejm poprosił rząd, żeby zbadał, czy nie trzeba go szybko zbudować. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) Co rząd odpowiedział, nie wiemy.
 
 ### Kościół, którego pastor nie zobaczył
 
-Pastor Hartwich zbierał na nowy kościół przez lata. Zmarł w grudniu 1884 roku. Pięć miesięcy później położono kamień węgielny. Kościół poświęcono 29 września 1886 roku. W wigilię wielkich świąt dzwoniono tu inaczej niż zwykle, rytmicznymi uderzeniami. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
+Pastor Hartwich zbierał na nowy kościół przez lata. Zmarł w grudniu 1884 roku. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) Pięć miesięcy później, w niedzielę 10 maja 1885 roku, położono kamień węgielny. Kościół poświęcono 29 września 1886 roku. Książka o kościołach z 1890 roku nazwała go wspaniałą budowlą. Przy ołtarzu były dwa obrazy: Jezus z Samarytanką i Jezus w ogrodzie Getsemani. Namalował je artysta z akademii sztuk w Monachium. Nazwiska książka nie podała. [218](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n272) W wigilię wielkich świąt dzwoniono tu inaczej niż zwykle, rytmicznymi uderzeniami. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
 ![Kościół z 1886 roku](assets/kosciol.webp)
 
@@ -202,7 +214,7 @@ Dziś katolicki, pod wezwaniem świętych Piotra i Pawła. Zdjęcie: Gdaniec, C
 
 ### Pastwisko w królewskim lesie
 
-Miasto miało prawo paść zwierzęta w lasach królewskich. W kwietniu 1887 roku urząd ogłosił, że to prawo zostanie wykupione. Kto miał w tej sprawie coś do powiedzenia, musiał się zgłosić do 1 lipca. Ile miasto dostało, ogłoszenie nie podaje. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
+Miasto miało prawo paść zwierzęta w lasach królewskich. W kwietniu 1887 roku urząd ogłosił, że to prawo zostanie wykupione. Kto miał w tej sprawie coś do powiedzenia, musiał się zgłosić do 1 lipca. Ile miasto dostało, ogłoszenie nie podaje. [207](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 ### Trzy rzeki naraz
 
@@ -210,9 +222,19 @@ Wiosną 1888 roku śnieg stopniał nagle. Szczyra, Debrzynka i Gwda wylały i�
 
 W Lędyczku woda przyszła 29 marca, w czwartek przed Wielkanocą. Przez dwa następne dni ciągle rosła i zerwała cztery duże mosty. Z trzech domów ludzie ledwo zdążyli wyjść, zanim runęły. Czternaście rodzin zostało bez dachu nad głową. Mieszkańcy pracowali dzień i noc i nikt nie zginął. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2ZABP5B5BMF62A432QJKLDERA6ISRKY?issuepage=2)
 
+### Człowiek i krowa w jednym dębie
+
+Na początku października 1888 roku gazeta napisała, że wichura złamała niedawno pod Lędyczkiem ogromny, bardzo stary dąb. Znawcy dawali mu prawie dwa tysiące lat. Skąd wzięli tę liczbę, gazeta nie wyjaśniła. [215](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_237_153924/page/n1)
+
+Środek pnia całkiem spróchniał. Od dziesiątków lat drzewo trzymało się już tylko na korze. W dziupli mieścił się wygodnie człowiek razem z krową. Gazeta zapewniła, że ktoś naprawdę tam z krową wszedł. [215](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_237_153924/page/n1)
+
+![„Rieseneiche”, czyli olbrzymi dąb](assets/u_dab1888.webp)
+
+Wiadomość z 5 października 1888 roku. W dwóch ostatnich wierszach jest o człowieku z krową w dziupli. [215](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_237_153924/page/n1)
+
 ### Nowa rzeźnia
 
-1 grudnia 1888 roku otwarto w Lędyczku nową miejską rzeźnię. [211](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1) W większym [Białym Borze](https://adamzorib.github.io/bialy-bor/#rada1897) radni jeszcze w 1897 roku nie chcieli budować rzeźni.
+1 grudnia 1888 roku otwarto w Lędyczku nową miejską rzeźnię. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1) W większym [Białym Borze](https://adamzorib.github.io/bialy-bor/#rada1897) radni jeszcze w 1897 roku nie chcieli budować rzeźni.
 
 ### Pstrągi po cztery kilogramy
 
@@ -242,9 +264,9 @@ W lutym 1892 roku reklamował „ubranie cesarskie” w „ulubionym kolorze�
 
 W styczniu 1893 roku gazety podały, że urzędnik miejski z Berlina został wybrany na burmistrza. Prezes rejencji z Kwidzyna zapytał berliński magistrat, czy ten człowiek się nadaje. Chciał też wiedzieć, do jakiej partii należy. Magistrat postanowił odpowiedzieć, że w służbie miejskiej liczy się tylko to, czy urzędnik się nadaje. O partię nikt tam nie pyta. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KIQSQCCCFXHB62GXYELY5UBLYLFB6UO2?issuepage=3)
 
-Gazety napisały najpierw, że chodzi o [Człuchów](https://adamzorib.github.io/czluchow/). Kilka dni później jedna z nich to sprostowała. Chodziło o Lędyczek, „najmniejsze miasto powiatu człuchowskiego”. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UIUALVUWH75FNAAKU3O33U7VOX7RJV3S?issuepage=2) Nazwiska nie podała. W sierpniu 1896 roku inna gazeta napisała, że burmistrz Lędyczka Noack przechodzi do Barcian w Prusach Wschodnich. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3BEP4JK6NBLR7Q66JQFCKNS5FKC2OOZJ?issuepage=2) Czy to ten sam człowiek, nie wiemy.
+Gazety napisały najpierw, że chodzi o [Człuchów](https://adamzorib.github.io/czluchow/). Kilka dni później jedna z nich to sprostowała. Chodziło o Lędyczek, „najmniejsze miasto powiatu człuchowskiego”. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UIUALVUWH75FNAAKU3O33U7VOX7RJV3S?issuepage=2) Nazwisko podała wcześniej gazeta z Torunia. Był to Fritz Noack. [192](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_021_156480/page/n1) Rządził najpewniej do 1896 roku. W sierpniu inna gazeta napisała, że burmistrz Lędyczka Noack przechodzi do Barcian w Prusach Wschodnich. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3BEP4JK6NBLR7Q66JQFCKNS5FKC2OOZJ?issuepage=2)
 
-Wcześniej, w styczniu 1889 roku, burmistrzem Lędyczka był Schlüter. Został wtedy zastępcą przewodniczącego w związku rolników z Lędyczka, [Cierzni](https://adamzorib.github.io/cierznie/#zwiazki1889) i [Prusinowa](https://adamzorib.github.io/prusinowo/). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+Wcześniej, w styczniu 1889 roku, burmistrzem Lędyczka był Schlüter. Został wtedy zastępcą przewodniczącego w związku rolników z Lędyczka, [Cierzni](https://adamzorib.github.io/cierznie/#zwiazki1889) i [Prusinowa](https://adamzorib.github.io/prusinowo/). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 Innego burmistrza, Hempela, miasto straciło, bo wybrano go gdzie indziej. 26 lipca 1890 roku radni [Czarnego](https://adamzorib.github.io/czarne/miasto/index.html) wybrali go na swojego burmistrza. [153](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1) Najpewniej był to Bernhard Hempel, urodzony w [Strzeczonie](https://adamzorib.github.io/strzeczona/#burmistrz) w 1860 roku. Z Czarnego przeszedł w 1896 roku do Jastrowia. [154](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=245) [155](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49)
 
@@ -272,7 +294,7 @@ Otwarto ją 1 czerwca 1897 roku. Ulicami szedł uroczysty pochód ze „starego
 
 Notatka z gazety „Der Gesellige”, 4 czerwca 1897 roku. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_129_264500)
 
-W 1937 roku żydowski związek pomocy wciąż wymieniał gminę żydowską w Lędyczku. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W listopadzie 1938 roku synagogę spalono. Następnego dnia naziści przynieśli gminie żydowskiej rachunek za benzynę, którą ją podpalili. W maju 1939 roku mieszkało tu jeszcze trzydziestu czterech Żydów. W tym samym roku musieli opuścić miasto, a większość wyjechała do Berlina. Tych, którzy zostali, zamknięto w obozie koło Piły i niedługo potem wywieziono. O rodzinie Gerwinów piszemy w rozdziale Rodziny Bähr i Gerwin. Co najmniej szesnaście osób urodzonych w Lędyczku zginęło w Zagładzie. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) Wśród ofiar był Emil Kraft. Za miastem został cmentarz z dziesięcioma nagrobkami. [3](https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_L%C4%99dyczku)
+W 1937 roku żydowski związek pomocy wciąż wymieniał gminę żydowską w Lędyczku. [200](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W listopadzie 1938 roku synagogę spalono. Następnego dnia naziści przynieśli gminie żydowskiej rachunek za benzynę, którą ją podpalili. W maju 1939 roku mieszkało tu jeszcze trzydziestu czterech Żydów. W tym samym roku musieli opuścić miasto, a większość wyjechała do Berlina. Tych, którzy zostali, zamknięto w obozie koło Piły i niedługo potem wywieziono. O rodzinie Gerwinów piszemy w rozdziale Rodziny Bähr i Gerwin. Co najmniej szesnaście osób urodzonych w Lędyczku zginęło w Zagładzie. [31](https://xn--jdische-gemeinden-22b.de/index.php/gemeinden/k-l/2273-landeck-westpreussen) Wśród ofiar był Emil Kraft. Za miastem został cmentarz z dziesięcioma nagrobkami. [3](https://pl.wikipedia.org/wiki/Cmentarz_%C5%BCydowski_w_L%C4%99dyczku)
 
 ### Syn farbiarza
 
@@ -330,7 +352,7 @@ W marcu 1900 roku w Chojnicach zamordowano gimnazjalistę. Antysemici opowiad
 
 W czwartek 21 czerwca wieczorem zamieszki wybuchły w Lędyczku. Hałaśliwy tłum wybił okna w kilku żydowskich mieszkaniach. Policja w miasteczku była bezsilna. Pomógł jej dopiero żandarm z Cierzni. Około pierwszej w nocy przywrócono spokój. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4)
 
-Na ten sam dzień wyznaczono wcześniej w Lędyczku jarmark. Prezes rejencji, czyli najwyższy urzędnik z Kwidzyna, zawczasu go odwołał. Odwołał też jarmark w Czarnem, 19 czerwca. Powodu gazeta nie podała. [193](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_136_260243/page/n4) W lipcu odwołano jarmark w [Debrznie](https://adamzorib.github.io/debrzno/#jarmark1900). Tam gazeta napisała wprost, że władze bały się rozruchów. [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1)
+Na ten sam dzień wyznaczono wcześniej w Lędyczku jarmark. Prezes rejencji, czyli najwyższy urzędnik z Kwidzyna, zawczasu go odwołał. Odwołał też jarmark w Czarnem, 19 czerwca. Powodu gazeta nie podała. [194](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_136_260243/page/n4) W lipcu odwołano jarmark w [Debrznie](https://adamzorib.github.io/debrzno/#jarmark1900). Tam gazeta napisała wprost, że władze bały się rozruchów. [195](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1)
 
 Gazeta z Grudziądza powtórzyła zarzut przeciw żydowskiemu szklarzowi. Dzień wcześniej miał o drobiazg poranić twarz podpitemu woźnicy i tym rozzłościć ludzi. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4) Czy tak było, nie wiemy. Co mówił szklarz, gazeta nie podała. Szyby wybito jednak kilku rodzinom, nie jednemu człowiekowi. O Chojnicach w tej wiadomości nie ma ani słowa. Nie wiemy też, czy ktoś odpowiedział za wybite szyby.
 
@@ -350,7 +372,7 @@ W ogłoszeniu z Lędyczka nie ma imienia, więc całkowitej pewności nie mamy
 
 ### Nie dostał sali
 
-W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. Kandydował Böckler, antysemita, czyli człowiek, który szczuł na Żydów. To najpewniej ten sam Otto Böckler, o którym pisze [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900). Gazeta jego obozu skarżyła się, że w Lędyczku „w ogóle nie mógł dostać sali” na zebranie. Dwa lata wcześniej inny antysemita, Wilhelm Bruhn, jeszcze tu przemawiał. Było to 18 lutego 1901 roku. Mówił także o morderstwie w Chojnicach. [195](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) Oddano tu na niego 42 głosy. Jego przeciwnik, liberał Wagner, dostał 81. W Czarnem było odwrotnie: 292 głosy dla Böcklera i 82 dla Wagnera. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
+W czerwcu 1903 roku wybierano posłów do parlamentu Niemiec. Kandydował Böckler, antysemita, czyli człowiek, który szczuł na Żydów. To najpewniej ten sam Otto Böckler, o którym pisze [kronika Człuchowa](https://adamzorib.github.io/czluchow/#syn1900). Gazeta jego obozu skarżyła się, że w Lędyczku „w ogóle nie mógł dostać sali” na zebranie. Dwa lata wcześniej inny antysemita, Wilhelm Bruhn, jeszcze tu przemawiał. Było to 18 lutego 1901 roku. Mówił także o morderstwie w Chojnicach. [196](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) Oddano tu na niego 42 głosy. Jego przeciwnik, liberał Wagner, dostał 81. W Czarnem było odwrotnie: 292 głosy dla Böcklera i 82 dla Wagnera. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
 
 W sierpniu 1904 roku Böckler był już posłem i przyjechał przemawiać. Zebranie odbyło się, ale nie w mieście. Urządzono je tuż obok, w Lędyczku Szlacheckim, gdzie niedawno zbudowano dużą salę. Prowadził je sołtys tamtej wsi, a obok niego siedział ślusarz z miasta. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIKPKDXKQYEDDP74LP6DJKXJMHKAYRDK?issuepage=2) Gazeta pisała o żywych oklaskach. To jednak gazeta samych antysemitów.
 
@@ -418,25 +440,25 @@ Jedna wiadomość była dobra. Adolf Baer był 15 września 1914 roku na liści
 
 ### Pan młody zmienia zdanie
 
-W sierpniu 1916 roku gazeta opisała ślub, do którego nie doszło. Przed urząd stanu cywilnego w Lędyczku zajechali wozem narzeczeni z okolicy. On był żołnierzem i miał na sobie polowy mundur. Miał to być ślub wojenny, czyli przyspieszony. W ostatniej chwili pan młody oświadczył, że jednak nie chce się jeszcze żenić. Namawiano go, ale bez skutku. Goście weselni musieli wrócić do domu. [205](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1) Nazwisk ani dnia gazeta nie podała.
+W sierpniu 1916 roku gazeta opisała ślub, do którego nie doszło. Przed urząd stanu cywilnego w Lędyczku zajechali wozem narzeczeni z okolicy. On był żołnierzem i miał na sobie polowy mundur. Miał to być ślub wojenny, czyli przyspieszony. W ostatniej chwili pan młody oświadczył, że jednak nie chce się jeszcze żenić. Namawiano go, ale bez skutku. Goście weselni musieli wrócić do domu. [206](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1) Nazwisk ani dnia gazeta nie podała.
 
 ![„Er überlegt sich’s”](assets/u_slub1916.webp)
 
-Po polsku: „On się rozmyśla”. Wiadomość z 15 sierpnia 1916 roku. Landeck to Lędyczek. [205](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
+Po polsku: „On się rozmyśla”. Wiadomość z 15 sierpnia 1916 roku. Landeck to Lędyczek. [206](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
 
 ### Najmniej i najwięcej
 
-W styczniu 1917 roku gazeta opisała podatki w miastach Prus Zachodnich. Liczby były sprzed wojny, z 1913 roku. Lędyczek był na liście dwa razy. Ze wszystkich miast i większych gmin prowincji najmniej podatku na mieszkańca wypadało tutaj, 6 marek i 44 fenigi. Zarazem miasto brało najwyższy dodatek do podatku dochodowego, 430 procent. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+W styczniu 1917 roku gazeta opisała podatki w miastach Prus Zachodnich. Liczby były sprzed wojny, z 1913 roku. Lędyczek był na liście dwa razy. Ze wszystkich miast i większych gmin prowincji najmniej podatku na mieszkańca wypadało tutaj, 6 marek i 44 fenigi. Zarazem miasto brało najwyższy dodatek do podatku dochodowego, 430 procent. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
 
-Taki dodatek liczono od podatku dla państwa. Kto płacił państwu dziesięć marek, w Lędyczku oddawał jeszcze miastu 43 marki. Najpewniej mało kto zarabiał tu na tyle dużo, żeby w ogóle płacić podatek dochodowy. Najniższy dodatek w prowincji, 120 procent, miało [Czarne](https://adamzorib.github.io/czarne/miasto/) w tym samym powiecie. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+Taki dodatek liczono od podatku dla państwa. Kto płacił państwu dziesięć marek, w Lędyczku oddawał jeszcze miastu 43 marki. Najpewniej mało kto zarabiał tu na tyle dużo, żeby w ogóle płacić podatek dochodowy. Najniższy dodatek w prowincji, 120 procent, miało [Czarne](https://adamzorib.github.io/czarne/miasto/) w tym samym powiecie. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
 
 ![Podatki w miastach](assets/u_podatki1917.webp)
 
-Pod koniec dwa razy Landeck, czyli Lędyczek: najmniej podatku na mieszkańca i najwyższy dodatek, 430 procent. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+Pod koniec dwa razy Landeck, czyli Lędyczek: najmniej podatku na mieszkańca i najwyższy dodatek, 430 procent. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
 
 ### Krzyż pierwszej klasy
 
-We wrześniu 1917 roku gazeta podała, że Krzyż Żelazny pierwszej klasy dostał Erich Holländer z Lędyczka. Był wicewachmistrzem. Jego ojciec był rolnikiem i miał prawa mieszczanina. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1) Rolnik Holländer był w 1895 roku królem strzelców. Czy to jego ojciec, nie wiemy. Za co Erich dostał krzyż, gazeta nie napisała.
+We wrześniu 1917 roku gazeta podała, że Krzyż Żelazny pierwszej klasy dostał Erich Holländer z Lędyczka. Był wicewachmistrzem. Jego ojciec był rolnikiem i miał prawa mieszczanina. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1) Rolnik Holländer był w 1895 roku królem strzelców. Czy to jego ojciec, nie wiemy. Za co Erich dostał krzyż, gazeta nie napisała.
 
 ### Ziemia pod fabryki
 
@@ -478,11 +500,11 @@ Naziści odbierali obywatelstwo ludziom, którzy byli za granicą, a potem zabi
 
 Adwokat Herbert Schönfeldt urodził się w Lędyczku 26 maja 1895 roku. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Pięć dni później gazeta podała, że Adolfowi Schoenfeldowi z Lędyczka urodził się syn. To najpewniej on. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TKHAEILHRUI3ISVR3BEPICVTJ2K2JMUC?issuepage=3) Mieszkał w Berlinie i wyjechał do Szwajcarii. W lipcu 1939 roku urząd skarbowy zajął jego majątek i ogłosił za nim „podatkowy list gończy”. Jako powód podano, że nie zapłacił podatku za wyjazd. Chodziło o ponad dziesięć tysięcy marek. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FJXEU3U4KL63Z4WR6HQNJVP65GAGALNT?issuepage=4) Tym podatkiem naziści odbierali majątek Żydom, którzy uciekali. [152](https://de.wikipedia.org/wiki/Reichsfluchtsteuer) W maju 1940 roku Schönfeldt też stracił obywatelstwo. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PSS4JIGHYUZYIBK5MZQTIH2PDVDMHK2J?issuepage=2) W grudniu na takiej liście był Georg Falck, urodzony w Lędyczku 10 sierpnia 1878 roku. [175](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6MSSY6H5BMNXFMYXXZGL2MYMJA7M7XQC?issuepage=1) Czy był rodziną badacza grzybów, nie wiemy.
 
-Takie podatkowe listy gończe drukowano już wcześniej. We wrześniu 1935 roku szukano tak kupca Hugona Lewy’ego i jego żony Erny. On urodził się w Lędyczku 1 lutego 1887 roku. Mieszkali w Berlinie, ale wtedy byli już w Amsterdamie. Urząd zażądał od nich ponad 77 tysięcy marek podatku za wyjazd i zajął ich majątek. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4) Gazeta nie napisała, że to Żydzi, ale wszystko na to wskazuje. Co się z nimi potem stało, nie ustaliliśmy.
+Takie podatkowe listy gończe drukowano już wcześniej. We wrześniu 1935 roku szukano tak kupca Hugona Lewy’ego i jego żony Erny. On urodził się w Lędyczku 1 lutego 1887 roku. Mieszkali w Berlinie, ale wtedy byli już w Amsterdamie. Urząd zażądał od nich ponad 77 tysięcy marek podatku za wyjazd i zajął ich majątek. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4) Gazeta nie napisała, że to Żydzi, ale wszystko na to wskazuje. Co się z nimi potem stało, nie ustaliliśmy.
 
 ![„Steuersteckbrief”](assets/u_lewy1935r.webp)
 
-Po polsku: podatkowy list gończy. Tak we wrześniu 1935 roku szukano Hugona Lewy’ego z Lędyczka i jego żony Erny. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4)
+Po polsku: podatkowy list gończy. Tak we wrześniu 1935 roku szukano Hugona Lewy’ego z Lędyczka i jego żony Erny. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4)
 
 Niektórzy przeżyli. W listopadzie 1945 roku gazeta „Aufbau” z Nowego Jorku zaczęła drukować listę Żydów, którzy żyli w Berlinie. Są na niej trzy osoby urodzone w Lędyczku: Dorothea Bärsdorf z 1866 roku, Doris Bähr z 1872 i Hermann Blum z 1875. Znak przy nazwiskach mówi, że cała trójka wróciła z obozów. Pod adresem Doris Bähr zapisano jeszcze trzy osoby o tym samym nazwisku. One około trzech lat się ukrywały. Jeden z tej trójki, Salli Bähr, urodził się w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#bahr1945). Czy to krewni, lista nie mówi. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) Znamy tylko pierwszą część listy, z nazwiskami na początku alfabetu.
 
@@ -522,7 +544,7 @@ W lutym 1970 roku gazeta pisała o grobach żołnierzy. Poległych przenoszon
 
 ### Kilkaset osób
 
-29 czerwca 1946 roku dawny kościół ewangelicki poświęcono jako katolicki. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) „Wojna nie oszczędziła tego małego miasteczka”, pisano dwa lata później. Zostało „zaledwie kilkaset mieszkańców”. [51](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087958_254068)
+W październiku 1945 roku kościół ewangelicki był uszkodzony. Tak zapisano w spisie starosty z Człuchowa, który znamy tylko z Atlasu dziedzictwa Poewangelicku. [219](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) 29 czerwca 1946 roku dawny kościół ewangelicki poświęcono jako katolicki. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) „Wojna nie oszczędziła tego małego miasteczka”, pisano dwa lata później. Zostało „zaledwie kilkaset mieszkańców”. [51](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087958_254068)
 
 Przyjeżdżali nowi, nie wszyscy z własnej woli. W 1947 roku w akcji „Wisła” wojsko wysiedliło Ukraińców i Łemków z południowego wschodu Polski. We wrześniu tego roku w Lędyczku mieszkało 99 rodzin polskich i 45 ukraińskich, prawie co trzecia. [72](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -530,15 +552,15 @@ Miasto miało jednak dalej własną radę i własnego przewodniczącego. W 195
 
 ### Tartak, młyn i żwir
 
-Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [202](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n0/mode/1up) Z Lędyczka są tam tartak parowy, młyn elektryczny, piekarnia, dachówczarnia i żwirownia. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [201](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [203](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n0/mode/1up) Z Lędyczka są tam tartak parowy, młyn elektryczny, piekarnia, dachówczarnia i żwirownia. [201](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [202](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
-Tartak zapisano na Kurta „Wilmowa”. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) To najpewniej Kurt Villmow, którego firmę sąd wpisał do rejestru w kwietniu 1942 roku. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2P6ECRVMX4KJCFVWZBL7BI6DOAIBVYMU?issuepage=18) W książce telefonicznej z tego samego roku tartak parowy ma jeszcze G. Bielinski. [203](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up) Czy Villmow przejął jego zakład, nie wiemy.
+Tartak zapisano na Kurta „Wilmowa”. [201](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) To najpewniej Kurt Villmow, którego firmę sąd wpisał do rejestru w kwietniu 1942 roku. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2P6ECRVMX4KJCFVWZBL7BI6DOAIBVYMU?issuepage=18) W książce telefonicznej z tego samego roku tartak parowy ma jeszcze G. Bielinski. [204](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up) Czy Villmow przejął jego zakład, nie wiemy.
 
 ![Tartak w „Landyczku”](assets/u_wilmow1947.webp)
 
-W ostatnim wierszu tartak parowy Kurta „Wilmowa”. Wykaz wydrukowano 14 lutego 1947 roku. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up)
+W ostatnim wierszu tartak parowy Kurta „Wilmowa”. Wykaz wydrukowano 14 lutego 1947 roku. [201](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up)
 
-Młyn zapisano na Wilhelma Schewego. W książce z 1942 roku młynarzem jest Karl Schewe, może ktoś z rodziny. Wilhelm Schewe miał według wykazu także młyn w [Buszkowie](https://adamzorib.github.io/cierznie/#piotrowice1947). Piekarz Adolf Kleist miał wtedy w miasteczku cukiernię. [201](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [203](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up)
+Młyn zapisano na Wilhelma Schewego. W książce z 1942 roku młynarzem jest Karl Schewe, może ktoś z rodziny. Wilhelm Schewe miał według wykazu także młyn w [Buszkowie](https://adamzorib.github.io/cierznie/#piotrowice1947). Piekarz Adolf Kleist miał wtedy w miasteczku cukiernię. [202](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) [204](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up)
 
 ### 83 tysiące
 
@@ -648,7 +670,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VII 1378** — Sybold Lewe pilnuje zamku. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**5 I 1447** — Seiffridt von Melen dostaje zamek na całe życie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**26 IV 1430** — List o bydle zrabowanym koło Lędyczka. [220](https://www.deutsche-digitale-bibliothek.de/item/BGCXLNUBXTQ3N4Y7HMUSDAWDJ7A747FA)
+
+**6 XII 1445** — Do wielkiego mistrza idzie odpis przywileju dla von Melena. [224](https://www.deutsche-digitale-bibliothek.de/item/46V2ZUOQWRDTQIBNFUFG662IX4XNWCMU)
+
+**4 I 1447** — Seiffridt von Melen dostaje zamek na całe życie. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **ok. 20 III 1454** — Były komtur z Człuchowa pali Landeck. [8](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34)
 
@@ -692,17 +718,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 IV 1869** — Rada wychodzi z sali. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0096_NDIGCZAS040439_106732096)
 
-**V 1869** — Wszyscy nauczyciele z parafii mają jechać na zjazd do Berlina. [212](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1)
+**V 1869** — Wszyscy nauczyciele z parafii mają jechać na zjazd do Berlina. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1)
 
 **7 V 1873** — Rodzi się Richard Falck, badacz grzybów. [70](https://de.wikipedia.org/wiki/Richard_Falck)
 
+**10 V 1885** — Kamień węgielny pod nowy kościół. [218](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n272)
+
 **29 IX 1886** — Poświęcenie nowego kościoła. [27](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html)
 
-**23 IV 1887** — Urząd zapowiada wykup prawa wypasu, które ma miasto. [206](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
+**23 IV 1887** — Urząd zapowiada wykup prawa wypasu, które ma miasto. [207](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 **III 1888** — Wylewają trzy rzeki. [21](https://www.digitale-sammlungen.de/de/view/bsb11502389?page=273)
 
-**1 XII 1888** — Otwarcie miejskiej rzeźni. [211](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1)
+**5 X 1888** — Wiadomość, że wichura złamała ogromny, stary dąb. [215](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_237_153924/page/n1)
+
+**1 XII 1888** — Otwarcie miejskiej rzeźni. [212](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1)
 
 **26 VII 1890** — Czarne wybiera burmistrza Hempela z Lędyczka na swojego burmistrza. [153](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
 
@@ -712,7 +742,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1891** — H. Sachs wysyła z Lędyczka sukno na ubrania. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHVBPMBPQ5PUHGPBT3FU2AFQJ4CPVEN7?issuepage=6)
 
-**I 1893** — Gazety piszą o burmistrzu z Berlina. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KIQSQCCCFXHB62GXYELY5UBLYLFB6UO2?issuepage=3) [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UIUALVUWH75FNAAKU3O33U7VOX7RJV3S?issuepage=2)
+**I 1893** — Miasto wybiera na burmistrza Fritza Noacka z Berlina. [192](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_021_156480/page/n1) [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UIUALVUWH75FNAAKU3O33U7VOX7RJV3S?issuepage=2)
 
 **1 I 1894** — Dwa pożary w jedną noc. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n4)
 
@@ -744,7 +774,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1900** — Von Osten szuka w Lędyczku mądrego ogiera. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGZHZUUPKGBHP3GZZY6X3DRZOV7XK5CV?issuepage=8)
 
-**18 II 1901** — Antysemita Bruhn przemawia w Lędyczku. [195](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3)
+**18 II 1901** — Antysemita Bruhn przemawia w Lędyczku. [196](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3)
 
 **VI 1903** — Antysemita Böckler nie dostaje w mieście sali na zebranie. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZS7JWLWSYZGIP6KDP6BKYQD4TMAMVDK?issuepage=2)
 
@@ -764,11 +794,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [105](https://doi.org/10.5281/zenodo.18330751)
 
-**VIII 1916** — Gazeta: żołnierz rozmyślił się tuż przed ślubem. [205](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
+**VIII 1916** — Gazeta: żołnierz rozmyślił się tuż przed ślubem. [206](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1)
 
-**I 1917** — Gazeta podaje, że w 1913 roku Lędyczek miał najwyższy dodatek do podatku dochodowego w prowincji. [207](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
+**I 1917** — Gazeta podaje, że w 1913 roku Lędyczek miał najwyższy dodatek do podatku dochodowego w prowincji. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2)
 
-**IX 1917** — Erich Holländer dostaje Krzyż Żelazny pierwszej klasy. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1)
+**IX 1917** — Erich Holländer dostaje Krzyż Żelazny pierwszej klasy. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1)
 
 **II 1918** — Firma Schoenfeldtów przenosi siedzibę do Charlottenburga. [182](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FHTLQVEAYNKEU3TMQZ6SYQIXWKLADQTN?issuepage=30)
 
@@ -778,11 +808,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1930** — Lekarz z Kolonii pozywa pięć osób, dwie z Lędyczka. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JRSY7NMKI5NWGMPKZRFRGUK75F5BTKVS?issuepage=4)
 
-**II 1931** — Sejm w Berlinie pyta o kolej z Jastrowia przez Lędyczek. [197](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9)
+**II 1931** — Sejm w Berlinie pyta o kolej z Jastrowia przez Lędyczek. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9)
 
 **Jesień 1932** — Medal za ratunek dla ślusarza Kurta Hetebrücka. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BIFXD3QITA65QEC7PQBFQECGYVCJUWD4?issuepage=1)
 
-**20 IX 1935** — Podatkowy list gończy za kupcem Hugonem Lewym i jego żoną. [198](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4)
+**20 IX 1935** — Podatkowy list gończy za kupcem Hugonem Lewym i jego żoną. [199](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4)
 
 **23 I 1937** — Koniec spółdzielni elektrycznej na wybudowaniach. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDPO2KYU4A6DK3ZR6HJIBUCZL7S6A7YK?issuepage=28)
 
@@ -808,7 +838,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 VII 1946** — Rada powiatu radzi, żeby miasto stało się wsią. [48](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
-**II–III 1947** — Tartak, młyn i żwirownia na wykazach przedsiębiorstw, które przejmuje państwo. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [201](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
+**II–III 1947** — Tartak, młyn i żwirownia na wykazach przedsiębiorstw, które przejmuje państwo. [201](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [202](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 **14 IX 1947** — 99 rodzin polskich i 45 ukraińskich. [72](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -858,8 +888,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1773 | 344 | [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
-| 1777 | 446 | W tym 30 Żydów. [209](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
+| 1773 | 344 | [210](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
+| 1777 | 446 | W tym 30 Żydów. [210](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
 | 1783 | 400 | W tym 10 katolików i 24 Żydów. 60 domów. [16](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) |
 | 1821 | 568 | 59 domów. [17](https://www.digitale-sammlungen.de/de/view/bsb10000949?page=316) |
 | 1831 | 609 | W tym 143 Żydów. [2](https://de.wikipedia.org/wiki/L%C4%99dyczek) |
@@ -1060,7 +1090,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 135–139: opiekunowie (Pfleger) „zcu Landecke”: Sybold Lewe 25 VII 1378, Ludolff w styczniu i maju 1379. — Tekst rozpoznany maszynowo · XII 2026
 
 7. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 186](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. 197–198 (obrazy 219–220): 5 I 1447 wielki mistrz Konrad von Erlichshausen oddaje Seiffridtowi von Melen zamek Landeck ze wsią, cłem mostowym i połowem ryb, dożywotnio. Na skanie obejrzano s. 197; s. 198 z rozpoznanego tekstu. — Odczyt ze skanu · XII 2026
+   S. 197–198 (obrazy 219–220): środa po Obrzezaniu, 4 I 1447 (w nagłówku wydania 5 I): wielki mistrz Konrad von Erlichshausen oddaje Seiffridtowi von Melen zamek Landeck ze wsią, cłem mostowym i połowem ryb, dożywotnio. Na skanie obejrzano s. 197; s. 198 z rozpoznanego tekstu. — Odczyt ze skanu · XII 2026
 
 8. [Danzig im 13jährigen Kriege von 1454–1466, Zeitschrift des Westpreußischen Geschichtsvereins 29 (1891)](https://www.digitale-sammlungen.de/de/view/bsb11480763?page=34) · DE  
    Około 20 III 1454 komtur człuchowski z 400 ludźmi atakuje Debrzno, wzywa Czarne do poddania i pali „den Flecken Landeck”. — Odczyt ze skanu · XII 2026
@@ -1084,7 +1114,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    „Landeck / in Pomerellen / und der Gegend Schlochau / so auch ein Stättlein seyn solle”. — Tekst rozpoznany maszynowo · XII 2026
 
 15. [Zwischen polnischer Ständegesellschaft und preußischem Obrigkeitsstaat, 1995](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) · DE  
-   S. 406: pismo deputowanych Żydów z Człuchowa, Landeck i Hammersteinu do Fryderyka II z 5 V 1773 r. — Tekst rozpoznany maszynowo · XII 2026
+   S. 435, przypisy 406 i 407: pismo deputowanych Żydów z Człuchowa, Landeck i Hammersteinu do Fryderyka II z 5 V 1773 r. i odpowiedź z 12 V 1773 r. — Tekst rozpoznany maszynowo · XII 2026
 
 16. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=89) · DE  
    S. 75, nr 8: opis miasteczka: most, 60 domów, 400 mieszkańców w 1783 r., sukiennicy, kościoły, synagoga, burmistrz 1775, wykopaliska na grodzisku. — Odczyt ze skanu · XII 2026
@@ -1614,72 +1644,108 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 191. [Der Reichsbote, 4 II 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UIUALVUWH75FNAAKU3O33U7VOX7RJV3S?issuepage=2) · DE  
    S. 2, sprostowanie: „nicht in der Stadt Schlochau, sondern in Landeck, der kleinsten Stadt des Schlochauer Kreises”. — Odczyt ze skanu · XII 2026
 
-192. [Ostpreußische Zeitung, 30 VIII 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3BEP4JK6NBLR7Q66JQFCKNS5FKC2OOZJ?issuepage=2) · DE  
+192. [„Thorner Presse”, nr 21, 1893](https://archive.org/details/kpbc.umk.pl.KM_01427_1893_021_156480/page/n1) · DE  
+   S. 2, wiadomość z Lędyczka z 19 stycznia: na burmistrza wybrano Fritza Noacka z Berlina. — Odczyt ze skanu · XII 2026
+
+193. [Ostpreußische Zeitung, 30 VIII 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3BEP4JK6NBLR7Q66JQFCKNS5FKC2OOZJ?issuepage=2) · DE  
    S. 2: dotychczasowy burmistrz Landeck i. Westpr. Noack wybrany i zatwierdzony na 12 lat na burmistrza miasta Barten. — Odczyt ze skanu · XII 2026
 
-193. [„Der Gesellige”, Grudziądz, nr 136, VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_136_260243/page/n4) · DE  
+194. [„Der Gesellige”, Grudziądz, nr 136, VI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_136_260243/page/n4) · DE  
    „Aufhebung von Jahrmärkten”: prezes rejencji w Kwidzynie odwołał jarmarki 19 czerwca w Czarnem i 21 czerwca w Lędyczku. Powodu nie podano. — Odczyt ze skanu · XII 2026
 
-194. [Staatsbürger-Zeitung, gazeta antysemitów, 9 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1) · DE  
+195. [Staatsbürger-Zeitung, gazeta antysemitów, 9 VII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTXJYT5LC7ZCXXBU26U5WIOJFDVBZYGK?issuepage=1) · DE  
    S. 1: władze odwołały jarmarki w Tucholi i Debrznie, bo bały się rozruchów. — Tekst rozpoznany maszynowo · XII 2026
 
-195. [Staatsbürger-Zeitung, gazeta antysemitów, 20 II 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) · DE  
+196. [Staatsbürger-Zeitung, gazeta antysemitów, 20 II 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) · DE  
    S. 3, „Parteinachrichten”: Wilhelm Bruhn przemawiał 17 lutego w Bukowie i w Linde w powiecie złotowskim, 18 lutego w Landeck. Mówił o celach partii i o sprawie z Chojnic. — Odczyt ze skanu · XII 2026
 
-196. [Bonner Zeitung, 11 XI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) · DE  
+197. [Bonner Zeitung, 11 XI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) · DE  
    S. 6: komisja komunikacji pruskiego sejmu, 10 XI 1930. Wniosek, żeby sprawdzić, czy opłaca się kolej Jastrow–Landeck–Bischofswalde, o którą starano się od 1912 roku. — Tekst rozpoznany maszynowo · XII 2026
 
-197. [Deutscher Reichsanzeiger, 27 II 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) · DE  
+198. [Deutscher Reichsanzeiger, 27 II 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) · DE  
    S. 9: pruski sejm prosi rząd, żeby sprawdził, czy kolej Jastrow–Landeck–Bischofswalde nie jest potrzebna i pilna. — Odczyt ze skanu · XII 2026
 
-198. [Deutscher Reichsanzeiger, 20 IX 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4) · DE  
+199. [Deutscher Reichsanzeiger, 20 IX 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2RDWK2OD2MAQYL44TQOKO4HQ56AQUC7?issuepage=4) · DE  
    S. 4, nr 39393: „Steuersteckbrief und Vermögensbeschlagnahme”. Kupiec Hugo Lewy, ur. 1 II 1887 w Landeck (Grenzmark), i żona Erna z domu Kögel. Ostatnio Berlin-Schöneberg, teraz Amsterdam. Podatek 77 486,75 marki. — Odczyt ze skanu · XII 2026
 
-199. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
+200. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
    S. 22: podział żydowskiego związku pomocy z siedzibą w Pile, ważny od 24 września 1937 roku. Landeck jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
 
-200. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+201. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
    Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1639: tartak parowy, Landeck, „Kurt Wilmow”. — Odczyt ze skanu · XII 2026
 
-201. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+202. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4156: młyn elektryczny, Schewe Wilhelm; s. 146, nr 3729: piekarnia, Adolf Kleist; s. 123 i 124, nr 3021 i 3026: dachówczarnia i żwirownia. — Odczyt ze skanu · XII 2026
 
-202. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n0/mode/1up) · PL  
+203. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n0/mode/1up) · PL  
    Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni na zarzuty. — Odczyt ze skanu · XII 2026
 
-203. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up) · DE  
+204. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n364/mode/1up) · DE  
    S. 353, centrala Landeck (üb. Jastrow): Bielinski, tartak parowy; Kleist, cukiernia; Schewe Karl, młyn. — Odczyt ze skanu · XII 2026
 
-204. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+205. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W czwartym Lędyczek, Cierznie i Prusinowo, zastępca burmistrz Schlüter. — Odczyt ze skanu · XII 2026
 
-205. [„Die Presse”, Toruń, nr 192, VIII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1) · DE  
+206. [„Die Presse”, Toruń, nr 192, VIII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_192_169828/page/n1) · DE  
    Wiadomość ze Złotowa z 15 sierpnia: ślub w Lędyczku, do którego nie doszło. — Odczyt ze skanu · XII 2026
 
-206. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
+207. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
    S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi miasta Landeck. — Odczyt ze skanu · XII 2026
 
-207. [„Die Presse”, Toruń, nr 21, I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2) · DE  
+208. [„Die Presse”, Toruń, nr 21, I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_021_169990/page/n2) · DE  
    Podatki i długi miast w Prusach Zachodnich w latach 1913–1914. — Odczyt ze skanu · XII 2026
 
-208. [„Die Presse”, Toruń, nr 212, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1) · DE  
+209. [„Die Presse”, Toruń, nr 212, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n1) · DE  
    Krzyż Żelazny pierwszej klasy dla Ericha Holländera. — Odczyt ze skanu · XII 2026
 
-209. [A. Groth, Die pommerellischen Kleinstädte in den Jahren 1777–1778, „Zeitschrift für Ostmitteleuropa-Forschung” 54, 2005](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) · DE  
+210. [A. Groth, Die pommerellischen Kleinstädte in den Jahren 1777–1778, „Zeitschrift für Ostmitteleuropa-Forschung” 54, 2005](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) · DE  
    S. 364, tabela 4: ludność szesnastu miast w 1773 i 1777 roku, z liczbą Żydów. Na podstawie pruskich akt. — Odczyt ze skanu · XII 2026
 
-210. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 3, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) · DE  
+211. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 3, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) · DE  
    S. 28: pieczęcie miast, przy Landeck „ein Lamm”, czyli baranek. — Odczyt ze skanu · XII 2026
 
-211. [„Thorner Presse”, nr 289, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1) · DE  
+212. [„Thorner Presse”, nr 289, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_289_154015/page/n1) · DE  
    S. 2, wiadomość z Lędyczka z 5 grudnia: otwarcie miejskiej rzeźni 1 grudnia. — Odczyt ze skanu · XII 2026
 
-212. [„Danziger Zeitung”, nr 5446, 12 V 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) · DE  
+213. [„Danziger Zeitung”, nr 5446, 12 V 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) · DE  
    Wiadomość ze Złotowa z 10 maja: kto z okolicy jedzie na zjazd nauczycieli w Berlinie. — Odczyt ze skanu · XII 2026
 
-213. [„Danziger Zeitung”, nr 9222, 15 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2) · DE  
+214. [„Danziger Zeitung”, nr 9222, 15 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2) · DE  
    Za gazetą nauczycieli z prowincji Preußen: urzędowa narada nauczycieli powiatu w Człuchowie 18 czerwca, rektor Treichel, radca Henske i nauczyciel Schwalbe z Lędyczka. Artykuł jest po stronie Schwalbego. — Odczyt ze skanu · XII 2026
+
+215. [„Thorner Presse”, nr 237, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_237_153924/page/n1) · DE  
+   S. 2, wiadomość z powiatu człuchowskiego z 5 października: wichura złamała stary dąb koło Landeck. — Odczyt ze skanu · XII 2026
+
+216. [T. Ciasnocha, K. Wachowski, Krzyżacki zamek w Lędyczku na Pomorzu odnaleziony, „Archaeologia Historica Polona” 17, 2007](https://zenon.dainst.org/Record/001053088) · PL  
+   S. 273–276. Znamy tylko opis w katalogu, artykułu nie czytaliśmy. — Opis katalogowy · XII 2026
+
+217. [Allgemeine Deutsche Biographie, t. 51, 1906, hasło o Hansie Hugonie von Kleist-Retzow](https://www.deutsche-biographie.de/pnd119283301.html#adbcontent) · DE  
+   Ojciec, Hans Jürgen von Kleist (1771–1844): pan między innymi na Konarzynach („Gr. Konarzin”) i landrat powiatu Belgard. — Opracowanie wtórne · odczyt XII 2026
+
+218. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n272) · DE  
+   S. 501, hasło Landeck: „Am 10. Mai 1885 Grundsteinlegung zur neuen Kirche, am 29. September 1886 Kirchweihe”, opis obrazów przy ołtarzu. — Odczyt ze skanu · XII 2026
+
+219. [Spis kościołów poewangelickich w powiecie człuchowskim, 31 X 1945, za Atlasem dziedzictwa Poewangelicku](https://poewangelicku.pl/przewodnik/dziedzictwo/ledyczek.html) · PL  
+   Załącznik do pisma starosty z Człuchowa. Archiwum Państwowe w Szczecinie, 65/317/0/5/1288, skany 33–34. Samego spisu nie widzieliśmy. — Odczyt strony · XII 2026
+
+220. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 5348](https://www.deutsche-digitale-bibliothek.de/item/BGCXLNUBXTQ3N4Y7HMUSDAWDJ7A747FA) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 26 IV 1430: Polacy zrabowali bydło koło „Landeck”. — Opis w katalogu archiwum · XII 2026
+
+221. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 5448](https://www.deutsche-digitale-bibliothek.de/item/S5GL65Z6YNCFKZIEI7QAZQTYZDUQVAR3) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, „Landeck”, 22 VIII 1430: służba i strzelcy z Prus wysłani do Drezdenka. — Opis w katalogu archiwum · XII 2026
+
+222. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 8708](https://www.deutsche-digitale-bibliothek.de/item/3JYOB2ZVQH2B6CNBPT7S7SGQT6MJGQSN) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 26 II 1445: Polacy z „Gromayden” schwytali trzech sług i zabrali trzy konie. Burgrabia z „Landeck” zabrał mu siano i siedem koni. — Opis w katalogu archiwum · XII 2026
+
+223. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 8963](https://www.deutsche-digitale-bibliothek.de/item/GFKPGXU4N4IF7U6UT5CGQS5AYRQSCSMY) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 24 XI 1445: rozmowy z Seyfardem von Melen o posiadanie „Landeck”, razem z komturem z Tucholi. — Opis w katalogu archiwum · XII 2026
+
+224. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 8970](https://www.deutsche-digitale-bibliothek.de/item/46V2ZUOQWRDTQIBNFUFG662IX4XNWCMU) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 6 XII 1445: posyła odpis przywileju na zamek i wieś „Landeck”, wystawionego dla Sifrida von Melen. — Opis w katalogu archiwum · XII 2026
+
+225. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10773](https://www.deutsche-digitale-bibliothek.de/item/O43XHUAURRHKV3LUZFDZGR2QJQOOAPDK) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 20 VI 1451. Mowa między innymi o porozumieniu z wójtem Szczecinka w sprawie ludzi z „Landeck”. — Opis w katalogu archiwum · XII 2026
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Dokumentu, który nadał Lędyczkowi prawa miejskie, nie znaleźliśmy. Daty zdobycia miasta w 1945 roku różnią się w źródłach. Niektóre opracowania piszą, że synagogę zbudowano w latach dwudziestych. Idziemy za gazetą z 1897 roku. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Dokumentu, który nadał Lędyczkowi prawa miejskie, nie znaleźliśmy. Daty zdobycia miasta w 1945 roku różnią się w źródłach. Niektóre opracowania piszą, że synagogę zbudowano w latach dwudziestych. Idziemy za gazetą z 1897 roku. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Lędyczka, w: Ziemia Czarne, https://adamzorib.github.io/ledyczek/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
